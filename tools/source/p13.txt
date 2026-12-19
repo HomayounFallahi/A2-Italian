@@ -1,0 +1,30 @@
+Partecipante|nm:partecipanti|شرکت کننده|Ogni *partecipante* riceve un regalo.|هر شرکت‌کننده یک کادو می‌گیرد.
+né...né...|conj|نه...نه...|Non mangio *né* carne *né* pesce.|نه گوشت می‌خورم نه ماهی.
+Aspetto|nm:aspetti|ظاهر|Ha un *aspetto* giovane.|ظاهری جوان دارد.
+Fisico|a4|بدنی، جسمی|Faccio un po' di esercizio *fisico*.|کمی ورزش بدنی می‌کنم.
+Attraverso|prep|از طریق|Passo *attraverso* il parco.|از میان پارک می‌گذرم.
+Riferirsi a|v:IRE|مربوط بودن به|Questa parola *si riferisce* a un animale.|این کلمه به یک حیوان اشاره دارد.
+Aperto|a4|آدم اجتماعی|Mia madre è una persona *aperta*.|مادرم آدم اجتماعی و بازی است.
+Bruttino|a4|یه کم زشت|Il cane è *bruttino* ma buono.|سگ کمی زشت است اما خوب است.
+Carino|a4|بامزه، خوب|Il tuo gatto è molto *carino*.|گربه‌ات خیلی بامزه است.
+Divertente|a2|خوش مشرب، باصفا|Il film è molto *divertente*.|فیلم خیلی خنده‌دار است.
+Sensibile|a2|حساس|Sei una ragazza *sensibile*.|تو دختر حساسی هستی.
+Simpatico|a4|مهربان، خوش اخلاق|Il tuo amico è *simpatico*.|دوستت خوش‌برخورد است.
+Timido|a4|خجالتی|Mio figlio è *timido*.|پسرم خجالتی است.
+Vanitoso|a4|مغرور، از خود راضی|Quell'uomo è *vanitoso*.|آن مرد از خودراضی است.
+Concerto|nm:concerti|کنسرت|Domani vado a un *concerto*.|فردا به یک کنسرت می‌روم.
+Cominciare|v:ARE|شروع شدن/ کردن|La lezione *comincia* alle nove.|درس ساعت نه شروع می‌شود.
+Tardi|adv|دیر|Oggi mi alzo *tardi*.|امروز دیر بلند می‌شوم.
+Peccato!|intj|حیف!|*Peccato!* Non posso venire.|حیف! نمی‌توانم بیایم.
+Pure|adv|هم، همچنین|Vieni *pure* tu?|تو هم می‌آیی؟
+Assomigliare|v:ARE|شباهت داشتن به|*Assomigli* a tuo padre.|تو شبیه پدرت هستی.
+Scuro|a4|تیره|Ho i capelli *scuri*.|موهایم تیره است.
+Però!|intj|اوه! وای!|*Però!* Che bella casa!|اوه! چه خانه قشنگی!
+Sembrare|v:ARE|به نظر رسیدن|Questo libro *sembra* interessante.|این کتاب جالب به نظر می‌رسد.
+Insomma|adv|پس، کلاً|*Insomma*, come stai?|خلاصه، حالت چطور است؟
+Contrario|nm:contrari|برعکس|Il *contrario* di alto è basso.|متضاد بلند، کوتاه است.
+Affatto|adv|اصلاً|Non sono *affatto* stanco.|اصلاً خسته نیستم.
+Penso di no|phr|فکر کنم نه|Vieni alla festa? — *Penso di no*.|به جشن می‌آیی؟ — فکر نکنم.
+Simile|a2|مشابه، شبیه|Le due case sono *simili*.|دو خانه شبیه هم هستند.
+Ipotesi|nf:=|فرضیه، احتمال|Questa è solo un'*ipotesi*.|این فقط یک فرضیه است.
+Disegnare|v:ARE|نقاشی کشیدن، رسم کردن|Mi piace *disegnare* i fiori.|دوست دارم گل‌ها را نقاشی کنم.

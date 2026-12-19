@@ -1,0 +1,30 @@
+Ottimo|a4|عالی|Il pranzo è *ottimo*.|ناهار عالی است.
+Migliore|a2|بهتر|Questo è il *migliore* ristorante.|این بهترین رستوران است.
+Stressato|a4|مضطرب|Sono *stressato* per l'esame.|برای امتحان استرس دارم.
+Tratto|a4|گرفته شده|Il film è *tratto* da un libro.|فیلم از یک کتاب گرفته شده است.
+Brano|nm:brani|قطعه، تکه|Leggo un *brano* del libro.|یک قطعه از کتاب را می‌خوانم.
+Sauna|nf:saune|سونا|Dopo lo sport faccio la *sauna*.|بعد از ورزش سونا می‌روم.
+Sete|nf:-|تشنگی|Ho molta *sete*.|خیلی تشنه‌ام.
+Nuoto|nm:-|شنا|Il *nuoto* è uno sport completo.|شنا ورزشی کامل است.
+Alternativa|nf:alternative|جایگزین|Non c'è un'*alternativa*.|جایگزینی وجود ندارد.
+Energia|nf:energie|انرژی|Ho molta *energia* oggi.|امروز انرژی زیادی دارم.
+Linea|nf:linee|خط|Disegno una *linea* retta.|یک خط راست می‌کشم.
+Togliere|v:ERE|گرفتن، کم کردن|*Tolgo* il sale dalla dieta.|نمک را از رژیمم حذف می‌کنم.
+Raggio|nm:raggi|اشعه|Un *raggio* di sole entra dalla finestra.|یک پرتو آفتاب از پنجره وارد می‌شود.
+Scoprirsi|v:IRE|خود را نشان دادن|Fa caldo, *mi scopro*.|گرم است، لباسم را کم می‌کنم.
+Praticare|v:ARE|تمرین کردن|*Pratico* il nuoto da anni.|سال‌هاست شنا کار می‌کنم.
+Contro|prep|در برابر|Questa pomata è *contro* le zanzare.|این پماد ضد پشه است.
+Riempire|v:IRE|پر کردن|*Riempio* il bicchiere d'acqua.|لیوان را از آب پر می‌کنم.
+Anzi|adv|بر عکس، یا بهتر|Non disturbi, *anzi*!|مزاحم نیستی، برعکس!
+Ciclista|nm:ciclisti|دوچرخه سوار|Il *ciclista* corre veloce.|دوچرخه‌سوار سریع می‌رود.
+Pedalare|v:ARE|پدال زدن|Mi piace *pedalare* in campagna.|دوست دارم در حومه شهر رکاب بزنم.
+Regolarmente|adv|به طور منظم|Mi alleno *regolarmente*.|مرتب تمرین می‌کنم.
+Costruzione fisica|nf:costruzione fisica,costruzioni fisiche|ساختمان بدنی|Ha una *costruzione fisica* forte.|او بنیه بدنی قوی دارد.
+Tortura|nf:torture|شکنجه|Questo caldo è una *tortura*.|این گرما شکنجه است.
+A stomaco vuoto|loc|با معده خالی|Non bere caffè *a stomaco vuoto*.|با معده خالی قهوه نخور.
+Sottovalutare|v:ARE|دست کم گرفتن|Non *sottovalutare* il problema.|مشکل را دست‌کم نگیر.
+Corsa|nf:corse|دو|Faccio una *corsa* nel parco.|در پارک می‌دوم.
+Indicato|a4|اشاره شده|Questo farmaco è *indicato* per la tosse.|این دارو برای سرفه مناسب است.
+Realizzare|v:ARE|اجرا کردن|Voglio *realizzare* il mio progetto.|می‌خواهم پروژه‌ام را اجرا کنم.
+Rappresentante|nm:rappresentanti|نماینده|Il *rappresentante* parla con noi.|نماینده با ما صحبت می‌کند.
+Eseguire|v:IRE|انجام دادن|*Eseguo* l'esercizio.|تمرین را انجام می‌دهم.

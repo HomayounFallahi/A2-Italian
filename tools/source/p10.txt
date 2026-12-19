@@ -1,0 +1,35 @@
+Volume|nm:volumi|جلد|Il dizionario ha due *volumi*.|فرهنگ لغت دو جلد دارد.
+Correttamente|adv|به طور صحیح|Scrivi *correttamente* il tuo nome.|اسمت را درست بنویس.
+Chiuso|a4|آدم گوشه گیر|Mio fratello è un ragazzo *chiuso*.|برادرم پسر درون‌گرایی است.
+Felice|a2|شاد|Oggi sono molto *felice*.|امروز خیلی خوشحالم.
+Con piacere|loc|با خوشی|Vengo *con piacere*.|با کمال میل می‌آیم.
+Certo|a4:certo|برخی|*Certe* persone parlano troppo.|بعضی آدم‌ها زیاد حرف می‌زنند.
+Senso|nm:sensi|جهت|Questa frase non ha *senso*.|این جمله معنا ندارد.
+Tormentare|v:ARE|عذاب دادن، شکنجه کردن|Il rumore mi *tormenta*.|سر و صدا مرا آزار می‌دهد.
+Sensazione|nf:sensazioni|احساس، حس|Ho una brutta *sensazione*.|حس بدی دارم.
+Inventare le malattie|v:ARE|خود را به مریضی زدن|Lui *inventa le malattie* per non andare a scuola.|او خودش را به مریضی می‌زند تا به مدرسه نرود.
+Malattia|nf:malattie|مریضی، بیماری|Mio nonno ha una *malattia* lunga.|پدربزرگم یک بیماری طولانی دارد.
+Attirare l’attenzione|v:ARE|جلب توجه کردن|Il bambino vuole *attirare l'attenzione*.|بچه می‌خواهد توجه جلب کند.
+Rapporto|nm:rapporti|رابطه|Ho un buon *rapporto* con mia madre.|با مادرم رابطه خوبی دارم.
+Severo|a4|سخت گیر، جدی|Il professore è *severo*.|استاد سخت‌گیر است.
+Tremendo|a4|ترسناک|Ho un mal di testa *tremendo*.|سردرد وحشتناکی دارم.
+Sfuriata|nf:sfuriate|داد و بی داد|Mio padre fa una *sfuriata*.|پدرم داد و بیداد می‌کند.
+Lite|nf:liti|دعوا|C'è una *lite* in strada.|در خیابان دعوایی هست.
+Carattere|nm:caratteri|شخصیت، اخلاق|Hai un bel *carattere*.|اخلاق خوبی داری.
+Abbastanza|adv|به اندازه کافی، نسبتاً|Il film è *abbastanza* lungo.|فیلم نسبتاً طولانی است.
+Loquace|a2|پرحرف، وراج|Mia zia è molto *loquace*.|خاله‌ام خیلی پرحرف است.
+Ricordi|nm:ricordo,ricordi|خاطرات|Ho bei *ricordi* dell'estate.|از تابستان خاطرات خوبی دارم.
+Risalire|v:IRE|برگشتن به|*Risalgo* in macchina.|دوباره سوار ماشین می‌شوم.
+Malinconia|nf:malinconie|غمگینی، افسردگی|Sento un po' di *malinconia*.|کمی دلتنگی حس می‌کنم.
+Escluso|a4|مستثنی شده، جدا|Lui è *escluso* dalla squadra.|او از تیم کنار گذاشته شده است.
+Aritmetica|nf:-|علم حساب، ریاضی|Studio l'*aritmetica* a scuola.|در مدرسه حساب می‌خوانم.
+Accurato|a4|دقیق|Il suo lavoro è *accurato*.|کار او دقیق است.
+Noia|nf:noie|خستگی، یکنواختی|Che *noia*!|چه کسل‌کننده!
+Mortale|a2|کشنده|Questo veleno è *mortale*.|این سم کشنده است.
+Costringere|v:ERE|مجبور کردن|Non voglio *costringerti*.|نمی‌خواهم تو را مجبور کنم.
+Fare le scalate|v:ERE|صخره نوردی کردن|Mi piace *fare le scalate* in montagna.|دوست دارم در کوهستان صخره‌نوردی کنم.
+A denti stretti|loc|به زور|Sorride *a denti stretti*.|با دندان‌های بر هم فشرده لبخند می‌زند.
+Poesia|nf:poesie|شعر|Leggo una *poesia*.|یک شعر می‌خوانم.
+Racconto|nm:racconti|داستان کوتاه|Questo *racconto* è breve.|این داستان کوتاه است.
+Festicciola|nf:festicciole|جشن کوچک|Facciamo una *festicciola* a casa.|در خانه یک جشن کوچک می‌گیریم.
+In fondo|loc|اساساً|*In fondo* è un bravo ragazzo.|در اصل او پسر خوبی است.

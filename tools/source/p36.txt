@@ -1,0 +1,34 @@
+Esperienza|nf:esperienze|تجربه|Ho *esperienza* come cuoco.|من به عنوان آشپز تجربه دارم.
+Struttura|nf:strutture|ساختمان|La *struttura* dell'hotel è moderna.|ساختمان هتل مدرن است.
+Alberghiero|a4|مهمانخانه ای|Mio zio lavora nel settore *alberghiero*.|دایی‌ام در بخش هتل‌داری کار می‌کند.
+Di lusso|loc|لوکس|Dormiamo in un hotel *di lusso*.|در یک هتل لوکس می‌خوابیم.
+Richiesta|nf:richieste|شرط لازم، لازمه|La *richiesta* principale è l'esperienza.|شرط اصلی تجربه است.
+Sistemi informatici|nm:sistema informatico,sistemi informatici|سیستم های کامپیوتری|Lavoro con i *sistemi informatici*.|با سیستم‌های رایانه‌ای کار می‌کنم.
+Governante|nf:governanti|رئیس|La *governante* controlla le camere.|سرپرست خدمات اتاق‌ها را بررسی می‌کند.
+Prestigioso|a4|معتبر|È un hotel molto *prestigioso*.|این یک هتل بسیار معتبر است.
+Requisiti|nm:requisito,requisiti|شرایط لازم|Quali sono i *requisiti* per il lavoro?|شرایط لازم برای این کار چیست؟
+Dote|nf:doti|قابلیت|Ha una grande *dote* musicale.|او استعداد موسیقی زیادی دارد.
+Organizzativo|a4|سازمانی|Ho una buona capacità *organizzativa*.|من توانایی سازماندهی خوبی دارم.
+Informatica|nf:-|کامپیوتر|Studio *informatica* all'università.|در دانشگاه علوم کامپیوتر می‌خوانم.
+Addetta|nf:addette|مسئول، متصدی|L'*addetta* risponde al telefono.|مسئول به تلفن جواب می‌دهد.
+Inizialmente|adv|در ابتدا|*Inizialmente* non capisco.|در ابتدا نمی‌فهمم.
+Carriera|nf:carriere|ترفیع|Voglio fare *carriera*.|می‌خواهم پیشرفت شغلی داشته باشم.
+Azienda|nf:aziende|شرکت|Lavoro in un'*azienda* italiana.|در یک شرکت ایتالیایی کار می‌کنم.
+Impiegare|v:ARE|استخدام کردن|L'azienda *impiega* cento persone.|شرکت صد نفر را استخدام کرده است.
+Proprio|a4|خود|Ho la mia *propria* macchina.|ماشین خودم را دارم.
+Sviluppatore|nm:sviluppatori|برنامه نویس|Mio fratello è *sviluppatore*.|برادرم برنامه‌نویس است.
+Significativo|a4|برجسته، مهم|È un risultato *significativo*.|این یک نتیجه مهم است.
+Operante|a2|عملی، مؤثر|È un'azienda *operante* in Italia.|این شرکتی است که در ایتالیا فعالیت دارد.
+Contratto|nm:contratti|قرارداد|Firmo un *contratto* di lavoro.|یک قرارداد کاری امضا می‌کنم.
+A tempo determinato|loc|مدت ثابت|Ho un contratto *a tempo determinato*.|من قرارداد مدت‌دار دارم.
+Richiedere|v:ERE|احتیاج داشتن|Questo lavoro *richiede* pazienza.|این کار صبر می‌خواهد.
+Perito|nm:periti|باتجربه، ماهر|Il *perito* controlla il danno.|کارشناس خسارت را بررسی می‌کند.
+Assicurativo|a4|بیمه ای|Lavoro in un'agenzia *assicurativa*.|در یک شرکت بیمه کار می‌کنم.
+Laurearsi|v:ARE|فارغ التحصیل شدن|Mi *laureo* a luglio.|در ژوئیه فارغ‌التحصیل می‌شوم.
+Dare una mano a|v:ARE|کمک کردن به|Ti *do una mano* con i bagagli.|با چمدان‌ها کمکت می‌کنم.
+Sul serio|loc|به طور جدی|Dico *sul serio*.|جدی می‌گویم.
+Serio|a4|جدی|È uno studente molto *serio*.|او دانشجوی بسیار جدی است.
+Massimo|a4|بهترین|Ho il voto *massimo*.|من بالاترین نمره را دارم.
+Iniziare|v:ARE|شروع کردن|*Inizio* il lavoro lunedì.|دوشنبه کار را شروع می‌کنم.
+Corso di formazione|nm:corso di formazione,corsi di formazione|دوره کارآموزی|Faccio un *corso di formazione*.|یک دوره آموزشی می‌روم.
+Futuro|nm:futuri|آینده|Penso al mio *futuro*.|به آینده‌ام فکر می‌کنم.

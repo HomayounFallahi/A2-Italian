@@ -1,0 +1,34 @@
+Combinazione|nf:combinazioni|ترکیب|Questa è una bella *combinazione* di colori.|این ترکیب رنگی قشنگی است.
+Purezza|nf:purezze|پاکی|Il bianco è il colore della *purezza*.|سفید رنگ پاکی است.
+Angelo|nm:angeli|فرشته|L'*angelo* ha le ali.|فرشته بال دارد.
+Neve|nf:nevi|برف|In montagna c'è la *neve*.|در کوهستان برف هست.
+Sulla porta|loc|روی در|C'è un cartello *sulla porta*.|روی در یک تابلو هست.
+Nastro|nm:nastri|نوار، روبان|Il regalo ha un *nastro* rosso.|کادو یک روبان قرمز دارد.
+Femminilità|nf:=|زنانگی|Lei ha molta *femminilità*.|او زنانگی زیادی دارد.
+Dolcezza|nf:dolcezze|شیرینی، مهربانی، لطافت|Parla con *dolcezza*.|با مهربانی صحبت می‌کند.
+Gentilezza|nf:gentilezze|مهربانی، محبت|Grazie per la tua *gentilezza*.|ممنون از مهربانی‌ات.
+Romanzi sentimentali|nm:romanzo sentimentale,romanzi sentimentali|رمان های احساسی|Leggo *romanzi sentimentali*.|من رمان‌های عاشقانه می‌خوانم.
+Ottimista|a:ottimista,ottimista,ottimisti,ottimiste|آدم خوش بین|Mio fratello è *ottimista*.|برادرم خوش‌بین است.
+#LEZIONE 2
+Proteggere|v:ERE|حمایت کردن، نگهداری کردن|Voglio *proteggere* la mia famiglia.|می‌خواهم از خانواده‌ام محافظت کنم.
+Eurispes|nm:Eurispes,-|نام یک موسسه تحقیقاتی ایتالیایی|L'*Eurispes* fa un sondaggio.|یوریسپس یک نظرسنجی انجام می‌دهد.
+Crescere|v:ERE|زیاد شدن، رشد کردن|I bambini *crescono* in fretta.|بچه‌ها زود بزرگ می‌شوند.
+Cresciuto|a4|زیاد شده|Mio figlio è *cresciuto* molto.|پسرم خیلی بزرگ شده است.
+Coscienza|nf:coscienze|آگاهی، هوشیاری|Ho la *coscienza* tranquilla.|وجدانم آسوده است.
+Animalista|a:animalista,animalista,animalisti,animaliste|حمایت از حیوانات|Mia sorella è *animalista*.|خواهرم از حقوق حیوانات حمایت می‌کند.
+Amato|a4|محبوب|Il nonno è molto *amato*.|پدربزرگ خیلی محبوب است.
+Temuto|a4|ترسناک|Il leone è un animale *temuto*.|شیر حیوانی ترسناک است.
+Temere|v:ERE|ترسیدن|*Temo* i serpenti.|من از مارها می‌ترسم.
+Serpente|nm:serpenti|مار|Il *serpente* è lungo.|مار دراز است.
+Leone|nm:leoni|شیر|Il *leone* vive in Africa.|شیر در آفریقا زندگی می‌کند.
+Delfino|nm:delfini|دلفین|Il *delfino* nuota nel mare.|دلفین در دریا شنا می‌کند.
+Accontentato|a4:accontentato|راضی، خشنود|Il bambino è *accontentato*.|بچه راضی شده است.
+Maggioranza|nf:maggioranze|اکثریت|La *maggioranza* è d'accordo.|اکثریت موافق است.
+Muro|nm:muri|دیوار|C'è un quadro sul *muro*.|روی دیوار یک تابلو هست.
+Domestico|a4|خانگی|Il gatto è un animale *domestico*.|گربه یک حیوان خانگی است.
+Ormai|adv|حالا|*Ormai* è tardi.|حالا دیر شده است.
+Spazio|nm:spazi|فضا|In casa non c'è molto *spazio*.|در خانه فضای زیادی نیست.
+Tartaruga|nf:tartarughe|لاک پشت|La *tartaruga* è lenta.|لاک‌پشت کند است.
+Criceto|nm:criceti|همستر|Il mio *criceto* dorme di giorno.|همسترم روزها می‌خوابد.
+Coniglio|nm:conigli|خرگوش|Il *coniglio* mangia la carota.|خرگوش هویج می‌خورد.
+Trasformarsi|v:ARE|خود را تغییر شکل دادن|La farfalla *si trasforma*.|پروانه تغییر شکل می‌دهد.

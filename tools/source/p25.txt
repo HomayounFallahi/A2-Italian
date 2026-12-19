@@ -1,0 +1,31 @@
+Panoramico|a4|دورنمایی|Faccio un giro *panoramico* della città.|یک گردش دورنمایی در شهر می‌کنم.
+Immerso|a4|غوطه ور شده|L'hotel è *immerso* nel verde.|هتل در میان سبزه است.
+Verde|nm:verdi|فضای سبز|In città c'è poco *verde*.|در شهر فضای سبز کم است.
+Collina|nf:colline|تپه|La casa è su una *collina*.|خانه روی یک تپه است.
+Borgo|nm:borghi|دهکده|Visitiamo un piccolo *borgo*.|از یک دهکده کوچک بازدید می‌کنیم.
+Medioevale|a2|قرون وسطایی|Questa è una città *medioevale*.|این یک شهر قرون‌وسطایی است.
+Esporre|v:ERE|بیان کردن|Devo *esporre* la mia idea.|باید ایده‌ام را بیان کنم.
+Appunto|nm:appunti|یادداشت|Scrivo un *appunto* veloce.|یک یادداشت سریع می‌نویسم.
+Cronaca|nf:cronache|گزارش، اخبار|Leggo la *cronaca* del giorno.|اخبار روز را می‌خوانم.
+Meta|nf:mete|هدف، مقصد|La nostra *meta* è il mare.|مقصد ما دریاست.
+Odore|nm:odori|بو، رایحه|Sento un buon *odore*.|بوی خوبی حس می‌کنم.
+Incredibile|a2|باورنکردنی|Il panorama è *incredibile*.|منظره باورنکردنی است.
+Pieno di|a4:pieno|پر از|La stanza è *piena di* libri.|اتاق پر از کتاب است.
+Fermarsi|v:ARE|ایستادن، متوقف شدن|*Mi fermo* qui.|من اینجا می‌ایستم.
+Vetrina|nf:vetrine|ویترین|Guardo la *vetrina* del negozio.|ویترین مغازه را نگاه می‌کنم.
+Fortunatamente|adv|خوشبختانه|*Fortunatamente* non piove.|خوشبختانه باران نمی‌بارد.
+Fantastico|a4|فوق العاده|Il viaggio è *fantastico*.|سفر فوق‌العاده است.
+Immerso|a4|غوطه ور شده|Il giardino è *immerso* nel silenzio.|باغ در سکوت فرو رفته است.
+Piscina|nf:piscine|استخر|Nuoto in *piscina*.|در استخر شنا می‌کنم.
+Stupendo|a4|شگفت انگیز|Il paesaggio è *stupendo*.|منظره شگفت‌انگیز است.
+Notturno|a4|شبانه|Prendo il treno *notturno*.|قطار شبانه را می‌گیرم.
+Tramonto|nm:tramonti|غروب آفتاب|Il *tramonto* è rosso.|غروب آفتاب قرمز است.
+Fino a|prep|تا|Lavoro *fino a* sera.|تا شب کار می‌کنم.
+Sulla spiaggia|loc|در ساحل|Stiamo *sulla spiaggia*.|ما در ساحل هستیم.
+Risalire|v:IRE|بالا رفتن|*Risalgo* la collina a piedi.|تپه را پیاده بالا می‌روم.
+Riflettere|v:ERE|به خاطر آوردن|Devo *riflettere* prima di scegliere.|قبل از انتخاب باید فکر کنم.
+Concluso|a4|تمام شده|Il viaggio è *concluso*.|سفر تمام شده است.
+Sentimento|nm:sentimenti|احساس|L'amore è un *sentimento* forte.|عشق احساسی قوی است.
+Intenzione|nf:intenzioni|قصد|Ho l'*intenzione* di partire.|قصد دارم بروم.
+Brutto|a4|زشت|Che tempo *brutto*!|چه هوای بدی!
+Terribile|a2|ترسناک|Il film è *terribile*.|فیلم وحشتناک است.

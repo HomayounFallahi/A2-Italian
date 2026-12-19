@@ -1,0 +1,31 @@
+#LEZIONE 1
+Materiale|nm:materiali|جنس|Il *materiale* della giacca è lana.|جنس ژاکت پشم است.
+Pelle|nf:pelli|چرم|La borsa è di *pelle*.|کیف از چرم است.
+A righe|loc|راه راه|Ho una camicia *a righe*.|من یک پیراهن راه‌راه دارم.
+A quadri|loc|چهارخانه|La gonna è *a quadri*.|دامن چهارخانه است.
+Di lana|loc|پشمی|Il maglione è *di lana*.|پلیور پشمی است.
+Di cotone|loc|نخی|La maglietta è *di cotone*.|تی‌شرت نخی است.
+Di seta|loc|ابریشمی|La cravatta è *di seta*.|کراوات ابریشمی است.
+Vestirsi|v:IRE|لباس پوشیدن|Ogni mattina mi *vesto* in fretta.|هر صبح سریع لباس می‌پوشم.
+Vestito|nm:vestiti|لباس، پیراهن زنانه|Maria porta un *vestito* rosso.|ماریا یک لباس قرمز می‌پوشد.
+Grigio|a4|طوسی|Il cappotto è *grigio*.|پالتو طوسی است.
+Sopra|prep|روی|Il libro è *sopra* il tavolo.|کتاب روی میز است.
+Portare|v:ARE|پوشیدن، تن کردن|Oggi *porto* una giacca nera.|امروز یک ژاکت مشکی می‌پوشم.
+Cravatta|nf:cravatte|کراوات|Paolo ha una *cravatta* blu.|پائولو یک کراوات آبی دارد.
+Impermeabile|nm:impermeabili|بارانی|Piove, prendo l'*impermeabile*.|باران می‌بارد، بارانی‌ام را برمی‌دارم.
+Beige|ai|بژ|Mi piace la gonna *beige*.|دامن بژ را دوست دارم.
+Aderente|a2|چسبان|Questi pantaloni sono *aderenti*.|این شلوارها چسبان هستند.
+Stivali|nm:stivale,stivali|چکمه|Gli *stivali* sono nuovi.|چکمه‌ها نو هستند.
+Indossare|v:ARE|پوشیدن|Lui *indossa* una camicia bianca.|او یک پیراهن سفید می‌پوشد.
+Maglietta|nf:magliette|تی شرت|Ho una *maglietta* rossa.|من یک تی‌شرت قرمز دارم.
+Occhiali da sole|nm:occhiale da sole,occhiali da sole|عینک آفتابی|In estate porto gli *occhiali da sole*.|تابستان عینک آفتابی می‌زنم.
+Un paio di|loc|یک جفت|Compro *un paio di* scarpe.|یک جفت کفش می‌خرم.
+Giacca|nf:giacche|کت، ژاکت|La *giacca* è sulla sedia.|ژاکت روی صندلی است.
+Celeste|a2|آبی آسمانی|Il cielo è *celeste*.|آسمان آبی آسمانی است.
+Cappotto|nm:cappotti|پالتو|In inverno metto il *cappotto*.|زمستان پالتو می‌پوشم.
+Azzurro|a4|نیلی، آبی|Il mare è *azzurro*.|دریا آبی است.
+Borsetta|nf:borsette|کیف دستی|La *borsetta* è piccola.|کیف دستی کوچک است.
+Scarpe|nf:scarpa,scarpe|کفش|Le *scarpe* sono nuove.|کفش‌ها نو هستند.
+Con il tacco|loc|پاشنه دار|Non porto scarpe *con il tacco*.|من کفش پاشنه‌دار نمی‌پوشم.
+Mettere|v:ERE|پوشیدن|Oggi *metto* il cappotto.|امروز پالتو می‌پوشم.
+A collo alto|loc|یقه اسکی|Ho un maglione *a collo alto*.|من یک پلیور یقه‌اسکی دارم.

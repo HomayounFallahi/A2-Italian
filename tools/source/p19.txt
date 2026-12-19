@@ -1,0 +1,33 @@
+Premio|nm:premi|جایزه|Il film vince un *premio*.|فیلم یک جایزه می‌برد.
+Protagonista|nm:protagonisti|شخصیت اصلی|La *protagonista* del film è giovane.|شخصیت اصلی فیلم جوان است.
+Commissario|nm:commissari|کمیسر|Il *commissario* cerca il ladro.|کمیسر دنبال دزد می‌گردد.
+Decine|nf:decina,decine|ده ها|Ci sono *decine* di persone.|ده‌ها نفر آنجا هستند.
+Contemporaneo|a4|معاصر|Mi piace l'arte *contemporanea*.|هنر معاصر را دوست دارم.
+#LEZIONE 4
+Evento|nm:eventi|رویداد|Questo è un grande *evento*.|این یک رویداد بزرگ است.
+Autore|nm:autori|مؤلف، نویسنده|L'*autore* del libro è italiano.|نویسنده کتاب ایتالیایی است.
+Regia|nf:regie|کارگردانی|La *regia* del film è di Fellini.|کارگردانی فیلم از فلینی است.
+Spettacolo|nm:spettacoli|نمایش، سانس|Lo *spettacolo* comincia alle otto.|نمایش ساعت هشت شروع می‌شود.
+Riposo|nm:riposi|تعطیل|Il teatro è chiuso: giorno di *riposo*.|تئاتر بسته است: روز تعطیل.
+Vicenda|nf:vicende|رویداد|La *vicenda* è molto triste.|ماجرا خیلی غم‌انگیز است.
+Riassunto|nm:riassunti|خلاصه|Scrivo un *riassunto* del libro.|خلاصه کتاب را می‌نویسم.
+Esporre|v:ERE|نمایش دادن|Il museo *espone* dei quadri.|موزه چند تابلو به نمایش می‌گذارد.
+Selezione|nf:selezioni|انتخاب، مجموعه|Questa è una bella *selezione* di film.|این مجموعه قشنگی از فیلم‌هاست.
+Adattamento|nm:adattamenti|هماهنگی|Il film è un *adattamento* del libro.|فیلم اقتباسی از کتاب است.
+Dirigere|v:ERE|کارگردانی کردن|Fellini *dirige* molti film.|فلینی فیلم‌های زیادی کارگردانی می‌کند.
+Stella|nf:stelle|ستاره|La *stella* del cinema arriva.|ستاره سینما می‌رسد.
+Pellicola|nf:pellicole|فیلم|La *pellicola* è molto vecchia.|این فیلم خیلی قدیمی است.
+Biglietto intero|nm:biglietto intero,biglietti interi|قیمت کامل بلیط، قیمت اصلی بلیط|Un *biglietto intero*, per favore.|یک بلیت با قیمت کامل، لطفاً.
+Ridotto|a4|کاهش یافته|Ho un biglietto *ridotto*.|من بلیت نیم‌بها دارم.
+Tessera|nf:tessere|کارت|Ho la *tessera* della biblioteca.|من کارت کتابخانه دارم.
+Ingresso|nm:ingressi|ورودی|L'*ingresso* è a destra.|ورودی سمت راست است.
+In omaggio|loc|مجانی|Il caffè è *in omaggio*.|قهوه رایگان است.
+Latinoamericano|a4|آمریکای لاتینی|Mi piace la musica *latinoamericana*.|موسیقی آمریکای لاتین را دوست دارم.
+Ti va di venire?|phr|دوست داری بیای؟|Stasera vado al cinema. *Ti va di venire?*|امشب به سینما می‌روم. دوست داری بیایی؟
+Discutere|v:ERE|بحث کردن|Non voglio *discutere* con te.|نمی‌خواهم با تو بحث کنم.
+Impegno|nm:impegni|کار، گرفتاری|Stasera ho un *impegno*.|امشب یک قرار دارم.
+Facoltà|nf:=|دانشکده|Studio alla *facoltà* di Ingegneria.|در دانشکده مهندسی درس می‌خوانم.
+Ricordarsi|v:ARE|به یاد آوردن|Non *mi ricordo* il tuo nome.|اسمت یادم نمی‌آید.
+Matto|a4|دیوانه|Sei *matto*?|دیوانه‌ای؟
+Ne vale la pena|phr|ارزشش را دارد|Questo film *ne vale la pena*.|دیدن این فیلم می‌ارزد.
+Immaginare|v:ARE|تصور کردن|Non riesco a *immaginare* la scena.|نمی‌توانم صحنه را تصور کنم.

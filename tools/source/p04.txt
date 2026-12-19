@@ -1,0 +1,33 @@
+Comodità|nf:=|راحتی|Questa poltrona ha molta *comodità*.|این صندلی راحتی خیلی راحت است.
+Durante|prep|در طول|*Durante* la lezione ascolto.|در طول درس گوش می‌دهم.
+Pratico|a4|مناسب، راحت، عملی|Questa borsa è molto *pratica*.|این کیف خیلی عملی است.
+Casalinga|nf:casalinghe|خانه دار|Mia madre è una *casalinga*.|مادرم خانه‌دار است.
+Riposo|nm:riposi|استراحت|Oggi è giorno di *riposo*.|امروز روز استراحت است.
+Bastare|v:ARE|کافی بودن|Due euro *bastano*.|دو یورو کافی است.
+Organizzarsi|v:ARE|خود را آماده کردن، آماده شدن|Mi *organizzo* per il viaggio.|برای سفر آماده می‌شوم.
+Anonimo|a4|معمولی، بدون هویت|La lettera è *anonima*.|نامه بی‌نام است.
+Infrasettimanale|a2|میان هفته ای|Ho una riunione *infrasettimanale*.|من یک جلسه میان‌هفته دارم.
+Piacevole|a2|خوش، دلپذیر، خوب|Che serata *piacevole*!|چه شب دلپذیری!
+Festivo|a4|تعطیل|Domenica è un giorno *festivo*.|یکشنبه روز تعطیل است.
+Pulire|v:IRE|تمیز کردن|Devo *pulire* la casa.|باید خانه را تمیز کنم.
+Bolletta|nf:bollette|قبض|Pago la *bolletta* della luce.|قبض برق را می‌پردازم.
+Cose del genere|loc|چیزهایی مانند آن|Non mi piacciono *cose del genere*.|من از چنین چیزهایی خوشم نمی‌آید.
+Disagio|nm:disagi|ناراحتی، رنج|Sento un po' di *disagio*.|کمی ناراحتی حس می‌کنم.
+Doloroso|a4|دردناک|È un ricordo *doloroso*.|این یک خاطره دردناک است.
+Identità|nf:=|هویت|Ho perso la carta d'*identità*.|کارت هویتم را گم کرده‌ام.
+Situazione|nf:situazioni|موقعیت|La *situazione* è difficile.|وضعیت سخت است.
+Giubbotto|nm:giubbotti|نوعی کاپشن (تا کمر)|Metto il *giubbotto* e esco.|ژاکت کوتاه را می‌پوشم و بیرون می‌روم.
+Il nero|nm:nero,neri|رنگ مشکی|Il *nero* è il mio colore preferito.|مشکی رنگ مورد علاقه من است.
+Il rosso|nm:rosso,rossi|رنگ قرمز|Il *rosso* è un colore vivace.|قرمز رنگی شاد است.
+La settimana bianca|nf:settimana bianca,settimane bianche|تعطیلات زمستانی که در کوهستان سپری میشود|Quest'anno facciamo la *settimana bianca*.|امسال برای تعطیلات زمستانی به کوهستان می‌رویم.
+Calzini|nm:calzino,calzini|جوراب|Ho dei *calzini* di lana.|من چند جفت جوراب پشمی دارم.
+Fascetta|nf:fascette|هدبند|Metto una *fascetta* sulla testa.|یک هدبند روی سرم می‌گذارم.
+Tuta da sci|nf:tuta da sci,tute da sci|لباس اسکی|La *tuta da sci* è gialla.|لباس اسکی زرد است.
+Scarponi|nm:scarpone,scarponi|کفش کوهنوردی، پوتین|Gli *scarponi* sono pesanti.|کفش کوهنوردی سنگین است.
+Maglione|nm:maglioni|بلوز بافتنی|Questo *maglione* è di lana.|این بلوز بافتنی پشمی است.
+Accappatoio|nm:accappatoi|حوله پالتویی|L'*accappatoio* è bianco.|حوله‌پالتویی سفید است.
+Costume da bagno|nm:costume da bagno,costumi da bagno|لباس شنا|Porto il *costume da bagno* al mare.|لباس شنا را به دریا می‌برم.
+Giacca a vento|nf:giacca a vento,giacche a vento|کاپشن بادگیر|Oggi c'è vento, metto la *giacca a vento*.|امروز باد می‌آید، بادگیر می‌پوشم.
+Pantaloncini|nm:pantaloncino,pantaloncini|شلوارک|In estate porto i *pantaloncini*.|تابستان شلوارک می‌پوشم.
+Indumento|nm:indumenti|قسمتی از لباس، پوشاک|La camicia è un *indumento*.|پیراهن یک قطعه لباس است.
+Esperto|a4|متخصص، خبره|Mio padre è *esperto* di computer.|پدرم در کامپیوتر متخصص است.

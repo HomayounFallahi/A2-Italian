@@ -1,0 +1,33 @@
+Natalizio|a4|کریسمسی|Mi piacciono le luci *natalizie*.|چراغ‌های کریسمس را دوست دارم.
+Tacco|nm:tacchi|پاشنه|Il *tacco* della scarpa è alto.|پاشنه کفش بلند است.
+Pezzo|nm:pezzi|قطعه، تکه|Vorrei un *pezzo* di torta.|یک تکه کیک می‌خواهم.
+Lento|a4|آرام، کند|La tartaruga è *lenta*.|لاک‌پشت کند است.
+Furbo|a4|زیرک، حیله گر|La volpe è un animale *furbo*.|روباه حیوان زیرکی است.
+Ignorante|a2|نادان|Non essere *ignorante*, studia!|نادان نباش، درس بخوان!
+Evitare|v:ARE|دوری کردن از|*Evito* il traffico.|از ترافیک دوری می‌کنم.
+Socievole|a2|اجتماعی|Mia sorella è molto *socievole*.|خواهرم خیلی معاشرتی است.
+Orso|nm:orsi|خرس|L'*orso* vive nel bosco.|خرس در جنگل زندگی می‌کند.
+Volpe|nf:volpi|روباه|La *volpe* è rossa.|روباه قرمز است.
+Asino|nm:asini|الاغ|L'*asino* porta un peso.|الاغ بار می‌برد.
+Pappagallo|nm:pappagalli|طوطی|Il *pappagallo* parla.|طوطی حرف می‌زند.
+Lumaca|nf:lumache|حلزون|La *lumaca* è molto lenta.|حلزون خیلی کند است.
+Struzzo|nm:struzzi|شترمرغ|Lo *struzzo* corre veloce.|شترمرغ سریع می‌دود.
+#LEZIONE 3
+Tipo|nm:tipi|تیپ، نوع|Che *tipo* di musica ascolti?|چه نوع موسیقی گوش می‌دهی؟
+Interessante|a2|جالب|Il libro è *interessante*.|کتاب جالب است.
+Giovane|a2|جوان|Il mio professore è *giovane*.|استادم جوان است.
+Vecchio|a4|پیر|Mio nonno è *vecchio*.|پدربزرگم پیر است.
+Alto|a4|بلند|Mio fratello è *alto*.|برادرم قد بلند است.
+Basso|a4|کوتاه|Io sono *basso*.|من قدم کوتاه است.
+i capelli|nm:capello,capelli|مو|Ha i *capelli* lunghi.|او موهای بلند دارد.
+Lungo|a4|بلند|La strada è *lunga*.|راه طولانی است.
+Biondo|a4|بلوند|Maria ha i capelli *biondi*.|ماریا موهای بلوند دارد.
+Magro|a4|لاغر|Il ragazzo è *magro*.|پسر لاغر است.
+Grasso|a4|چاق|Il gatto è *grasso*.|گربه چاق است.
+Liscio|a4|صاف، لخت|Ho i capelli *lisci*.|موهای من صاف است.
+Riccio|a4|فر|Mia sorella ha i capelli *ricci*.|خواهرم موهای فر دارد.
+Bianco|a4|سفید|La neve è *bianca*.|برف سفید است.
+Castano|a4|قهوه ای|Ho i capelli *castani*.|من موهای قهوه‌ای دارم.
+Barba|nf:barbe|ریش|Mio padre ha la *barba*.|پدرم ریش دارد.
+i baffi|nm:baffo,baffi|سبیل|Il nonno ha i *baffi*.|پدربزرگ سبیل دارد.
+Porta gli occhiali|phr|عینک می زند|Lei *porta gli occhiali*.|او عینک می‌زند.

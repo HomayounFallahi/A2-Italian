@@ -1,0 +1,32 @@
+Di seguito|loc|در ادامه|*Di seguito* trovi gli esercizi.|در ادامه تمرین‌ها را پیدا می‌کنی.
+Dati personali|nm:dato personale,dati personali|اطلاعات شخصی|Scrivo i miei *dati personali*.|اطلاعات شخصی‌ام را می‌نویسم.
+Nascita|nf:nascite|تولد|La data di *nascita* è il cinque maggio.|تاریخ تولد پنجم مه است.
+Stato civile|nm:stato civile,stati civili|وضعیت تأهل|Il mio *stato civile* è sposato.|وضعیت تأهل من متأهل است.
+Studi|nm:studio,studi|تحصیلات|Ho finito gli *studi* a Teheran.|تحصیلاتم را در تهران تمام کرده‌ام.
+Specializzazioni|nf:specializzazione,specializzazioni|تخصص ها|Ha due *specializzazioni*.|او دو تخصص دارد.
+Interessi personali|nm:interesse personale,interessi personali|علایق شخصی|I miei *interessi personali* sono musica e sport.|علایق شخصی من موسیقی و ورزش است.
+Stage|nm:=|کارآموزی|Faccio uno *stage* in banca.|در بانک کارآموزی می‌کنم.
+Scritta|nf:scritte|نوشتاری|C'è una *scritta* sul muro.|روی دیوار یک نوشته هست.
+Parlata|nf:parlate|مکالمه|La *parlata* di Roma è particolare.|لهجه رم خاص است.
+Maturità|nf:=|دیپلم (دبیرستان)|Faccio l'esame di *maturità*.|امتحان دیپلم می‌دهم.
+Scienze politiche|nf:scienza politica,scienze politiche|علوم سیاسی|Studio *scienze politiche*.|علوم سیاسی می‌خوانم.
+Laurea|nf:lauree|لیسانس|Ho una *laurea* in ingegneria.|من لیسانس مهندسی دارم.
+Lettere|nf:lettera,lettere|ادبیات|Mia sorella studia *lettere*.|خواهرم ادبیات می‌خواند.
+Psicologia|nf:psicologie|روانشناسی|Mi piace la *psicologia*.|روانشناسی را دوست دارم.
+Ingegneria|nf:ingegnerie|مهندسی|Faccio *ingegneria* al Politecnico.|در پلی‌تکنیک مهندسی می‌خوانم.
+Giurisprudenza|nf:-|حقوق|Mio fratello studia *giurisprudenza*.|برادرم حقوق می‌خواند.
+Campione|nm:campioni|قهرمان|Il *campione* vince la gara.|قهرمان مسابقه را می‌برد.
+Motociclismo|nm:-|موتور سواری|Il *motociclismo* è uno sport veloce.|موتورسواری ورزش سریعی است.
+Causa|nf:cause|فراهم شده|La pioggia è la *causa* del ritardo.|باران علت تأخیر است.
+Riconoscimento|nm:riconoscimenti|جایزه|Ricevo un *riconoscimento*.|یک جایزه می‌گیرم.
+Campo|nm:campi|زمینه حرفه ای|Lavoro nel *campo* medico.|در حوزه پزشکی کار می‌کنم.
+Basato|a4|براساس|Il film è *basato* su una storia vera.|فیلم بر اساس یک داستان واقعی است.
+Sorprendente|a2|شگفت آور|Il risultato è *sorprendente*.|نتیجه شگفت‌آور است.
+Mestiere|nm:mestieri|حرفه|Il mio *mestiere* è fare il pane.|حرفه من نانوایی است.
+#LEZIONE 9
+Anima gemella|nf:anima gemella,anime gemelle|نیمه گم شده|Cerco la mia *anima gemella*.|دنبال همسر ایده‌آلم می‌گردم.
+Principe azzurro|nm:principe azzurro,principi azzurri|شاهزاده سوار بر اسب سفید|Lei sogna il *principe azzurro*.|او رؤیای شاهزاده رؤیاهایش را می‌بیند.
+Colpo di fulmine|nm:colpo di fulmine,colpi di fulmine|عشق در نگاه اول|È stato un *colpo di fulmine*.|عشق در نگاه اول بود.
+A prima vista|loc|در نگاه اول|Mi piace *a prima vista*.|در نگاه اول دوستش دارم.
+Matrimoniale|a2|ازدواجی|Dormiamo in un letto *matrimoniale*.|روی تخت دونفره می‌خوابیم.
+Timido|a4|خجالتی|Il mio amico è *timido*.|دوستم خجالتی است.

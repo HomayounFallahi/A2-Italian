@@ -1,0 +1,30 @@
+Ginnastica|nf:ginnastiche|نرمش|Faccio *ginnastica* ogni mattina.|هر صبح نرمش می‌کنم.
+Approfittare|v:ARE|بهره بردن|Voglio *approfittare* del bel tempo.|می‌خواهم از هوای خوب استفاده کنم.
+Lavorativo|a4|کاری|Oggi è un giorno *lavorativo*.|امروز روز کاری است.
+Moto|nm:moti|حرکت|Il *moto* fa bene alla salute.|تحرک برای سلامتی خوب است.
+Correttamente|adv|به طور صحیح|Parla italiano *correttamente*.|او ایتالیایی را درست صحبت می‌کند.
+Assumere|v:ERE|گرفتن|Devo *assumere* una medicina.|باید یک دارو مصرف کنم.
+Pericoloso|a4|خطرناک|Il fuoco è *pericoloso*.|آتش خطرناک است.
+Schiena|nf:schiene|کمر، پشت|Ho male alla *schiena*.|کمرم درد می‌کند.
+Collo|nm:colli|گردن|Ho male al *collo*.|گردنم درد می‌کند.
+Grattacielo|nm:grattacieli|آسمان خراش|Milano ha un *grattacielo* alto.|میلان یک آسمان‌خراش بلند دارد.
+Imperativo|nm:imperativi|وجه امری|Studio l'*imperativo*.|وجه امری را مطالعه می‌کنم.
+Le scale|nf:scala,scale|پله ها|Prendo le *scale*, non l'ascensore.|از پله می‌روم، نه آسانسور.
+Invece di|prep|به جای|Bevo tè *invece di* caffè.|به جای قهوه چای می‌نوشم.
+Alimentare|a2|غذایی|Compro un prodotto *alimentare*.|یک محصول غذایی می‌خرم.
+Frequenza|nf:frequenze|تکرار|La *frequenza* delle lezioni è alta.|تعداد دفعات کلاس‌ها زیاد است.
+Tazza|nf:tazze|فنجان|Bevo una *tazza* di tè.|یک فنجان چای می‌نوشم.
+Alcolici|nm:alcolico,alcolici|نوشیدنی الکلی|Non bevo *alcolici*.|نوشیدنی الکلی نمی‌خورم.
+Massaggio|nm:massaggi|ماساژ|Faccio un *massaggio* alla schiena.|به کمرم ماساژ می‌دهم.
+Pazienza|nf:pazienze|صبر|Ho molta *pazienza*.|صبر زیادی دارم.
+Pesarsi|v:ARE|خود را وزن کردن|*Mi peso* ogni mattina.|هر صبح خودم را وزن می‌کنم.
+Riscoprire|v:IRE|دوباره کشف کردن|Voglio *riscoprire* la mia città.|می‌خواهم شهرم را دوباره کشف کنم.
+Occasione|nf:occasioni|موقعیت، فرصت|Questa è una bella *occasione*.|این فرصت خوبی است.
+Salvare|v:ARE|نجات دادن|Il medico *salva* il paziente.|پزشک بیمار را نجات می‌دهد.
+Trattarsi|v:ARE|با خود رفتار کردن|*Mi tratto* bene.|با خودم خوب رفتار می‌کنم.
+Digerire|v:IRE|هضم کردن|Non riesco a *digerire* il latte.|نمی‌توانم شیر را هضم کنم.
+Carrello|nm:carrelli|چرخ خرید|Metto il pane nel *carrello*.|نان را در چرخ خرید می‌گذارم.
+Etichetta|nf:etichette|برچسب|Leggo l'*etichetta* del prodotto.|برچسب محصول را می‌خوانم.
+Culinario|a4|مربوط به آشپزی|Questo è un libro *culinario*.|این یک کتاب آشپزی است.
+Rischiare|v:ARE|خطر کردن|Non voglio *rischiare*.|نمی‌خواهم ریسک کنم.
+Scomparire|v:IRE|از بین رفتن|Il gatto *scompare* nel giardino.|گربه در باغ ناپدید می‌شود.

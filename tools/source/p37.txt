@@ -1,0 +1,32 @@
+Progetto|nm:progetti|برنامه|Ho un *progetto* importante.|من یک پروژه مهم دارم.
+Iscriversi|v:ERE|ثبت نام کردن|Voglio *iscrivermi* al corso.|می‌خواهم در دوره ثبت‌نام کنم.
+Ingegneria|nf:ingegnerie|مهندسی|Studio *ingegneria* a Milano.|در میلان مهندسی می‌خوانم.
+Fisso|a4|ثابت|Ho un lavoro *fisso*.|من شغل ثابت دارم.
+Trasferirsi|v:IRE|نقل مکان کردن|*Mi trasferisco* a Roma.|به رم نقل مکان می‌کنم.
+Impresa|nf:imprese|شرکت|Mio padre ha un'*impresa* edile.|پدرم یک شرکت ساختمانی دارد.
+Antiquariato|nm:antiquariati|عتیقه|Vendo mobili d'*antiquariato*.|مبل‌های عتیقه می‌فروشم.
+Andare in pensione|v:ARE|بازنشسته شدن|Mio padre *va in pensione* l'anno prossimo.|پدرم سال آینده بازنشسته می‌شود.
+Bisogna|v:ARE=bisognare|لازم است|*Bisogna* studiare ogni giorno.|باید هر روز درس خواند.
+Necessario|a4|لازم|È *necessario* prenotare.|رزرو کردن لازم است.
+Affascinante|a2|جذاب، شیرین|È una città *affascinante*.|این شهری جذاب است.
+Ricco|a4|پولدار|Quell'uomo è *ricco*.|آن مرد ثروتمند است.
+Ordinato|a4|مرتب، منظم|La mia camera è *ordinata*.|اتاقم مرتب است.
+Creativo|a4|خلاق|Mia sorella è molto *creativa*.|خواهرم خیلی خلاق است.
+Calmo|a4|آرام|Il mare è *calmo*.|دریا آرام است.
+Serio|a4|جدی|Il direttore è *serio*.|مدیر جدی است.
+Affidabile|a2|قابل اعتماد|Marco è un collega *affidabile*.|مارکو همکار قابل اعتمادی است.
+Contatto|nm:contatti|ارتباط، مراوده|Ti do il mio *contatto*.|اطلاعات تماسم را به تو می‌دهم.
+Linguistico|a4|زبان شناسی|Frequento un corso *linguistico*.|در یک دوره زبان شرکت می‌کنم.
+Fortuna|nf:fortune|شانس|Che *fortuna*!|چه شانسی!
+Patente|nf:patenti|گواهینامه|Ho la *patente* di guida.|من گواهینامه رانندگی دارم.
+Correntemente|adv|روان، سلیس|Parlo inglese *correntemente*.|انگلیسی را روان صحبت می‌کنم.
+Disposizione|nf:disposizioni|در دسترس|Sono a Sua *disposizione*.|در خدمت شما هستم.
+Presso|prep|نزد|Lavoro *presso* una banca.|در یک بانک کار می‌کنم.
+Guida turistica|nf:guida turistica,guide turistiche|راهنمای توریستی|La *guida turistica* parla italiano.|راهنمای گردشگری ایتالیایی صحبت می‌کند.
+Annuncio|nm:annunci|آگهی|Leggo un *annuncio* di lavoro.|یک آگهی استخدام می‌خوانم.
+Frequentare|v:ARE|شرکت کردن، گذراندن|*Frequento* un corso di italiano.|در یک دوره ایتالیایی شرکت می‌کنم.
+Domanda|nf:domande|درخواست|Faccio una *domanda* di lavoro.|درخواست کار می‌دهم.
+Cordiali saluti|nm:cordiale saluto,cordiali saluti|با احترام|Scrivo "*Cordiali saluti*" alla fine.|در پایان «با احترام» می‌نویسم.
+Spettabile|a2|محترم|*Spettabile* ditta, scrivo per...|شرکت محترم، می‌نویسم برای...
+Responsabile|nm:responsabili|مسئول|Il *responsabile* è in ufficio.|مسئول در دفتر است.
+Riferimento|nm:riferimenti|ارجاع|Scrivo il numero di *riferimento*.|شماره ارجاع را می‌نویسم.

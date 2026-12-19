@@ -1,0 +1,31 @@
+Orecchio|nm:orecchie!f|گوش|Ho male all'*orecchio*.|گوشم درد می‌کند.
+Naso|nm:nasi|بینی|Ho il *naso* chiuso.|بینی‌ام گرفته است.
+Labbro|nm:labbra!f|لب|Ho il *labbro* secco.|لبم خشک است.
+Disturbo|nm:disturbi|ناخوشی، کسالت|Ho un *disturbo* allo stomaco.|یک ناراحتی معده دارم.
+Crema solare|nf:crema solare,creme solari|کرم ضد آفتاب|Metto la *crema solare* in spiaggia.|در ساحل کرم ضدآفتاب می‌زنم.
+Bibita|nf:bibite|نوشیدنی|Bevo una *bibita* fredda.|یک نوشیدنی سرد می‌نوشم.
+Raffreddore|nm:raffreddori|سرماخوردگی|Ho il *raffreddore*.|سرما خورده‌ام.
+Irritazione|nf:irritazioni|حساسیت|Ho un'*irritazione* alla pelle.|پوستم تحریک شده است.
+Pelle|nf:pelli|پوست|Ho la *pelle* delicata.|پوستم حساس است.
+Pomata|nf:pomate|پماد|Metto la *pomata* sul braccio.|پماد را روی بازویم می‌زنم.
+Servire|v:IRE|برآوردن نیاز، کار کسی را انجام دادن|Cosa Le *serve*, signora?|خانم، چه چیزی لازم دارید؟
+Strano|a4|عجیب|Che cosa *strana*!|چه چیز عجیبی!
+Far male|v:ERE|آسیب زدن|Il sole forte *fa male*.|آفتاب شدید ضرر دارد.
+Soprattutto|adv|به خصوص|Mi piace la frutta, *soprattutto* le fragole.|میوه دوست دارم، مخصوصاً توت‌فرنگی.
+Bastare|v:ARE|کافی بودن|Un'ora *basta*.|یک ساعت کافی است.
+Colpo di sole|nm:colpo di sole,colpi di sole|گرمازدگی|Ho preso un *colpo di sole*.|آفتاب‌زده شده‌ام.
+Può darsi|loc|ممکنه، شاید|*Può darsi* che piova domani.|شاید فردا باران ببارد.
+Mangiare in bianco|v:ARE|بدون سس و ادویه غذا خوردن|Quando sto male *mangio in bianco*.|وقتی مریضم غذای ساده می‌خورم.
+Naturalmente|adv|طبیعتاً|*Naturalmente* vengo!|البته که می‌آیم!
+Tra|prep|تا|Parto *tra* due giorni.|دو روز دیگر می‌روم.
+Rivolgersi|v:ERE|مراجعه کردن|Può *rivolgersi* alla segreteria.|می‌توانید به دبیرخانه مراجعه کنید.
+Raffreddato|a4|سرماخورده|Oggi sono *raffreddato*.|امروز سرما خورده‌ام.
+Cappello|nm:cappelli|کلاه|Metto il *cappello* al sole.|زیر آفتاب کلاه می‌گذارم.
+Evitare|v:ARE|دوری کردن ز|*Evito* il sole di mezzogiorno.|از آفتاب ظهر دوری می‌کنم.
+Medicinale|nm:medicinali|دارو، دارویی|Prendo un *medicinale* per la tosse.|یک دارو برای سرفه می‌خورم.
+Rilassarsi|v:ARE|ریلکس کردن|Voglio *rilassarmi* un po'.|می‌خواهم کمی استراحت کنم.
+Squadra|nf:squadre|تیم|La mia *squadra* vince sempre.|تیم من همیشه می‌برد.
+Tai chi|nm:=|تای چی|Faccio *tai chi* al parco.|در پارک تای‌چی کار می‌کنم.
+Macché!|intj|معلومه که نه! ابدا!|Sei stanco? — *Macché!*|خسته‌ای؟ — نه بابا!
+Evidentemente|adv|ظاهراً|*Evidentemente* hai ragione.|ظاهراً حق با توست.
+Probabilmente|adv|احتمالاً|*Probabilmente* piove domani.|احتمالاً فردا باران می‌بارد.

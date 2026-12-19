@@ -1,0 +1,32 @@
+Comportamento|nm:comportamenti|رفتار|Il suo *comportamento* è educato.|رفتار او مؤدبانه است.
+Corretto|a4|صحیح|La risposta è *corretta*.|جواب درست است.
+Notare|v:ARE|مشاهده کردن، دیده شدن|*Noto* che sei stanco.|می‌بینم که خسته‌ای.
+Presenza|nf:presenze|حضور|La tua *presenza* è importante.|حضور تو مهم است.
+Commento|nm:commenti|تفسیر، نظر|Scrivo un *commento* sul film.|درباره فیلم یک نظر می‌نویسم.
+Proprio|a4:proprio|هم، همین|Questo è il mio *proprio* libro.|این کتاب خودم است.
+Carta|nf:carte|کاغذ، بسته|Ho bisogno di *carta* e penna.|به کاغذ و خودکار نیاز دارم.
+Fastidioso|a4|خسته کننده، کسل کننده|Il rumore è *fastidioso*.|سر و صدا آزاردهنده است.
+Una volta|loc|وقتی که|*Una volta* andavo spesso al cinema.|قبلاً زیاد به سینما می‌رفتم.
+Posizione|nf:posizioni|موقعیت|Questa è una buona *posizione*.|این موقعیت خوبی است.
+Mantenere|v:ERE|نگه داشتن|*Mantengo* la calma.|آرامشم را حفظ می‌کنم.
+Muovere|v:ERE|تکان دادن|Non *muovere* la mano!|دستت را تکان نده!
+Continuamente|adv|دائماً|Lui parla *continuamente*.|او مدام حرف می‌زند.
+Tossire|v:IRE|سرفه کردن|Quando *tossisco*, bevo tè caldo.|وقتی سرفه می‌کنم، چای گرم می‌نوشم.
+Starnutire|v:IRE|عطسه کردن|*Starnutisco* per il freddo.|از سرما عطسه می‌کنم.
+Schermo|nm:schermi|پرده سینما|Lo *schermo* del cinema è grande.|پرده سینما بزرگ است.
+Monumento|nm:monumenti|اثر تاریخی|Il Colosseo è un *monumento*.|کولوسئوم یک بنای تاریخی است.
+Ad alta voce|loc|با صدای بلند|Leggo *ad alta voce*.|با صدای بلند می‌خوانم.
+Obbligo|nm:obblighi|اجبار|Non c'è *obbligo* di venire.|اجباری برای آمدن نیست.
+Puntuale|a2|سر وقت|Il treno è *puntuale*.|قطار سر وقت است.
+Rispetto|nm:rispetti|احترام|Ho *rispetto* per i vecchi.|به سالمندان احترام می‌گذارم.
+Verso|prep|نسبت به|Sono gentile *verso* tutti.|با همه مهربانم.
+Poltrona|nf:poltrone|صندلی|Mi siedo sulla *poltrona*.|روی صندلی راحتی می‌نشینم.
+Occupato|a4|پر|Il posto è *occupato*.|جا پر است.
+Inoltre|adv|به علاوه|*Inoltre*, c'è anche una piscina.|علاوه بر این، یک استخر هم هست.
+Sicuramente|adv|مطمئناً|*Sicuramente* vengo alla festa.|حتماً به جشن می‌آیم.
+Utile|a2|مفید|Questo dizionario è *utile*.|این فرهنگ لغت مفید است.
+Spegnere|v:ERE|خاموش کردن|*Spegni* il telefono, per favore.|لطفاً گوشی را خاموش کن.
+Per un paio d’ore|loc|برای چند ساعتی|Riposo *per un paio d'ore*.|یکی دو ساعت استراحت می‌کنم.
+Dare fastidio|v:ARE|اذیت کردن|Il fumo mi *dà fastidio*.|دود مرا اذیت می‌کند.
+Che serata!|phr|چه شبی!|*Che serata!* Mi sono divertito molto.|چه شبی! خیلی خوش گذشت.
+Puntuale|a2|سر وقت|Sei sempre *puntuale*.|تو همیشه سر وقت هستی.

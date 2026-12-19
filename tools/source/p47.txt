@@ -1,0 +1,29 @@
+Scrivania|nf:scrivanie|میز تحریر|Studio alla *scrivania*.|پشت میز تحریر درس می‌خوانم.
+Lavandino|nm:lavandini|سینک ظرفشویی|I piatti sono nel *lavandino*.|ظرف‌ها در سینک است.
+Cucina a gas|nf:cucina a gas,cucine a gas|گاز|Cucino con la *cucina a gas*.|با گاز آشپزی می‌کنم.
+Scambiare|v:ARE|معاوضه کردن|Voglio *scambiare* questo regalo.|می‌خواهم این کادو را عوض کنم.
+Supporre|v:ERE|تصور کردن|*Suppongo* che sia vero.|فرض می‌کنم درست باشد.
+Controllo|nm:controlli|نظارت، کنترل|Faccio un *controllo* dal medico.|پیش پزشک چکاپ می‌کنم.
+Conveniente|a2|مناسب|Il prezzo è *conveniente*.|قیمت مناسب است.
+Se lo dici tu|phr|هر چی تو بگی|Va bene, *se lo dici tu*.|باشه، هر چه تو بگویی.
+Affermazione|nf:affermazioni|بیان، گفتار|Questa *affermazione* è vera.|این گفته درست است.
+È tenuta meglio|phr|بهتر نگه داشته شده|Questa casa *è tenuta meglio*.|این خانه بهتر نگهداری شده است.
+Credere|v:ERE|فکر کردن|*Credo* di sì.|فکر می‌کنم بله.
+Secondo me|loc|به نظر من|*Secondo me*, è giusto.|به نظر من درست است.
+Per me|loc|به نظر من|*Per me*, va bene.|برای من خوب است.
+Ruolo|nm:ruoli|نقش|Ha un *ruolo* importante.|او نقش مهمی دارد.
+Punto di vista|nm:punto di vista,punti di vista|نقطه نظر|Rispetto il tuo *punto di vista*.|به نقطه‌نظر تو احترام می‌گذارم.
+Dissuadere|v:ERE|منصرف کردن|Voglio *dissuaderti* dal partire.|می‌خواهم تو را از رفتن منصرف کنم.
+Trovare|v:ARE|به نظر رسیدن|*Trovo* il film noioso.|فیلم را کسل‌کننده می‌دانم.
+Sposato|a4|متأهل|Mio fratello è *sposato*.|برادرم متأهل است.
+Impressione|nf:impressioni|اثر، تأثیر|Ho una buona *impressione* di lui.|تأثیر خوبی از او دارم.
+Prestare|v:ARE|قرض دادن|Ti *presto* il mio libro.|کتابم را به تو قرض می‌دهم.
+Vicino|nm:vicini|همسایه|Il mio *vicino* è simpatico.|همسایه‌ام خوش‌برخورد است.
+Arredamento|nm:arredamenti|مبلمان|L'*arredamento* della casa è moderno.|دکوراسیون خانه مدرن است.
+Rivista|nf:riviste|مجله|Leggo una *rivista* di moda.|یک مجله مد می‌خوانم.
+Specializzato|a4|تخصصی|È un negozio *specializzato*.|این یک مغازه تخصصی است.
+Intervistatore|nm:intervistatori|مصاحبه کننده|L'*intervistatore* fa una domanda.|مصاحبه‌گر یک سؤال می‌پرسد.
+Migliaia|nm:migliaio,migliaia!f|هزاران|*Migliaia* di turisti visitano Roma.|هزاران گردشگر از رم دیدن می‌کنند.
+Raggruppato|a4|جمع آوری شده|I dati sono *raggruppati*.|داده‌ها دسته‌بندی شده‌اند.
+Ricercatore|nm:ricercatori|محقق|Mio fratello è *ricercatore*.|برادرم محقق است.
+Tipologia|nf:tipologie|گونه شناسی|Che *tipologia* di casa cerchi?|چه نوع خانه‌ای دنبالش هستی؟

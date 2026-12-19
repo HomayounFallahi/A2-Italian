@@ -1,0 +1,34 @@
+Irritabile|a2|تند مزاج|Lei è molto *irritabile* la mattina.|او صبح‌ها خیلی زودرنج است.
+Nervoso|a4|عصبی|Oggi sono *nervoso*.|امروز عصبی هستم.
+Interessi|nm:interesse,interessi|علایق|Quali sono i tuoi *interessi*?|علایق تو چیست؟
+Intellettuale|a2|روشن فکری|Mio padre è un uomo *intellettuale*.|پدرم مردی روشنفکر است.
+Cancro|nm:cancri|سرطان|Il *Cancro* è un segno d'acqua.|سرطان یک برج آبی است.
+Mondo|nm:mondi|جهان|Voglio viaggiare nel *mondo*.|می‌خواهم دور دنیا سفر کنم.
+Leone|nm:leoni|اسد|Il *Leone* è un segno di fuoco.|اسد یک برج آتشی است.
+Passionale|a2|رمانتیک، پرشور|Mia sorella è *passionale*.|خواهرم پرشور است.
+Fidarsi di|v:ARE|اطمینان کردن به|*Mi fido di* te.|به تو اعتماد دارم.
+Bilancia|nf:bilance|میزان|La *Bilancia* è un segno d'aria.|میزان یک برج بادی است.
+Vergine|nf:vergini|سنبله|La *Vergine* è un segno di terra.|سنبله یک برج خاکی است.
+decisione|nf:decisioni|تصمیم|Prendo una *decisione* oggi.|امروز یک تصمیم می‌گیرم.
+Parsimonioso|a4|صرفه جو|Il mio amico è *parsimonioso*.|دوستم صرفه‌جوست.
+Amante|a2|دوست دار|Sono *amante* della musica.|من عاشق موسیقی هستم.
+Sicuro di sé|a4:sicuro|اطمینان به خود|Marco è *sicuro di sé*.|مارکو به خودش اطمینان دارد.
+Nonostante|prep|هرچند، گرچه|*Nonostante* la pioggia, usciamo.|با وجود باران بیرون می‌رویم.
+Grazie a|prep|به لطف|*Grazie a* te, ho finito presto.|به لطف تو زود تمام کردم.
+Simpatia|nf:simpatie|رقت، دلسوزی|Ho molta *simpatia* per lei.|به او علاقه زیادی دارم.
+Sagittario|nm:sagittari|برج قوس|Il *Sagittario* ama viaggiare.|قوس سفر کردن را دوست دارد.
+Legato a|a4:legato|وابسته به|Sono molto *legato* alla mia famiglia.|من به خانواده‌ام خیلی وابسته‌ام.
+Tradizione|nf:tradizioni|سنت|Questa è una *tradizione* italiana.|این یک سنت ایتالیایی است.
+Regolare|a2|معمولی، عادی|Faccio una vita *regolare*.|زندگی منظمی دارم.
+Capricorno|nm:capricorni|برج جدی|Il *Capricorno* è un segno serio.|جدی برجی جدی است.
+Pessimista|a:pessimista,pessimista,pessimisti,pessimiste|آدم بدبین|Lui è sempre *pessimista*.|او همیشه بدبین است.
+Acquario|nm:acquari|دلو|L'*Acquario* è un segno d'aria.|دلو یک برج بادی است.
+D’accordo|loc|موافق|Va bene, sono *d'accordo*.|باشه، موافقم.
+Realizzare|v:ARE|اجرا کردن، انجام دادن|Voglio *realizzare* un sogno.|می‌خواهم یک رؤیا را به واقعیت برسانم.
+Pesci|nm:pesce,pesci|حوت|I *Pesci* amano il mare.|حوت دریا را دوست دارد.
+Divertimento|nm:divertimenti|سرگرمی|Il nuoto è un buon *divertimento*.|شنا سرگرمی خوبی است.
+Marrone|a2|قهوه ای|Ho gli occhi *marroni*.|چشم‌هایم قهوه‌ای است.
+Bretelle|nf:bretella,bretelle|بند شلوار|Porto i pantaloni con le *bretelle*.|شلوار را با بند می‌پوشم.
+Moro|a4|چشم و ابرو مشکی|Mio fratello è *moro*.|برادرم مو و چشم تیره دارد.
+Regista|nm:registi|کارگردان|Il *regista* è molto famoso.|کارگردان خیلی معروف است.
+Bellezza|nf:bellezze|زیبایی|Ammiro la *bellezza* del mare.|زیبایی دریا را تحسین می‌کنم.

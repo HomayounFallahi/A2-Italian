@@ -1,0 +1,31 @@
+Impegnato|a4|استخدام شده|Sono molto *impegnato* questa settimana.|این هفته خیلی مشغولم.
+A tempo parziale|loc|نیمه وقت|Lavoro *a tempo parziale*.|نیمه‌وقت کار می‌کنم.
+Evidente|a2|معلوم، واضح|La differenza è *evidente*.|تفاوت واضح است.
+Struttura|nf:strutture|ساختار|La *struttura* della frase è semplice.|ساختار جمله ساده است.
+Occupazione|nf:occupazioni|شغل، کار|Cerco un'*occupazione*.|دنبال شغل می‌گردم.
+Numeroso|a4|متعدد، زیاد|Ho una famiglia *numerosa*.|من خانواده پرجمعیتی دارم.
+Prestigio|nm:prestigi|نفوذ، اعتبار|Questo lavoro ha molto *prestigio*.|این شغل اعتبار زیادی دارد.
+Potere|nm:poteri|قدرت|Il *potere* è nelle sue mani.|قدرت در دستان اوست.
+Elevato|a4|عالی رتبه|Lo stipendio è *elevato*.|حقوق بالاست.
+Il carico di lavoro|nm:carico di lavoro,carichi di lavoro|بار کاری|Il *carico di lavoro* è pesante.|حجم کار سنگین است.
+Aggravare|v:ARE|شدید شدن|Il rumore *aggrava* il mal di testa.|سر و صدا سردرد را بدتر می‌کند.
+Cura|nf:cure|مراقبت|Ho *cura* dei miei fiori.|از گل‌هایم مراقبت می‌کنم.
+Appena|adv|به سختی|Ho *appena* finito.|همین الان تمام کردم.
+Faccende di casa|nf:faccenda di casa,faccende di casa|کارهای خانه|Faccio le *faccende di casa*.|کارهای خانه را انجام می‌دهم.
+Fattore|nm:fattori|عامل|Il tempo è un *fattore* importante.|زمان یک عامل مهم است.
+Importanza|nf:importanze|اهمیت|Questa cosa ha molta *importanza*.|این موضوع اهمیت زیادی دارد.
+Stipendio|nm:stipendi|حقوق|Il mio *stipendio* è buono.|حقوقم خوب است.
+Vicinanza|nf:vicinanze|نزدیکی|La *vicinanza* alla stazione è comoda.|نزدیکی به ایستگاه راحت است.
+Datore di lavoro|nm:datore di lavoro,datori di lavoro|کارفرما|Il mio *datore di lavoro* è gentile.|کارفرمایم مهربان است.
+Flessibilità|nf:=|انعطاف پذیری|Cerco *flessibilità* negli orari.|دنبال انعطاف در ساعت کاری هستم.
+Avanzamento di carriera|nm:avanzamento di carriera,avanzamenti di carriera|پیشرفت کاری|Voglio un *avanzamento di carriera*.|می‌خواهم ارتقای شغلی داشته باشم.
+Contratto|nm:contratti|قرارداد|Leggo il *contratto* con attenzione.|قرارداد را با دقت می‌خوانم.
+Apprendere|v:ERE|یاد گرفتن|Voglio *apprendere* una nuova lingua.|می‌خواهم یک زبان جدید یاد بگیرم.
+Creatività|nf:=|خلاقیت|Mi piace la *creatività*.|خلاقیت را دوست دارم.
+Da oltre|loc|از بیش از|Studio italiano *da oltre* un anno.|بیش از یک سال است که ایتالیایی می‌خوانم.
+Avvocato|nm:avvocati|وکیل|Mio zio è *avvocato*.|دایی‌ام وکیل است.
+Traduttore|nm:traduttori|مترجم|Il *traduttore* lavora da casa.|مترجم از خانه کار می‌کند.
+Istituzione|nf:istituzioni|مؤسسه|La scuola è un'*istituzione*.|مدرسه یک نهاد است.
+Cittadino|nm:cittadini|شهروند|Sono *cittadino* italiano.|من شهروند ایتالیا هستم.
+Aspetto positivo|nm:aspetto positivo,aspetti positivi|جنبه مثبت|Ogni cosa ha un *aspetto positivo*.|هر چیزی یک جنبه مثبت دارد.
+Aspetto negativo|nm:aspetto negativo,aspetti negativi|جنبه منفی|Questo è l'*aspetto negativo*.|این جنبه منفی است.

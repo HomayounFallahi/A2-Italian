@@ -1,0 +1,32 @@
+Indeciso|a4|دودل، مردد|Sono *indeciso* sul menu.|درباره منو مردد هستم.
+Noleggiare|v:ARE|اجاره کردن|Voglio *noleggiare* una bicicletta.|می‌خواهم یک دوچرخه اجاره کنم.
+Proseguire|v:IRE|ادامه دادن|*Proseguo* dritto per la strada.|مستقیم در خیابان ادامه می‌دهم.
+Verso|prep|حدود|Arrivo *verso* le otto.|حدود ساعت هشت می‌رسم.
+Guidare|v:ARE|رانندگی کردن|Mio padre *guida* bene.|پدرم خوب رانندگی می‌کند.
+Negozietto|nm:negozietti|مغازه کوچک|Compro il pane nel *negozietto*.|نان را از مغازه کوچک می‌خرم.
+Spezie|nf:spezia,spezie|ادویه|Uso molte *spezie* in cucina.|در آشپزی ادویه زیاد استفاده می‌کنم.
+Pulito|a4|تمیز|La camera è *pulita*.|اتاق تمیز است.
+Disavventura|nf:disavventure|اتفاق بد|Ho avuto una *disavventura* in viaggio.|در سفر یک اتفاق ناخوشایند داشتم.
+Rotto|a4|خراب|Il telefono è *rotto*.|گوشی خراب است.
+Sorpresa|nf:sorprese|تعجب|Ho una *sorpresa* per te.|یک سورپرایز برایت دارم.
+Dispiacere|v:ERE|تأسف، ناراحتی|Mi *dispiace* molto.|خیلی متأسفم.
+Ma non mi dire!|phr|نگو!|Hai vinto? *Ma non mi dire!*|بردی؟ نگو!
+Roba da matti!|phr|باورنکردنیه!|*Roba da matti!* Che caos!|باورنکردنی است! چه آشفته‌بازاری!
+Dici sul serio?|phr|جدی میگی؟|Parti domani? *Dici sul serio?*|فردا می‌روی؟ جدی می‌گویی؟
+Che disastro!|phr|چه مصیبتی!|*Che disastro!* Ho perso il treno.|چه مصیبتی! قطار را از دست دادم.
+Che guaio!|phr|چه دردسری!|*Che guaio!* Non trovo le chiavi.|چه دردسری! کلیدها را پیدا نمی‌کنم.
+Che sfortuna!|phr|چه بدشانسی!|*Che sfortuna!* Piove.|چه بدشانسی! باران می‌آید.
+Raggiungere|v:ERE|رسیدن|Voglio *raggiungere* la spiaggia.|می‌خواهم به ساحل برسم.
+Punto d’imbarco|nm:punto d'imbarco,punti d'imbarco|لنگرگاه|Il *punto d'imbarco* è al porto.|محل سوار شدن در بندر است.
+Particolare|a2|خاص|Questo è un giorno *particolare*.|این یک روز خاص است.
+Anniversario|nm:anniversari|سالگرد|Oggi è il nostro *anniversario*.|امروز سالگرد ماست.
+Imbarcarsi|v:ARE|سوار کشتی شدن|*Ci imbarchiamo* alle nove.|ساعت نه سوار کشتی می‌شویم.
+Volerci|v:ERE|لازم بودن|*Ci vuole* un'ora.|یک ساعت زمان لازم است.
+Caso|nm:casi|مورد|In questo *caso* aspetto.|در این صورت صبر می‌کنم.
+Considerare|v:ARE|در نظر گرفتن|Devo *considerare* il prezzo.|باید قیمت را در نظر بگیرم.
+Più o meno|loc|کم و بیش|Sono *più o meno* le tre.|تقریباً ساعت سه است.
+Intorno a|prep|حدود|Arrivo *intorno alle* sei.|حدود ساعت شش می‌رسم.
+Traghetto|nm:traghetti|کشتی فرابر|Prendiamo il *traghetto* per l'isola.|برای رفتن به جزیره کشتی می‌گیریم.
+Partenza|nf:partenze|حرکت|La *partenza* è alle sette.|حرکت ساعت هفت است.
+Durata|nf:durate|مدت، طول|La *durata* del viaggio è due ore.|مدت سفر دو ساعت است.
+Arrivo|nm:arrivi|ورود|L'*arrivo* è alle dieci.|ورود ساعت ده است.

@@ -1,0 +1,32 @@
+Romanzo|nm:romanzi|رمان|Leggo un *romanzo* in italiano.|یک رمان به ایتالیایی می‌خوانم.
+Russo|a4|روسی|Il mio amico è *russo*.|دوستم روس است.
+Scrittrice|nf:scrittrici|نویسنده زن|La mia *scrittrice* preferita è italiana.|نویسنده مورد علاقه من ایتالیایی است.
+Alcuno|det|برخی|Non ho *alcun* problema.|من هیچ مشکلی ندارم.
+Malato|a4|مریض|Mia figlia è *malata*.|دخترم مریض است.
+Arrabbiarsi|v:ARE|عصبانی شدن|Non *mi arrabbio* mai.|من هیچ‌وقت عصبانی نمی‌شوم.
+Raramente|adv|به ندرت|*Raramente* mangio la carne.|به ندرت گوشت می‌خورم.
+Nato|a4|متولد شده|Sono *nato* a Milano.|من در میلان به دنیا آمده‌ام.
+Nascere|v:ERE|به دنیا آمدن، متولد شدن|Il bambino *nasce* oggi.|بچه امروز به دنیا می‌آید.
+Lasciare|v:ARE|ترک کردن|*Lascio* la chiave sul tavolo.|کلید را روی میز می‌گذارم.
+Bugia|nf:bugie|دروغ|Non dire *bugie*!|دروغ نگو!
+Inserire|v:IRE|درج کردن، جا دادن|Devo *inserire* la password.|باید رمز عبور را وارد کنم.
+Descrizione|nf:descrizioni|توصیف|Scrivo la *descrizione* della casa.|توصیف خانه را می‌نویسم.
+Un paio di|loc|یه چند تایی|Torno tra *un paio di* giorni.|یکی دو روز دیگر برمی‌گردم.
+Tavolino|nm:tavolini|میز کوچک|Il caffè è sul *tavolino*.|قهوه روی میز کوچک است.
+Riquadro|nm:riquadri|کادر|Scrivo la risposta nel *riquadro*.|جواب را در کادر می‌نویسم.
+Alterare|v:ARE|تغییر دادن|Non devi *alterare* i dati.|نباید داده‌ها را تغییر دهی.
+Tabella|nf:tabelle|جدول|Guardo la *tabella* dei prezzi.|جدول قیمت‌ها را نگاه می‌کنم.
+Tavolone|nm:tavoloni|میز بزرگ|In cucina c'è un *tavolone*.|در آشپزخانه یک میز بزرگ هست.
+Ragazzone|nm:ragazzoni|پسر بزرگ و بالغ|Tuo figlio è già un *ragazzone*.|پسرت حالا یک جوان درشت‌هیکل است.
+Quadernino|nm:quadernini|دفتر یادداشت|Scrivo i numeri nel *quadernino*.|عددها را در دفترچه می‌نویسم.
+Paesone|nm:paesoni|ده بزرگ|Il mio paese è un *paesone*.|شهرک من یک ده بزرگ است.
+Ragazzino|nm:ragazzini|پسر بچه|Il *ragazzino* gioca a pallone.|پسربچه فوتبال بازی می‌کند.
+Quadernone|nm:quadernoni|دفتر بزرگ|Ho un *quadernone* per la scuola.|من یک دفتر بزرگ برای مدرسه دارم.
+Gattino|nm:gattini|گربه کوچک|Il *gattino* dorme sul divano.|بچه‌گربه روی مبل می‌خوابد.
+Gattone|nm:gattoni|گربه بزرگ|Il mio *gattone* mangia molto.|گربه بزرگم خیلی می‌خورد.
+Montone|nm:montoni|قوچ|Il *montone* è nel campo.|قوچ در مزرعه است.
+Monte|nm:monti|کوه|Vado in montagna sul *monte*.|به کوه می‌روم.
+Torrone|nm:torroni|نوعی شیرینی (شبیه گز)|A Natale mangio il *torrone*.|کریسمس نوگا (شیرینی گز مانند) می‌خورم.
+Tacchino|nm:tacchini|بوقلمون|Mangiamo il *tacchino* a Natale.|کریسمس بوقلمون می‌خوریم.
+Burrone|nm:burroni|دره عمیق|Il sentiero passa vicino al *burrone*.|مسیر کنار دره عمیق می‌گذرد.
+Dolce|a2|شیرینی|Il caffè è troppo *dolce*.|قهوه خیلی شیرین است.

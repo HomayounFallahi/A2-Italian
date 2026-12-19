@@ -1,0 +1,31 @@
+Pelliccia|nf:pellicce|پالتو پوست|Questa *pelliccia* è molto costosa.|این پالتو پوست خیلی گران است.
+Cappello|nm:cappelli|کلاه|Metto il *cappello* perché fa freddo.|کلاه می‌گذارم چون سرد است.
+I sandali|nm:sandalo,sandali|سندل|In estate porto i *sandali*.|تابستان سندل می‌پوشم.
+Cintura|nf:cinture|کمربند|Questa *cintura* è di pelle.|این کمربند چرمی است.
+Pesante|a2|ضخیم، سنگین|Il cappotto è *pesante*.|پالتو سنگین است.
+Corto|a4|کوتاه|La gonna è troppo *corta*.|دامن خیلی کوتاه است.
+Largo|a4|گشاد، پهن|Questi pantaloni sono *larghi*.|این شلوارها گشاد هستند.
+Sciarpa|nf:sciarpe|شال گردن|Ho una *sciarpa* rossa.|من یک شال گردن قرمز دارم.
+Gusto|nm:gusti|سلیقه|Abbiamo gli stessi *gusti*.|ما سلیقه‌های یکسانی داریم.
+Negozio di calzature|nm:negozio di calzature,negozi di calzature|مغازه کفش فروشی|C'è un *negozio di calzature* in centro.|در مرکز شهر یک کفش‌فروشی هست.
+Mocassini|nm:mocassino,mocassini|کفش کالج|Porto i *mocassini* in ufficio.|در اداره کفش کالج می‌پوشم.
+Verificare|v:ARE|کنترل کردن، تائید کردن|Devo *verificare* il prezzo.|باید قیمت را کنترل کنم.
+Provare|v:ARE|امتحان کردن، پرو کردن|Posso *provare* questa giacca?|می‌توانم این ژاکت را پرو کنم؟
+Prezzo|nm:prezzi|قیمت|Il *prezzo* è giusto.|قیمت مناسب است.
+Spendere|v:ERE|خرج کردن|Non voglio *spendere* troppo.|نمی‌خواهم زیاد خرج کنم.
+Che ne dici?|phr|نظرت چیه؟|Questa camicia è bella. *Che ne dici?*|این پیراهن قشنگ است. نظرت چیه؟
+Sconto|nm:sconti|تخفیف|Oggi c'è uno *sconto* del dieci per cento.|امروز ده درصد تخفیف هست.
+Ragionevole|a2|معقول|Il prezzo è *ragionevole*.|قیمت معقول است.
+Stretto|a4|تنگ|Queste scarpe sono *strette*.|این کفش‌ها تنگ هستند.
+Sotto|prep|زیر|Il gatto è *sotto* il tavolo.|گربه زیر میز است.
+Imperativo|nm:imperativi|وجه امری|L'*imperativo* è facile.|وجه امری آسان است.
+Pubblicità|nf:=|تبلیغ، تبلیغات|Questa *pubblicità* è divertente.|این تبلیغ بامزه است.
+Acquistare|v:ARE|خرید کردن|Voglio *acquistare* una borsa.|می‌خواهم یک کیف بخرم.
+Leggero|a4|نازک، سبک|Questa giacca è *leggera*.|این ژاکت سبک است.
+Centro commerciale|nm:centro commerciale,centri commerciali|مرکز خرید|Andiamo al *centro commerciale*.|به مرکز خرید می‌رویم.
+Opinione|nf:opinioni|نظر|Qual è la tua *opinione*?|نظر تو چیست؟
+Il punto di vista|nm:punto di vista,punti di vista|نقطه نظر|Ho un altro *punto di vista*.|من نقطه‌نظر دیگری دارم.
+Favorevole|a2|موافق|Sono *favorevole* a questa idea.|من با این ایده موافقم.
+Apertura|nf:aperture|بازگشایی|L'*apertura* del negozio è alle nove.|بازگشایی مغازه ساعت نه است.
+Domenicale|a2|مربوط به یکشنبه|Faccio una passeggiata *domenicale*.|یک پیاده‌روی یکشنبه‌ای می‌کنم.
+Questione|nf:questioni|مسئله، موضوع|Questa è una *questione* importante.|این یک موضوع مهم است.

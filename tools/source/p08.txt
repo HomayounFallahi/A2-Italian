@@ -1,0 +1,31 @@
+Ghepardo|nm:ghepardi|یوزپلنگ|Il *ghepardo* corre molto veloce.|یوزپلنگ خیلی سریع می‌دود.
+Identificarsi|v:ARE|خود را یکی دانستن|Mi *identifico* con questo personaggio.|من خودم را با این شخصیت یکی می‌دانم.
+Forte|a2|قوی|Mio padre è molto *forte*.|پدرم خیلی قوی است.
+Farfalla|nf:farfalle|پروانه|Una *farfalla* vola nel giardino.|یک پروانه در باغ پرواز می‌کند.
+Rimanere|v:ERE|باقی ماندن|Oggi *rimango* a casa.|امروز در خانه می‌مانم.
+Odiato|a4|منفور|Il lunedì è il giorno più *odiato*.|دوشنبه منفورترین روز است.
+Comparire|v:IRE|ظاهر شدن|Il sole *compare* dalle nuvole.|خورشید از پشت ابرها ظاهر می‌شود.
+Maggiore|a2|بزرگ تر|Mio fratello *maggiore* ha trent'anni.|برادر بزرگ‌ترم سی سال دارد.
+Sondaggio|nm:sondaggi|نظرسنجی، بررسی|Faccio un *sondaggio* in classe.|در کلاس یک نظرسنجی انجام می‌دهم.
+Nota|nf:note|یادداشت|Scrivo una *nota* sul quaderno.|روی دفتر یک یادداشت می‌نویسم.
+Diffuso|a4|رایج|Questo cane è molto *diffuso*.|این سگ خیلی رایج است.
+Da piccolo/a|loc|وقتی بچه بودم|*Da piccola* abitavo in campagna.|وقتی بچه بودم در روستا زندگی می‌کردم.
+Adatto|a4|مناسب|Questo libro è *adatto* ai bambini.|این کتاب برای بچه‌ها مناسب است.
+Ricordare|v:ARE|یادآوری کردن|*Ricordo* il tuo nome.|اسم تو را یادم هست.
+Viziare|v:ARE|لوس کردن|La nonna *vizia* i nipoti.|مادربزرگ نوه‌ها را لوس می‌کند.
+Essere allergico a|v:ERE|حساسیت داشتن به|Sono *allergico* ai gatti.|من به گربه‌ها حساسیت دارم.
+Accompagnare|v:ARE|همراهی کردن|*Accompagno* mia madre al mercato.|مادرم را تا بازار همراهی می‌کنم.
+Incredibile|a2|باورنکردنی|Questa storia è *incredibile*.|این داستان باورنکردنی است.
+Riuscire a|v:IRE|توانستن|Non *riesco* a dormire.|نمی‌توانم بخوابم.
+Riconoscere|v:ERE|تشخیص دادن|*Riconosco* la tua voce.|صدای تو را تشخیص می‌دهم.
+Rumore|nm:rumori|سر و صدا|Sento un *rumore* strano.|صدای عجیبی می‌شنوم.
+Peccato|nm:peccati|حیف|Che *peccato*, piove!|چه حیف، باران می‌آید!
+Campagna|nf:campagne|حومه شهر|I nonni vivono in *campagna*.|پدربزرگ و مادربزرگ در حومه شهر زندگی می‌کنند.
+Soffrire|v:IRE|رنج بردن|Il gatto *soffre* il caldo.|گربه از گرما رنج می‌برد.
+Dipendere|v:ERE|بستگی داشتن|*Dipende* dal tempo.|بستگی به هوا دارد.
+Ragione|nf:ragioni|حق|Hai *ragione*!|حق با توست!
+Raccontare|v:ARE|تعریف کردن|La nonna *racconta* una storia.|مادربزرگ یک داستان تعریف می‌کند.
+Infanzia|nf:infanzie|دوران کودکی|Ricordo la mia *infanzia*.|دوران کودکی‌ام را به یاد دارم.
+Fattoria|nf:fattorie|مزرعه|Nella *fattoria* ci sono molti animali.|در مزرعه حیوانات زیادی هستند.
+Trascorrere|v:ERE|گذراندن|*Trascorro* le vacanze al mare.|تعطیلات را کنار دریا می‌گذرانم.
+Niente|pron|هیچ چیز|Non ho *niente* da fare.|من هیچ کاری ندارم.

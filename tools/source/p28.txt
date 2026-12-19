@@ -1,0 +1,32 @@
+Sano|a4|سالم|Il cibo *sano* fa bene.|غذای سالم مفید است.
+Rotta|nf:rotte|شکستن|La nave cambia *rotta*.|کشتی مسیرش را عوض می‌کند.
+Abitudine|nf:abitudini|عادت|Ho l'*abitudine* di camminare.|عادت دارم پیاده‌روی کنم.
+Sentire|v:IRE|گوش دادن به|*Sento* la radio.|به رادیو گوش می‌دهم.
+Abitante|nm:abitanti|ساکن|Roma ha molti *abitanti*.|رم ساکنان زیادی دارد.
+Riguardo a|prep|در خصوص|*Riguardo a* ieri, ho una domanda.|درباره دیروز، یک سؤال دارم.
+Alimentazione|nf:alimentazioni|تغذیه|Una buona *alimentazione* è importante.|تغذیه خوب مهم است.
+Intanto|adv|ابتدا|*Intanto* mangiamo, poi parliamo.|فعلاً غذا بخوریم، بعد صحبت کنیم.
+In genere|loc|به طور کلی|*In genere* bevo un caffè.|معمولاً یک قهوه می‌نوشم.
+Stare in forma|v:ARE|رو فرم بودن|Corro per *stare in forma*.|می‌دوم تا سرحال بمانم.
+Legumi|nm:legume,legumi|حبوبات|Mangio *legumi* due volte a settimana.|هفته‌ای دو بار حبوبات می‌خورم.
+Ceci|nm:cece,ceci|نخود|La zuppa di *ceci* è buona.|سوپ نخود خوشمزه است.
+Fagioli|nm:fagiolo,fagioli|لوبیا|Cucino i *fagioli*.|لوبیا می‌پزم.
+Eccetera|adv|غیره|Compro pane, latte, *eccetera*.|نان، شیر و غیره می‌خرم.
+Smettere di|v:ERE|بس کردن، ترک کردن|Voglio *smettere di* fumare.|می‌خواهم سیگار را ترک کنم.
+Fumare|v:ARE|سیگار کشیدن|Non *fumo* mai.|هرگز سیگار نمی‌کشم.
+Allora|adv|در آن وقت|*Allora*, che facciamo?|خب، چه کنیم؟
+Servire|v:IRE|به درد خوردن|Questo non *serve* a niente.|این به هیچ دردی نمی‌خورد.
+Casalinga|nf:casalinghe|خانه دار|Mia zia è *casalinga*.|خاله‌ام خانه‌دار است.
+Arrosto|nm:arrosti|کباب|Mangio l'*arrosto* di pollo.|کباب مرغ می‌خورم.
+Sia...che...|conj|هم...هم...|Mi piace *sia* il tè *che* il caffè.|هم چای را دوست دارم هم قهوه را.
+Specialità|nf:=|غذای ویژه|La lasagna è una *specialità* italiana.|لازانیا یک غذای ویژه ایتالیایی است.
+Si figuri!|intj|قابلی نداشت!|Grazie! — *Si figuri!*|ممنون! — خواهش می‌کنم!
+Saltare|v:ARE|پریدن|Il gatto *salta* sul tavolo.|گربه روی میز می‌پرد.
+Saltare i pasti|v:ARE|حذف کردن غذا|Non devi *saltare i pasti*.|نباید وعده‌های غذایی را حذف کنی.
+Regolarmente|adv|مرتباً|Faccio sport *regolarmente*.|مرتب ورزش می‌کنم.
+Biologico|a4|ارگانیک|Compro frutta *biologica*.|میوه ارگانیک می‌خرم.
+Carota|nf:carote|هویج|Mangio una *carota*.|یک هویج می‌خورم.
+Variare|v:ARE|تغییر دادن|Mi piace *variare* il menu.|دوست دارم منو را تغییر دهم.
+Sedentario|a4|ساکن، بی حرکت|Ho una vita *sedentaria*.|زندگی کم‌تحرکی دارم.
+Forza|nf:forze|قدرت، نیرو|Ho poca *forza* nelle braccia.|در بازوهایم نیروی کمی دارم.
+Seduto|a4|نشسته|Sono *seduto* sul divano.|روی مبل نشسته‌ام.

@@ -1,0 +1,34 @@
+Permettere|v:ERE|اجازه دادن|I miei genitori mi *permettono* di uscire.|پدر و مادرم اجازه می‌دهند بیرون بروم.
+In questione|loc|مربوطه|Il libro *in questione* è sul tavolo.|کتاب مورد بحث روی میز است.
+Nubile|a2|دختر مجرد|Lei è *nubile*.|او مجرد است.
+Risiedere|v:ERE|ساکن بودن|*Risiedo* a Milano.|من ساکن میلان هستم.
+Liceo|nm:licei|دبیرستان|Mia sorella va al *liceo*.|خواهرم به دبیرستان می‌رود.
+Diplomarsi|v:ARE|دیپلم گرفتن|*Mi diplomo* a giugno.|در ژوئن دیپلم می‌گیرم.
+Votazione|nf:votazioni|نمره|La *votazione* finale è cento.|نمره نهایی صد است.
+Quotidianamente|adv|روزانه|Studio *quotidianamente* italiano.|هر روز ایتالیایی می‌خوانم.
+Supporto|nm:supporti|پشتیبانی، حمایت|Ho bisogno di *supporto*.|به پشتیبانی نیاز دارم.
+Aeroporto|nm:aeroporti|فرودگاه|Vado all'*aeroporto* in taxi.|با تاکسی به فرودگاه می‌روم.
+Assistente|nm:assistenti|دستیار|Sono *assistente* di volo.|من مهماندار هواپیما هستم.
+Terra|nf:terre|زمین|Il gatto è per *terra*.|گربه روی زمین است.
+Oltre a|prep|علاوه بر|*Oltre a* inglese, parlo italiano.|علاوه بر انگلیسی، ایتالیایی هم صحبت می‌کنم.
+Rimanere|v:ERE|ماندن|Oggi *rimango* a casa.|امروز در خانه می‌مانم.
+Ulteriore|a2|بیشتر|Ho una domanda *ulteriore*.|یک سؤال دیگر دارم.
+Eventuale|a2|احتمالی، بعدی|Ogni *eventuale* problema, chiamami.|اگر مشکلی پیش آمد، به من زنگ بزن.
+Incontro|nm:incontri|ملاقات|Ho un *incontro* alle due.|ساعت دو یک ملاقات دارم.
+Gentile|a2|مؤدب، بالطف|Il cameriere è molto *gentile*.|گارسون خیلی مؤدب است.
+Attenzione|nf:attenzioni|توجه|*Attenzione* al gradino!|مواظب پله باش!
+Porre|v:ERE|تقدیم کردن|Voglio *porre* una domanda.|می‌خواهم یک سؤال بپرسم.
+Allegato|nm:allegati|ضمیمه|Trovi il file in *allegato*.|فایل را در پیوست پیدا می‌کنی.
+Curriculum vitae|nm:curriculum vitae,curricula vitae|رزومه|Mando il mio *curriculum vitae*.|رزومه‌ام را می‌فرستم.
+Colloquio|nm:colloqui|مصاحبه|Domani ho un *colloquio* di lavoro.|فردا یک مصاحبه کاری دارم.
+Trascrizione|nf:trascrizioni|متن نوشته شده|Leggo la *trascrizione* del testo.|متن پیاده‌شده را می‌خوانم.
+Se non sbaglio|loc|اگر اشتباه نکنم|*Se non sbaglio*, è oggi.|اگر اشتباه نکنم، امروز است.
+Imparare|v:ARE|یاد گرفتن|*Imparo* l'italiano.|ایتالیایی یاد می‌گیرم.
+Pubblico|nm:pubblici|مردم|Il *pubblico* applaude.|تماشاگران تشویق می‌کنند.
+Metterci|v:ERE|زمان صرف کردن|*Ci metto* un'ora per arrivare.|یک ساعت طول می‌کشد تا برسم.
+Collegato|a4|متصل|Il computer è *collegato* a internet.|کامپیوتر به اینترنت وصل است.
+Pentirsi|v:IRE|پشیمان شدن|Non *mi pento* della scelta.|از انتخابم پشیمان نیستم.
+Scelta|nf:scelte|انتخاب|Questa è una buona *scelta*.|این انتخاب خوبی است.
+Candidato/a|nm:candidato,candidati|کاندید|Il *candidato* aspetta fuori.|داوطلب بیرون منتظر است.
+A partire da|prep|از شروع|*A partire da* lunedì lavoro qui.|از دوشنبه اینجا کار می‌کنم.
+Disposto|a4|آماده، حاضر|Sono *disposto* a imparare.|حاضرم یاد بگیرم.

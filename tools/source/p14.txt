@@ -1,0 +1,33 @@
+Almeno|adv|حداقل|Studio *almeno* un'ora al giorno.|حداقل یک ساعت در روز درس می‌خوانم.
+Cucire|v:IRE|دوختن|Mia nonna *cuce* i vestiti.|مادربزرگم لباس می‌دوزد.
+Conoscenza|nf:conoscenze|آشنایی|È un piacere fare la tua *conoscenza*.|از آشنایی با تو خوشحالم.
+Il migliore amico|nm:migliore amico,migliori amici|بهترین دوست|Paolo è il mio *migliore amico*.|پائولو بهترین دوست من است.
+Diverso|a4|متفاوت|Io sono *diverso* da mio fratello.|من با برادرم فرق دارم.
+Articolo|nm:articoli|مقاله|Leggo un *articolo* sul giornale.|یک مقاله در روزنامه می‌خوانم.
+Prossimo|a4|بعدی|Il *prossimo* treno parte alle dieci.|قطار بعدی ساعت ده حرکت می‌کند.
+Giornalistico|a4|مربوط به روزنامه|Lui scrive un testo *giornalistico*.|او یک متن روزنامه‌ای می‌نویسد.
+Immaginare|v:ARE|فرض کردن|*Immagina* una casa grande!|یک خانه بزرگ را تصور کن!
+Contenere|v:ERE|شامل بودن|Questa scatola *contiene* i libri.|این جعبه کتاب‌ها را در خود دارد.
+Esaurito|a4|فروخته شده|Il biglietto è *esaurito*.|بلیت تمام شده است.
+Fuori|adv|بیرون، خارج|Il gatto è *fuori*.|گربه بیرون است.
+Confine|nm:confini|مرز|Il *confine* è vicino.|مرز نزدیک است.
+Fine|nf:fini|پایان|La *fine* del film è bella.|پایان فیلم قشنگ است.
+Vicinissimo|a4|خیلی نزدیک|La stazione è *vicinissima*.|ایستگاه خیلی نزدیک است.
+Raggiungere|v:ERE|رسیدن|Voglio *raggiungere* la stazione.|می‌خواهم به ایستگاه برسم.
+Località|nf:=|محل، مکان|Questa *località* è molto bella.|این محل خیلی قشنگ است.
+Rispetto a|prep|نسبت به|*Rispetto a* ieri fa freddo.|نسبت به دیروز هوا سرد است.
+Registrare|v:ARE|ثبت کردن، نشان دادن|Devo *registrare* il nome.|باید اسم را ثبت کنم.
+In particolar modo|loc|به خصوص|Mi piace la frutta, *in particolar modo* le mele.|میوه را دوست دارم، به‌خصوص سیب.
+Meta|nf:mete|مقصد|La *meta* del viaggio è Roma.|مقصد سفر رم است.
+Destinazione|nf:destinazioni|مقصد|La *destinazione* è lontana.|مقصد دور است.
+Estivo|a4|تابستانی|Porto un vestito *estivo*.|یک لباس تابستانی می‌پوشم.
+Novità|nf:=|تازگی|Ci sono *novità* oggi?|امروز خبر تازه‌ای هست؟
+Regione|nf:regioni|استان|La Toscana è una *regione* bella.|توسکانا یک استان زیباست.
+Costante|a2|دائم|Hai bisogno di un impegno *costante*.|به تلاش مداوم نیاز داری.
+Crescita|nf:crescite|رشد|La *crescita* del bambino è rapida.|رشد بچه سریع است.
+Vacanziere|nm:vacanzieri|مسافر|Il *vacanziere* arriva in treno.|مسافر با قطار می‌رسد.
+Popolare|a2|محبوب|Questo cantante è molto *popolare*.|این خواننده خیلی محبوب است.
+Struttura|nf:strutture|ساختمان|La *struttura* è nuova.|ساختمان نو است.
+Tendenza|nf:tendenze|میل، کشش|C'è una *tendenza* a viaggiare di più.|گرایشی به سفر بیشتر هست.
+Riguardare|v:ARE|مربوط بودن|Questo problema *riguarda* tutti.|این مشکل به همه مربوط می‌شود.
+Programmare|v:ARE|برنامه ریزی کردن|*Programmo* il viaggio per luglio.|سفر را برای ژوئیه برنامه‌ریزی می‌کنم.

@@ -1,0 +1,31 @@
+Non importa|phr|مسئله ای نیست|Hai ritardo? *Non importa*.|دیر کرده‌ای؟ اشکالی ندارد.
+Colonna|nf:colonne|ستون|C'è una *colonna* nella piazza.|در میدان یک ستون هست.
+Venire a trovare|v:IRE|آمدن سر زدن|Domani ti *vengo a trovare*.|فردا به دیدنت می‌آیم.
+Tecnico|nm:tecnici|تکنسین|Il *tecnico* ripara il computer.|تکنسین کامپیوتر را تعمیر می‌کند.
+Venire a prendere|v:IRE|دنبال کسی آمدن|Ti *vengo a prendere* alla stazione.|در ایستگاه دنبالت می‌آیم.
+Ipotetico|a4|فرضی|Questo è un caso *ipotetico*.|این یک موقعیت فرضی است.
+Occupato|a4|مشغول، گرفتار|Oggi sono molto *occupato*.|امروز خیلی گرفتارم.
+Suonare alla porta|v:ARE|زنگ در را زدن|Qualcuno *suona alla porta*.|کسی زنگ در را می‌زند.
+Capo|nm:capi|رئیس|Il mio *capo* è gentile.|رئیسم مهربان است.
+Pacco|nm:pacchi|بسته|Ricevo un *pacco* oggi.|امروز یک بسته می‌گیرم.
+Accento|nm:accenti|لهجه|Hai un *accento* straniero.|لهجه خارجی داری.
+Firma|nf:firme|امضا|Metto la *firma* qui.|امضا را اینجا می‌گذارم.
+Firmare|v:ARE|امضا کردن|Devo *firmare* il contratto.|باید قرارداد را امضا کنم.
+Cassetta delle lettere|nf:cassetta delle lettere,cassette delle lettere|صندوق نامه|C'è una lettera nella *cassetta delle lettere*.|در صندوق پست یک نامه هست.
+Trattamento|nm:trattamenti|رفتار، طرز عمل|Il *trattamento* è molto buono.|رفتار بسیار خوب است.
+Favorire|v:IRE|کمک کردن|La musica *favorisce* il relax.|موسیقی آرامش را تسهیل می‌کند.
+Eccessivo|a4|بیش از حد، بی نهایت|Il prezzo è *eccessivo*.|قیمت بیش از حد است.
+Intensità|nf:=|شدت|L'*intensità* della luce è forte.|شدت نور زیاد است.
+Ritmo|nm:ritmi|ریتم|Questa canzone ha un bel *ritmo*.|این آهنگ ریتم خوبی دارد.
+Europeo|a4|اروپایی|Sono un cittadino *europeo*.|من شهروند اروپایی هستم.
+Sotto pressione|loc|تحت فشار|Al lavoro sono *sotto pressione*.|در محل کار تحت فشار هستم.
+Lavoratore|nm:lavoratori|کارمند|Il *lavoratore* arriva presto.|کارگر زود می‌رسد.
+Autonomamente|adv|به طور مستقل|Lavoro *autonomamente*.|مستقل کار می‌کنم.
+Riposo|nm:riposi|استراحت، تعطیلی|Ho un giorno di *riposo*.|یک روز تعطیل دارم.
+Salire|v:IRE|افزایش یافتن|I prezzi *salgono*.|قیمت‌ها بالا می‌روند.
+Svolgere|v:ERE|انجام دادن|*Svolgo* un lavoro interessante.|کار جالبی انجام می‌دهم.
+Tramite|prep|از طریق|Prenoto *tramite* internet.|از طریق اینترنت رزرو می‌کنم.
+In media|loc|به طور متوسط|*In media* dormo sette ore.|به‌طور میانگین هفت ساعت می‌خوابم.
+UE|nf:UE,-|اتحادیه اروپا|L'*UE* ha molti paesi.|اتحادیه اروپا کشورهای زیادی دارد.
+Unione Europea|nf:Unione Europea,-|اتحادیه اروپا|L'*Unione Europea* ha l'euro.|اتحادیه اروپا یورو دارد.
+Settimanale|a2|هفتگی|Ho una riunione *settimanale*.|یک جلسه هفتگی دارم.

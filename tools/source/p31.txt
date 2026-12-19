@@ -1,0 +1,34 @@
+Epoca|nf:epoche|عصر، دوره|È una storia di un'altra *epoca*.|این داستان یک دوره دیگر است.
+Leggenda|nf:leggende|افسانه|Racconto una *leggenda* antica.|یک افسانه قدیمی تعریف می‌کنم.
+Nobile|a2|اشراف زاده|Lui è un uomo *nobile*.|او مردی اشراف‌زاده است.
+Sfidarsi|v:ARE|یکدیگر را به مبارزه دعوت کردن|I due ragazzi *si sfidano* a scacchi.|دو پسر در شطرنج با هم رقابت می‌کنند.
+Maschera|nf:maschere|ماسک|Metto una *maschera* a Carnevale.|در کارناوال ماسک می‌زنم.
+Rendere|v:ERE|تبدیل کردن|La musica *rende* felici.|موسیقی آدم را شاد می‌کند.
+Curioso|a4|کنجکاو|Il bambino è *curioso*.|بچه کنجکاو است.
+Contrada|nf:contrade|محله|Ogni *contrada* ha una bandiera.|هر محله یک پرچم دارد.
+Gara|nf:gare|مسابقه|Domani c'è una *gara* di corsa.|فردا مسابقه دو هست.
+Correre|v:ERE|دایر بودن|Mi piace *correre* al parco.|دوست دارم در پارک بدوم.
+Bandiera|nf:bandiere|پرچم|La *bandiera* italiana è verde, bianca e rossa.|پرچم ایتالیا سبز، سفید و قرمز است.
+Secolo|nm:secoli|قرن|Siamo nel ventunesimo *secolo*.|ما در قرن بیست‌ویکم هستیم.
+Appassionare|v:ARE|هیجان زده کردن|Questo libro mi *appassiona*.|این کتاب مرا مجذوب می‌کند.
+Ceri|nm:cero,ceri|اسم یک دستگاه|In chiesa ci sono i *ceri*.|در کلیسا شمع‌های بزرگ هست.
+Legno|nm:legni|چوب|Il tavolo è di *legno*.|میز چوبی است.
+Cattedrale|nf:cattedrali|کلیسای جامع|La *cattedrale* è molto grande.|کلیسای جامع خیلی بزرگ است.
+Ceraiolo|nm:ceraioli|سازنده موم|Il *ceraiolo* porta un cero.|شمع‌دار یک شمع بزرگ می‌برد.
+Spalle|nf:spalla,spalle|شانه ها|Ho male alle *spalle*.|شانه‌هایم درد می‌کند.
+Pesante|a2|سنگین|La valigia è *pesante*.|چمدان سنگین است.
+Simile|a2|مشابه|Le due torte sono *simili*.|دو کیک شبیه هم هستند.
+Partecipare|v:ARE|شرکت کردن|Voglio *partecipare* alla gara.|می‌خواهم در مسابقه شرکت کنم.
+Cavaliere|nm:cavalieri|شوالیه|Il *cavaliere* ha un cavallo bianco.|شوالیه یک اسب سفید دارد.
+Colpire|v:IRE|ضربه زدن، کوبیدن|Il giocatore *colpisce* la palla.|بازیکن توپ را می‌زند.
+Bersaglio|nm:bersagli|سیبل|Il *bersaglio* è lontano.|هدف دور است.
+Corteo|nm:cortei|شرکت کننده|Il *corteo* passa per la piazza.|رژه از میدان می‌گذرد.
+Pizzica|nf:pizziche|اسم نوعی رقص|La *pizzica* è una danza del sud.|پیتزیکا یک رقص جنوبی است.
+Taranta|nf:tarante|اسم نوعی قص|La *taranta* è una danza popolare.|تارانتا یک رقص محلی است.
+Si tratta di|loc|راجع به چیزی بودن|*Si tratta di* un problema semplice.|موضوع یک مشکل ساده است.
+Ossessivo|a4|وسوسه انگیز|È un pensiero *ossessivo*.|این یک فکر وسواسی است.
+Danzatore|nm:danzatori|رقاص|Il *danzatore* è molto bravo.|رقصنده خیلی ماهر است.
+Fazzoletto|nm:fazzoletti|دستمال|Ho un *fazzoletto* in tasca.|یک دستمال در جیبم دارم.
+Animare|v:ARE|روح دادن، برانگیختن|La musica *anima* la festa.|موسیقی جشن را پر جنب‌وجوش می‌کند.
+Movimento|nm:movimenti|حرکت|Il *movimento* fa bene.|حرکت مفید است.
+Migliaia|nm:migliaio,migliaia!f|هزاران|Ci sono *migliaia* di persone.|هزاران نفر هستند.

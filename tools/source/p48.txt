@@ -1,0 +1,19 @@
+Dominante|a2|حکم فرما|La cultura *dominante* è questa.|فرهنگ غالب این است.
+Trentenne|a2|سی ساله|Mio fratello è *trentenne*.|برادرم سی‌ساله است.
+Concentrare|v:ARE|متمرکز شدن|Devo *concentrarmi* sullo studio.|باید روی درس تمرکز کنم.
+Abitualmente|adv|به طور معمول|*Abitualmente* mi alzo presto.|معمولاً زود بیدار می‌شوم.
+Quarantenne|a2|چهل ساله|Mia madre è *quarantenne*.|مادرم چهل‌ساله است.
+Cinquantenne|a2|پنجاه ساله|Il mio capo è *cinquantenne*.|رئیسم پنجاه‌ساله است.
+Prevalere|v:ERE|برتری داشتن|Il blu *prevale* nel quadro.|رنگ آبی در تابلو غالب است.
+Rappresentanza|nf:rappresentanze|نمایندگی|Ho la *rappresentanza* della ditta.|من نمایندگی شرکت را دارم.
+Calore|nm:calori|گرما|Sento il *calore* del sole.|گرمای آفتاب را حس می‌کنم.
+Sessantenne|a2|شصت ساله|Mio padre è *sessantenne*.|پدرم شصت‌ساله است.
+Settantenne|a2|هفتاد ساله|Mia nonna è *settantenne*.|مادربزرگم هفتادساله است.
+Notevole|a2|مورد توجه، چشمگیر|Hai fatto un progresso *notevole*.|پیشرفت چشمگیری کرده‌ای.
+Insaputo|a4|بی خبر|Lo faccio a sua *insaputa*.|این کار را بی‌خبر از او می‌کنم.
+Carico di|a4:carico|پر از|La tavola è *carica di* cibo.|میز پر از غذاست.
+Appeso|a4|آویزان|Il quadro è *appeso* al muro.|تابلو به دیوار آویزان است.
+Immancabile|a2|غیر قابل اجتناب|È un appuntamento *immancabile*.|این قراری است که نباید از دست داد.
+Trionfare|v:ARE|پیروز شدن|La mia squadra *trionfa*.|تیم من پیروز می‌شود.
+Arredo|nm:arredi|مبلمان|L'*arredo* è moderno.|اثاثیه مدرن است.
+Appartenere|v:IRE|متعلق بودن|Questo libro *appartiene* a me.|این کتاب مال من است.

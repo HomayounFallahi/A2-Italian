@@ -1,0 +1,33 @@
+Intero|a4|تمام|Ho letto l'*intero* libro.|تمام کتاب را خوانده‌ام.
+Cartello|nm:cartelli|آگهی|Leggo il *cartello* sulla porta.|تابلوی روی در را می‌خوانم.
+Metà|nf:=|نیم، نصفه|Mangio *metà* della pizza.|نصف پیتزا را می‌خورم.
+Giorno festivo|nm:giorno festivo,giorni festivi|روز تعطیل|Domenica è un *giorno festivo*.|یکشنبه روز تعطیل است.
+Ferie|nf:@ferie|مرخصی، تعطیلات|Ad agosto sono in *ferie*.|در ماه اوت مرخصی هستم.
+Addirittura|adv|حتی|Fa *addirittura* trenta gradi!|حتی سی درجه است!
+Indicazione|nf:indicazioni|نشان، خبر|Mi dai un'*indicazione* per la stazione?|می‌توانی مسیر ایستگاه را بگویی؟
+Villeggiatura|nf:villeggiature|ییلاق|Passo la *villeggiatura* in montagna.|تعطیلات را در کوهستان می‌گذرانم.
+Affollato|a4|شلوغ|Il centro è *affollato*.|مرکز شهر شلوغ است.
+Estivo|a4|تابستانی|Ho un lavoro *estivo*.|من یک کار تابستانی دارم.
+Prevedere|v:ERE|پیش بینی کردن|Possiamo *prevedere* il tempo.|می‌توانیم هوا را پیش‌بینی کنیم.
+Danza|nf:danze|رقص|Faccio un corso di *danza*.|یک کلاس رقص می‌روم.
+#LEZIONE 6
+Tavola|nf:tavole|میز غذا|La *tavola* è pronta.|میز غذا آماده است.
+Ricetta|nf:ricette|دستور غذا|Questa *ricetta* è facile.|این دستور غذا آسان است.
+Ispirarsi|v:ARE|الهام گرفتن|*Mi ispiro* alla cucina italiana.|از آشپزی ایتالیایی الهام می‌گیرم.
+Vegetariano|a4|گیاه خوار|Mia sorella è *vegetariana*.|خواهرم گیاه‌خوار است.
+Goloso|a4|خوشمزه، شکمو|Sono *golosa* di cioccolato.|من عاشق شکلات هستم.
+Convincere|v:ERE|متقاعد کردن|Voglio *convincerti* a venire.|می‌خواهم تو را راضی کنم که بیایی.
+Verdure|nf:verdura,verdure|سبزیجات|Mangio molte *verdure*.|سبزیجات زیاد می‌خورم.
+Semplice|a2|ساده|La ricetta è *semplice*.|دستور پخت ساده است.
+Facile|a2|راحت|L'esercizio è *facile*.|تمرین آسان است.
+Esperienza|nf:esperienze|تجربه|Ho *esperienza* in cucina.|در آشپزی تجربه دارم.
+Necessariamente|adv|لزوماً|Non è *necessariamente* vero.|لزوماً درست نیست.
+Crudismo|nm:crudismi|خام خواری|Il *crudismo* è una dieta.|خام‌خواری یک رژیم غذایی است.
+Crudo|a4|خام|Il pesce è *crudo*.|ماهی خام است.
+Foglia|nf:foglie|برگ|La *foglia* è verde.|برگ سبز است.
+Insalata|nf:insalate|کاهو|Mangio un'*insalata* a pranzo.|ناهار یک سالاد می‌خورم.
+Sbagliarsi|v:ARE|در اشتباه بودن|Se non *mi sbaglio*, è lunedì.|اگر اشتباه نکنم، دوشنبه است.
+Di grosso|loc|کاملاً|Questa volta *di grosso* mi sbaglio.|این بار کاملاً اشتباه می‌کنم.
+Mediterraneo|a4|مدیترانه ای|Amo la cucina *mediterranea*.|آشپزی مدیترانه‌ای را دوست دارم.
+Riscoperta|nf:riscoperte|کشف، بازیابی|C'è una *riscoperta* dei sapori antichi.|بازیابی طعم‌های قدیمی در جریان است.
+Stile|nm:stili|سبک|Ha uno *stile* elegante.|او سبک شیکی دارد.

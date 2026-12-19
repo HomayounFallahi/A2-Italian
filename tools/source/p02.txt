@@ -1,0 +1,29 @@
+Abbigliamento|nm:abbigliamenti|پوشاک|Il negozio vende *abbigliamento* per bambini.|مغازه لباس بچگانه می‌فروشد.
+Gonna|nf:gonne|دامن|Ho una *gonna* nera.|من یک دامن مشکی دارم.
+Camicetta|nf:camicette|شومیز|La *camicetta* è bianca.|شومیز سفید است.
+Scarpe basse|nf:scarpa bassa,scarpe basse|کفش پاشنه کوتاه|Preferisco le *scarpe basse*.|کفش پاشنه‌کوتاه را ترجیح می‌دهم.
+Arancione|a2|نارنجی|Mi piace il colore *arancione*.|رنگ نارنجی را دوست دارم.
+Giaccone|nm:giacconi|کاپشن|In montagna porto un *giaccone* pesante.|در کوهستان یک کاپشن سنگین می‌پوشم.
+Pullover|nm:=|پلیور|Questo *pullover* è molto caldo.|این پلیور خیلی گرم است.
+Giovanile|a2|جوانانه|Questa giacca è *giovanile*.|این ژاکت جوانانه است.
+Da uomo|loc|مردانه|Cerco una camicia *da uomo*.|دنبال یک پیراهن مردانه می‌گردم.
+Taglia|nf:taglie|سایز لباس|Che *taglia* porti?|چه سایزی می‌پوشی؟
+Regalo|nm:regali|کادو، هدیه|Questo è un *regalo* per te.|این یک کادو برای توست.
+Mi sembra|loc|به نظرم می رسد|*Mi sembra* una bella idea.|به نظرم ایده خوبی می‌رسد.
+Capo|nm:capi|لباس|Questo *capo* è molto elegante.|این لباس خیلی شیک است.
+Dunque|conj|خب، پس، بنابراین|*Dunque*, che cosa compriamo?|خب، چه چیزی بخریم؟
+Caro|a4|گران|Questo vestito è troppo *caro*.|این لباس خیلی گران است.
+Di ottima qualità|loc|کیفیت عالی|Questa borsa è *di ottima qualità*.|این کیف کیفیت عالی دارد.
+Si vede|loc|معلومه|*Si vede* che sei stanco.|معلومه که خسته‌ای.
+Eventualmente|adv|احتمالاً، در صورت امکان|*Eventualmente* vengo anch'io.|اگر شد، من هم می‌آیم.
+Gli sta bene|loc|بهش میاد|Il cappotto *gli sta bene*.|پالتو به او می‌آید.
+Conservare|v:ARE|نگه داشتن|*Conservo* lo scontrino.|رسید را نگه می‌دارم.
+Scontrino|nm:scontrini|قبض رسید|Ecco lo *scontrino*.|این هم رسید.
+Esprimere|v:ERE|بیان کردن|Posso *esprimere* la mia opinione?|می‌توانم نظرم را بیان کنم؟
+Dubbio|nm:dubbi|شک|Ho un *dubbio*.|من یک شک دارم.
+Articolo|nm:articoli|جنس|Questo *articolo* costa poco.|این جنس ارزان است.
+In base a|prep|بر اساس|*In base a* questo, scelgo la gonna.|بر این اساس، دامن را انتخاب می‌کنم.
+Indicazioni|nf:indicazione,indicazioni|نشانه ها، اطلاعات|Ho bisogno di *indicazioni* per la stazione.|برای ایستگاه راهنمایی لازم دارم.
+Trovare|v:ARE|پیدا کردن، فکر کردن|Non *trovo* le chiavi.|کلیدها را پیدا نمی‌کنم.
+Interpretare|v:ARE|نقش بازی کردن|Lui *interpreta* un medico nel film.|او در فیلم نقش یک پزشک را بازی می‌کند.
+Le scarpe da ginnastica|nf:scarpa da ginnastica,scarpe da ginnastica|کفش ورزشی|Metto le *scarpe da ginnastica*.|کفش ورزشی می‌پوشم.

@@ -1,0 +1,31 @@
+Capitare|v:ARE|اتفاق افتادن|Mi *capita* di arrivare tardi.|گاهی پیش می‌آید که دیر برسم.
+Assistere|v:ERE|حاضر بودن|Oggi *assisto* a una lezione.|امروز در یک کلاس حضور پیدا می‌کنم.
+Episodio|nm:episodi|اتفاق ، حادثه|Guardo un *episodio* della serie.|یک قسمت از سریال را می‌بینم.
+Maleducazione|nf:maleducazioni|بی ادبی|Che *maleducazione*!|چه بی‌ادبی!
+Botteghino|nm:botteghini|باجه بلیط تئاتر|Il *botteghino* apre alle dieci.|باجه بلیت ساعت ده باز می‌شود.
+Disponibile|a2|در دسترس|Il libro è *disponibile* in biblioteca.|کتاب در کتابخانه موجود است.
+Data|nf:date|تاریخ|Qual è la *data* di oggi?|تاریخ امروز چیست؟
+Rappresentazione|nf:rappresentazioni|نمایش|La *rappresentazione* è domani.|نمایش فردا است.
+Acquistare|v:ARE|خریدن|Voglio *acquistare* due biglietti.|می‌خواهم دو بلیت بخرم.
+Settore|nm:settori|بخش|Il mio posto è nel *settore* B.|جای من در بخش ب است.
+Interessato|a4|علاقمند|Sono *interessato* al cinema.|من به سینما علاقه‌مندم.
+Dipendere da|v:ERE|بستگی داشتن به|Il prezzo *dipende da* te.|قیمت بستگی به تو دارد.
+Poltronissima|nf:poltronissime|جایگاه مخصوص(تئاتر)|Compro una *poltronissima* a teatro.|در تئاتر یک صندلی ردیف اول می‌خرم.
+Laterale|a2|جانبی، کناری|Il posto è *laterale*.|جا کناری است.
+Telefonicamente|adv|تلفنی|Prenoto *telefonicamente*.|تلفنی رزرو می‌کنم.
+Convenire|v:IRE|مناسب بودن|*Conviene* prenotare prima.|بهتر است زودتر رزرو کنیم.
+Simulare|v:ARE|ساختن، بازی کردن|L'attore *simula* una caduta.|بازیگر سقوط را شبیه‌سازی می‌کند.
+Manifestazione|nf:manifestazioni|نمایش|La *manifestazione* è in piazza.|مراسم در میدان است.
+Produzione|nf:produzioni|تولید|La *produzione* del film è italiana.|تولید فیلم ایتالیایی است.
+Coproduzione|nf:coproduzioni|همکاری|È una *coproduzione* italo-francese.|این یک همتولید ایتالیایی-فرانسوی است.
+Ospitare|v:ARE|پذیرا بودن|La città *ospita* un festival.|شهر میزبان یک جشنواره است.
+Compositore|nm:compositori|آهنگساز|Verdi è un *compositore* famoso.|وردی آهنگساز معروفی است.
+Toscano|a4|اهل توسکانی|Il vino *toscano* è buono.|شراب توسکانی خوب است.
+Rappresentato|a4|نمایش داده شده|Il film è *rappresentato* a Venezia.|فیلم در ونیز نمایش داده شده است.
+Internazionale|a2|بین المللی|Questo è un festival *internazionale*.|این یک جشنواره بین‌المللی است.
+Curiosità|nf:=|کنجکاوی|Ho molta *curiosità*.|خیلی کنجکاوم.
+Riguardare|v:ARE|راجع به چیزی بودن|Questo film *riguarda* la guerra.|این فیلم درباره جنگ است.
+Letteratura|nf:letterature|ادبیات|Studio *letteratura* italiana.|ادبیات ایتالیایی می‌خوانم.
+Cinematografica|a4:cinematografico|مربوط به فیلمسازی|Ho un'industria *cinematografica* in città.|در شهر یک صنعت سینمایی هست.
+Ricevere|v:ERE|خوش آمد گفتن|*Ricevo* un regalo.|یک کادو می‌گیرم.
+Riconoscimento|nm:riconoscimenti|به رسمیت شناسی|Il film riceve un *riconoscimento*.|فیلم یک جایزه می‌گیرد.

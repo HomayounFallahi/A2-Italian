@@ -1,0 +1,33 @@
+#LEZIONE 7
+Avere mal di|loc|درد داشتن|*Ho mal di* testa.|سرم درد می‌کند.
+Osservare|v:ARE|مشاهده کردن، دیدن|*Osservo* gli uccelli dalla finestra.|پرنده‌ها را از پنجره تماشا می‌کنم.
+Denti|nm:dente,denti|دندان ها|Mi lavo i *denti* tre volte al giorno.|روزی سه بار دندان‌هایم را می‌شویم.
+Sole|nm:soli|آفتاب|Oggi c'è il *sole*.|امروز آفتاب است.
+Scottarsi|v:ARE|سوختن|Al mare *mi scotto* subito.|کنار دریا زود آفتاب‌سوخته می‌شوم.
+Stressato|a4|مضطرب|Oggi sono molto *stressato*.|امروز خیلی استرس دارم.
+Stomaco|nm:stomachi|معده|Ho mal di *stomaco*.|معده‌ام درد می‌کند.
+Polline|nm:pollini|گرده|In primavera c'è molto *polline*.|در بهار گرده زیاد است.
+Prendere medicine|v:ERE|دارو خوردن|Devo *prendere medicine* ogni giorno.|باید هر روز دارو بخورم.
+Servire|v:IRE|کفایت کردن|Mi *serve* una penna.|یک خودکار لازم دارم.
+Mi gira la testa|phr|سرم گیج میره|Mi alzo e *mi gira la testa*.|بلند می‌شوم و سرم گیج می‌رود.
+Bruciare|v:ARE|سوختن|Gli occhi mi *bruciano*.|چشم‌هایم می‌سوزد.
+Gli occhi|nm:occhio,occhi|چشم ها|Ho *gli occhi* azzurri.|چشم‌هایم آبی است.
+Avere bisogno di|v:ERE|احتیاج داشتن به|*Ho bisogno di* riposo.|به استراحت نیاز دارم.
+Occhiali|nm:occhiale,occhiali|عینک|Porto gli *occhiali* per leggere.|برای خواندن عینک می‌زنم.
+Oculista|nm:oculisti|چشم پزشک|Domani vado dall'*oculista*.|فردا پیش چشم‌پزشک می‌روم.
+Fisioterapista|nm:fisioterapisti|فیزیوتراپیست|Il *fisioterapista* mi aiuta con la schiena.|فیزیوتراپیست به کمرم کمک می‌کند.
+Studio dentistico|nm:studio dentistico,studi dentistici|مطب دندانپزشکی|Lo *studio dentistico* è in centro.|مطب دندان‌پزشکی در مرکز شهر است.
+Studio|nm:studi|مطب|Il medico è nel suo *studio*.|پزشک در مطبش است.
+Convenzionato|a4|طرف قرارداد با|Il medico è *convenzionato*.|پزشک طرف قرارداد است.
+Omeopatia|nf:omeopatie|هومیوپاتی|Mia madre usa l'*omeopatia*.|مادرم از هومیوپاتی استفاده می‌کند.
+Pediatrico/a|a4:pediatrico|مخصوص کودکان|Il reparto *pediatrico* è al secondo piano.|بخش کودکان در طبقه دوم است.
+Corpo|nm:corpi|بدن|Il *corpo* ha bisogno di acqua.|بدن به آب نیاز دارد.
+Bocca|nf:bocche|دهان|Apro la *bocca* dal dentista.|پیش دندان‌پزشک دهانم را باز می‌کنم.
+Petto|nm:petti|سینه|Ho male al *petto*.|سینه‌ام درد می‌کند.
+Braccio|nm:braccia!f|بازو|Ho male al *braccio*.|بازویم درد می‌کند.
+Fianco|nm:fianchi|پهلو|Dormo sul *fianco*.|به پهلو می‌خوابم.
+Pancia|nf:pance|شکم|Ho mal di *pancia*.|دل‌درد دارم.
+Dito|nm:dita!f|انگشت|Mi fa male un *dito*.|یک انگشتم درد می‌کند.
+Gamba|nf:gambe|پا، ساق پا|Ho male alla *gamba*.|پایم درد می‌کند.
+Ginocchio|nm:ginocchia!f|زانو|Mi fa male il *ginocchio*.|زانویم درد می‌کند.
+Piede|nm:piedi|پا|Ho freddo ai *piedi*.|پاهایم سرد است.

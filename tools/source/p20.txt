@@ -1,0 +1,28 @@
+Essere al verde|v:ERE|بی پول بودن|Alla fine del mese *sono al verde*.|آخر ماه بی‌پول هستم.
+Gratis|adv|مجانی|Il museo è *gratis* la domenica.|موزه یکشنبه‌ها رایگان است.
+Controproposta|nf:controproposte|پیشنهادی در مقابل پیشنهاد دیگر|Faccio una *controproposta*.|یک پیشنهاد متقابل می‌دهم.
+Funzione|nf:funzioni|نقش|Che *funzione* ha questo pulsante?|این دکمه چه کاری می‌کند؟
+Punto|nm:punti|قسمت، نقطه|Alla fine della frase metto il *punto*.|آخر جمله نقطه می‌گذارم.
+Appuntamento|nm:appuntamenti|قرار ملاقات|Ho un *appuntamento* alle tre.|ساعت سه یک قرار دارم.
+Rifiutare|v:ARE|رد کردن|Non voglio *rifiutare* l'invito.|نمی‌خواهم دعوت را رد کنم.
+Essere a dieta|v:ERE|رژیم بودن|Questa settimana *sono a dieta*.|این هفته رژیم دارم.
+Dieta|nf:diete|رژیم|Faccio una *dieta* sana.|رژیم سالمی دارم.
+Fila|nf:file|صف|C'è una lunga *fila* al cinema.|در سینما صف طولانی هست.
+Disegno|nm:disegni|نقاشی|Il bambino fa un *disegno*.|بچه نقاشی می‌کشد.
+Differenza|nf:differenze|تفاوت، اختلاف|Qual è la *differenza*?|تفاوتش چیست؟
+Rimanere|v:ERE|قرار گذاشتن|Come *rimaniamo* per domani?|برای فردا چطور قرار بگذاریم؟
+Preoccuparsi|v:ARE|نگران شدن|Non *ti preoccupare*!|نگران نباش!
+Riparare|v:ARE|تعمیر کردن|Il meccanico *ripara* la macchina.|مکانیک ماشین را تعمیر می‌کند.
+Magari|adv|شاید، ای کاش|*Magari* vengo domani.|شاید فردا بیایم.
+Riaccompagnare|v:ARE|تا خانه همراهی کردن|Ti *riaccompagno* a casa.|تو را تا خانه می‌رسانم.
+Copiare|v:ARE|کپی کردن|Devo *copiare* questo testo.|باید این متن را کپی کنم.
+Regola|nf:regole|قاعده|Questa è una *regola* semplice.|این یک قاعده ساده است.
+Concordare|v:ARE|تطبیق دادن|Dobbiamo *concordare* il prezzo.|باید قیمت را توافق کنیم.
+Pulire|v:IRE|تمیز کردن|Oggi *pulisco* la cucina.|امروز آشپزخانه را تمیز می‌کنم.
+Vetro|nm:vetri|شیشه|Il *vetro* è rotto.|شیشه شکسته است.
+Fissare|v:ARE|معلوم کردن،تعیین کردن|*Fissiamo* un appuntamento.|یک قرار تعیین کنیم.
+Torta|nf:torte|کیک|Mangio una fetta di *torta*.|یک تکه کیک می‌خورم.
+Bolletta|nf:bollette|قبض|La *bolletta* del gas è alta.|قبض گاز بالاست.
+Mettersi d’accordo|v:ERE|توافق کردن|Dobbiamo *metterci d'accordo*.|باید با هم به توافق برسیم.
+Luogo pubblico|nm:luogo pubblico,luoghi pubblici|مکان عمومی|Il parco è un *luogo pubblico*.|پارک یک مکان عمومی است.
+Maniera|nf:maniere|رفتار، آداب|Ha delle belle *maniere*.|او رفتار مؤدبانه‌ای دارد.

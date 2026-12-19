@@ -1,0 +1,30 @@
+Succedere|v:ERE|اتفاق افتادن|Cosa *succede* qui?|اینجا چه اتفاقی می‌افتد؟
+Ricordarsi|v:ARE|به خاطر آوردن|*Mi ricordo* di te.|تو را به یاد دارم.
+Rubare|v:ARE|دزدیدن|Il ladro *ruba* una borsa.|دزد یک کیف می‌دزدد.
+Tasca|nf:tasche|جیب|Ho le chiavi in *tasca*.|کلیدها در جیبم است.
+Furto|nm:furti|دزدی|C'è stato un *furto* in casa.|در خانه دزدی شد.
+Versare|v:ARE|ریختن|*Verso* il latte nella tazza.|شیر را در فنجان می‌ریزم.
+Succo|nm:succhi|آبمیوه|Bevo un *succo* di frutta.|یک آبمیوه می‌نوشم.
+Poverino/a|a4:poverino|طفلکی|*Poverina*, è molto stanca.|طفلکی، خیلی خسته است.
+Riconoscere|v:ERE|به جا آوردن، شناختن|Non *riconosco* questo uomo.|این مرد را نمی‌شناسم.
+Finalmente|adv|بالاخره|*Finalmente* è venerdì!|بالاخره جمعه شد!
+All’inizio|loc|در ابتدا، اول|*All'inizio* è difficile.|در ابتدا سخت است.
+Alla fine|loc|در آخر|*Alla fine* vince lui.|در آخر او می‌برد.
+In corso|loc|در جریان|La riunione è *in corso*.|جلسه در جریان است.
+Giornata nera|nf:giornata nera,giornate nere|روزی پر از بدشانسی و اتفاق های بد|Oggi è una *giornata nera*.|امروز روز بدی است.
+La sai l’ultima?|phr|آخرین خبرو شنیدی؟|*La sai l'ultima?* Marco si sposa!|آخرین خبر را شنیده‌ای؟ مارکو ازدواج می‌کند!
+Panchina|nf:panchine|نیمکت|Mi siedo sulla *panchina*.|روی نیمکت می‌نشینم.
+Sedersi|v:ERE|نشستن|*Mi siedo* vicino alla finestra.|کنار پنجره می‌نشینم.
+Accorgersi|v:ERE|متوجه شدن|*Mi accorgo* del rumore.|متوجه صدا می‌شوم.
+Scoprire|v:IRE|فهمیدن|Voglio *scoprire* la verità.|می‌خواهم حقیقت را بفهمم.
+Palazzo|nm:palazzi|ساختمان|Abito in un *palazzo* antico.|در یک ساختمان قدیمی زندگی می‌کنم.
+Intenzione|nf:intenzioni|قصد|Non ho *intenzione* di partire.|قصد رفتن ندارم.
+Alzare|v:ARE|بلند کردن|*Alzo* la mano.|دستم را بلند می‌کنم.
+Immediatamente|adv|فوراً، زود|Vieni *immediatamente*!|فوراً بیا!
+Sorridere|v:ERE|لبخند زدن|Lei *sorride* sempre.|او همیشه لبخند می‌زند.
+Che cos’hai?|phr|چیزیت شده؟|Sei pallido. *Che cos'hai?*|رنگت پریده. چیزی شده؟
+Arrossire|v:IRE|سرخ شدن|Quando parlo in pubblico *arrossisco*.|وقتی جلوی جمع صحبت می‌کنم سرخ می‌شوم.
+Carattere|nm:caratteri|حرف|Scrivo con *caratteri* grandi.|با حروف بزرگ می‌نویسم.
+Biglietto|nm:biglietti|یادداشت|Lascio un *biglietto* sul tavolo.|یک یادداشت روی میز می‌گذارم.
+Scatola|nf:scatole|قوطی|La *scatola* è vuota.|جعبه خالی است.
+Dettagli|nm:dettaglio,dettagli|جزئیات|Mi dai i *dettagli*?|جزئیات را به من می‌دهی؟

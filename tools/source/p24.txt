@@ -1,0 +1,32 @@
+Tranquillità|nf:=|آرامش|Cerco *tranquillità* in campagna.|در حومه شهر دنبال آرامش می‌گردم.
+Cultura|nf:culture|فرهنگ|Mi interessa la *cultura* italiana.|به فرهنگ ایتالیایی علاقه دارم.
+Interesse|nm:interessi|جاذبه|Questo museo ha molto *interesse*.|این موزه جذابیت زیادی دارد.
+Artistico|a4|هنری|Questa è una città *artistica*.|این یک شهر هنری است.
+Avventura|nf:avventure|ماجراجویی|Il viaggio è una grande *avventura*.|سفر یک ماجراجویی بزرگ است.
+Esotico|a4|خارجی|Mi piace il cibo *esotico*.|غذای عجیب و غریب را دوست دارم.
+Motivare|v:ARE|توجیه کردن|Devo *motivare* la mia scelta.|باید انتخابم را توجیه کنم.
+Discussione|nf:discussioni|بحث|Abbiamo una *discussione* lunga.|ما یک بحث طولانی داریم.
+Pure|adv|نیز، هم|Vengo *pure* io!|من هم می‌آیم!
+Villaggio|nm:villaggi|ده، روستا|Abitano in un piccolo *villaggio*.|آنها در یک روستای کوچک زندگی می‌کنند.
+Sinceramente|adv|مطمئناً|*Sinceramente*, non mi piace.|راستش، خوشم نمی‌آید.
+Animatore|nm:animatori|مجری، هنرمند|L'*animatore* gioca con i bambini.|مجری با بچه‌ها بازی می‌کند.
+Tra l’altro|loc|بعلاوه|*Tra l'altro*, il cibo è buono.|ضمناً غذا هم خوب است.
+Espressione|nf:espressioni|عبارت، اصطلاح|Imparo un'*espressione* nuova.|یک اصطلاح جدید یاد می‌گیرم.
+Disposto|a4|حاضر، آماده|Sono *disposto* ad aiutarti.|حاضرم به تو کمک کنم.
+Sorpresa|nf:sorprese|تعجب، حیرت|Che bella *sorpresa*!|چه سورپرایز قشنگی!
+Strada|nf:strade|خیابان، راه|La *strada* è lunga.|راه طولانی است.
+Collega|nm:colleghi|همکار|Il mio *collega* è gentile.|همکارم مهربان است.
+Favore|nm:favori|لطف|Mi fai un *favore*?|یک لطف در حقم می‌کنی؟
+Coprire|v:IRE|پوشاندن|*Copro* il bambino con una coperta.|بچه را با پتو می‌پوشانم.
+Foglio|nm:fogli|برگ، ورق|Scrivo su un *foglio* bianco.|روی یک برگه سفید می‌نویسم.
+Alloggio|nm:alloggi|مسکن|Cerchiamo un *alloggio* economico.|دنبال یک اقامتگاه ارزان می‌گردیم.
+Splendido|a4|باشکوه، عالی|Il panorama è *splendido*.|منظره عالی است.
+Meraviglioso|a4|عالی، فوق العاده|Il mare è *meraviglioso*.|دریا فوق‌العاده است.
+Paesaggio|nm:paesaggi|منظره|Il *paesaggio* è bellissimo.|منظره بسیار زیباست.
+Percorso|nm:percorsi|مسیر|Il *percorso* è facile.|مسیر آسان است.
+Vendita|nf:vendite|فروش|La *vendita* dei biglietti comincia domani.|فروش بلیت فردا شروع می‌شود.
+Spazio giochi bambini|nm:spazio giochi bambini,spazi giochi bambini|فضای بازی بچه ها|In hotel c'è uno *spazio giochi bambini*.|در هتل یک فضای بازی بچه‌ها هست.
+Richiesta|nf:richieste|درخواست|Faccio una *richiesta* al direttore.|یک درخواست به مدیر می‌دهم.
+Assaporare|v:ARE|چشیدن|*Assaporo* il gelato lentamente.|بستنی را آهسته مزه‌مزه می‌کنم.
+Si trova|v:ARE=trovarsi|قرار دارد|L'hotel *si trova* vicino al mare.|هتل نزدیک دریا قرار دارد.
+Provincia|nf:province|ایالت|Vivo in una *provincia* del nord.|من در یک استان شمالی زندگی می‌کنم.

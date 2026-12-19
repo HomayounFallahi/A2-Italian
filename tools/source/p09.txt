@@ -1,0 +1,30 @@
+Razza|nf:razze|نژاد|Che *razza* è il tuo cane?|سگ تو از چه نژادی است؟
+Sporco|a4|کثیف|Le scarpe sono *sporche*.|کفش‌ها کثیف هستند.
+Portare fuori|v:ARE|بیرون بردن|Ogni sera *porto fuori* il cane.|هر شب سگ را بیرون می‌برم.
+Pro|nm:=|موافق|Ci sono molti *pro* e contro.|مزایا و معایب زیادی هست.
+Contro|prep|مخالف|Sono *contro* questa idea.|من با این ایده مخالفم.
+Favorevole|a2|موافق|Siamo *favorevoli* al progetto.|ما با پروژه موافقیم.
+Contrario|a4|مخالف|Mio padre è *contrario*.|پدرم مخالف است.
+Familiare|a2|خویشاوند، فامیل|Questa è una casa *familiare*.|این یک خانه خانوادگی است.
+Chiacchierare|v:ARE|صحبت کردن، گپ زدن|Mi piace *chiacchierare* con gli amici.|دوست دارم با دوستانم گپ بزنم.
+Corridoio|nm:corridoi|راهرو|Il bagno è in fondo al *corridoio*.|دستشویی ته راهرو است.
+A dire la verità|loc|راستش را بگم|*A dire la verità*, non ho fame.|راستش را بگویم، گرسنه نیستم.
+Noioso|a4|کسل کننده، خسته کننده|Il film è *noioso*.|فیلم کسل‌کننده است.
+Triste|a2|غمگین|Oggi sono *triste*.|امروز غمگین هستم.
+Enorme|a2|بسیار بزرگ، عظیم|Hanno una casa *enorme*.|آنها یک خانه بسیار بزرگ دارند.
+Paura|nf:paure|ترس|Ho *paura* del buio.|از تاریکی می‌ترسم.
+Poverino/a|a4:poverino|طفلکی|*Poverino*, è malato!|طفلک، مریض است!
+Paese|nm:paesi|روستا، ده|Vivo in un piccolo *paese*.|من در یک روستای کوچک زندگی می‌کنم.
+Aveva la mia età|loc|همسن من بود|Lui *aveva la mia età*.|او همسن من بود.
+Antipatico|a4|بدخلق، بد اخلاق|Il vicino è *antipatico*.|همسایه بداخلاق است.
+Paesino|nm:paesini|ده کوچک|Abito in un *paesino* vicino al mare.|من در یک ده کوچک کنار دریا زندگی می‌کنم.
+Azione|nf:azioni|عمل، کار|È un'*azione* gentile.|این کار مهربانانه‌ای است.
+Abituale|a2|همیشگی، از روی عادت|Questo è il mio posto *abituale*.|این جای همیشگی من است.
+Avere luogo|v:ERE|اتفاق افتادن|La festa *ha luogo* sabato.|جشن شنبه برگزار می‌شود.
+Annoiarsi|v:ARE|حوصله سر رفتن|Non mi *annoio* mai.|هیچ‌وقت حوصله‌ام سر نمی‌رود.
+Nel corso di|prep|در مسیر، در دوران|*Nel corso di* un anno cambio casa.|در طول یک سال خانه‌ام را عوض می‌کنم.
+Carriera|nf:carriere|شغل، حرفه|Ha una bella *carriera*.|او کارنامه شغلی خوبی دارد.
+Personaggio|nm:personaggi|شخصیت|Il *personaggio* del film è simpatico.|شخصیت فیلم دوست‌داشتنی است.
+Noto|a4|معروف|Lui è un attore *noto*.|او بازیگر معروفی است.
+Raccolto|a4:raccolto|جمع آوری شده|Il materiale *raccolto* è tanto.|مطالب جمع‌آوری‌شده زیاد است.
+Raccogliere|v:ERE|جمع آوری کردن|*Raccolgo* le mele.|سیب‌ها را جمع می‌کنم.

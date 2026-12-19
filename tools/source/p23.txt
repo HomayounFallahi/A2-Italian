@@ -1,0 +1,34 @@
+Vincitore|nm:vincitori|برنده|Il *vincitore* riceve un premio.|برنده یک جایزه می‌گیرد.
+Dedicato|a4|اختصاص داده شده|Questa canzone è *dedicata* a te.|این آهنگ تقدیم به توست.
+Didattico|a4|تعلیمی، آموزشی|Uso un materiale *didattico* nuovo.|از یک مواد آموزشی جدید استفاده می‌کنم.
+Esercitare|v:ARE|تمرین کردن|Devo *esercitare* l'italiano.|باید ایتالیایی‌ام را تمرین کنم.
+Dedicato a|a4:dedicato|مختص|Questo spazio è *dedicato a* i bambini.|این فضا مخصوص بچه‌هاست.
+Degustazione|nf:degustazioni|چشیدن|Facciamo una *degustazione* di vino.|یک مراسم شراب‌چشی برگزار می‌کنیم.
+Rete|nf:reti|شبکه|Non c'è la *rete* qui.|اینجا شبکه (آنتن) نیست.
+Assaggiare|v:ARE|مزه کردن|Posso *assaggiare* la torta?|می‌توانم کیک را مزه کنم؟
+Gastronomico|a4|مربوط به آشپزی|Faccio un viaggio *gastronomico*.|یک سفر غذایی می‌کنم.
+#LEZIONE 5
+Buon viaggio!|intj|سفر بخیر!|*Buon viaggio!* Chiama quando arrivi.|سفر بخیر! وقتی رسیدی زنگ بزن.
+Questionario|nm:questionari|پرسش نامه|Compilo un *questionario*.|یک پرسش‌نامه پر می‌کنم.
+Durare|v:ARE|طول کشیدن|Il viaggio *dura* tre ore.|سفر سه ساعت طول می‌کشد.
+Generalmente|adv|عموماً، به طور کلی|*Generalmente* mi alzo alle sette.|معمولاً ساعت هفت بلند می‌شوم.
+Individuale|a2|انفرادی، فردی|Preferisco un viaggio *individuale*.|سفر انفرادی را ترجیح می‌دهم.
+Auto|nf:=|ماشین|La mia *auto* è rossa.|ماشین من قرمز است.
+Privato|a4|شخصی|Questa è una spiaggia *privata*.|این یک ساحل خصوصی است.
+Nave|nf:navi|کشتی|La *nave* parte alle sei.|کشتی ساعت شش حرکت می‌کند.
+Aereo|nm:aerei|هواپیما|L'*aereo* è in ritardo.|هواپیما تأخیر دارد.
+A noleggio|loc|اجاره ای|Ho un'auto *a noleggio*.|من یک ماشین کرایه‌ای دارم.
+Camper|nm:=|ماشین کاروان|Viaggiamo in *camper*.|با ماشین کاروان سفر می‌کنیم.
+Sistemazione|nf:sistemazioni|اسکان، اقامت|La *sistemazione* è comoda.|محل اقامت راحت است.
+Agriturismo|nm:agriturismi|گردشگری کشاورزی|Dormiamo in un *agriturismo*.|در یک اقامتگاه کشاورزی می‌خوابیم.
+Informarsi|v:ARE|تحقیق کردن، جویا شدن|Devo *informarmi* sugli orari.|باید درباره ساعت‌ها پرس‌وجو کنم.
+Esattamente|adv|دقیقاً|È *esattamente* mezzogiorno.|دقیقاً ظهر است.
+Nulla|pron|هیچ چیز|Non ho *nulla* da dire.|چیزی برای گفتن ندارم.
+Affidarsi|v:ARE|اعتماد کردن|*Mi affido* a una guida.|به یک راهنما اعتماد می‌کنم.
+Istinto|nm:istinti|غریزه|Seguo il mio *istinto*.|از غریزه‌ام پیروی می‌کنم.
+Bagaglio|nm:bagagli|لوازم سفر، بار|Ho un solo *bagaglio*.|من فقط یک چمدان دارم.
+Zaino|nm:zaini|کوله پشتی|Metto i libri nello *zaino*.|کتاب‌ها را در کوله‌پشتی می‌گذارم.
+Ombrello|nm:ombrelli|چتر|Prendo l'*ombrello* perché piove.|چتر را برمی‌دارم چون باران می‌آید.
+Diario|nm:diari|دفتر خاطرات|Scrivo il *diario* ogni sera.|هر شب خاطراتم را می‌نویسم.
+Macchina fotografica|nf:macchina fotografica,macchine fotografiche|دوربین عکس برداری|Ho una *macchina fotografica* nuova.|من یک دوربین عکاسی جدید دارم.
+Videocamera|nf:videocamere|دوربین فیلم برداری|Filmo con la *videocamera*.|با دوربین فیلمبرداری فیلم می‌گیرم.

@@ -1,0 +1,31 @@
+Ampio|a4|وسیع|Il salotto è *ampio*.|اتاق نشیمن وسیع است.
+Delizioso|a4|قشنگ|Che posto *delizioso*!|چه جای دلنشینی!
+Angolo|nm:angoli|گوشه|C'è un tavolo nell'*angolo*.|در گوشه یک میز هست.
+Angolo cottura|nm:angolo cottura,angoli cottura|آشپزخانه کوچک در گوشه ای از خانه|Il monolocale ha un *angolo cottura*.|استودیو یک گوشه آشپزی دارد.
+Mensile|a2|ماهانه|L'affitto *mensile* è alto.|اجاره ماهانه بالاست.
+Bifamiliare|a2|دوبلکس|Abitiamo in una casa *bifamiliare*.|در یک خانه دوخانواری زندگی می‌کنیم.
+Pensionato|nm:pensionati|بازنشسته|Mio nonno è *pensionato*.|پدربزرگم بازنشسته است.
+Isolato|a4|دور، خلوت|La casa è *isolata*.|خانه دورافتاده است.
+Luminoso|a4|نورانی|L'appartamento è *luminoso*.|آپارتمان پرنور است.
+Centrale|a2|واقع در مرکز شهر|La casa è *centrale*.|خانه در مرکز شهر است.
+Esigente|a2|پرتوقع، مشکل پسند|Sono *esigente* con il cibo.|در مورد غذا سخت‌گیرم.
+Sempre|adv|هنوز هم|È *sempre* bello qui.|اینجا هنوز هم قشنگ است.
+Almeno|adv|حداقل|Chiamami *almeno* una volta.|حداقل یک بار زنگ بزن.
+Non se ne fa niente|phr|کاریش نمیشه کرد|Purtroppo *non se ne fa niente*.|متأسفانه کاری نمی‌شود کرد.
+Un sacco di|loc|یه عالمه|Ho *un sacco di* amici.|من یک عالمه دوست دارم.
+Spazioso|a4|جادار|Il bagno è *spazioso*.|حمام جادار است.
+Addirittura|adv|حتی|Costa *addirittura* mille euro!|حتی هزار یورو قیمت دارد!
+Avvicinarsi|v:ARE|نزدیک شدن|*Mi avvicino* alla finestra.|به پنجره نزدیک می‌شوم.
+A quanto ho capito|loc|تا جاییکه فهمیدم|*A quanto ho capito*, arriva domani.|تا جایی که فهمیدم، فردا می‌رسد.
+Vi sentite|v:IRE=sentirsi|به حرف هم گوش بدید|*Vi sentite* spesso?|زیاد با هم تماس دارید؟
+Lo stesso|loc|با این وجود|Piove, ma esco *lo stesso*.|باران می‌بارد، اما با این حال بیرون می‌روم.
+Va’|v:ARE=andare|بدو، یالا|*Va'* a casa!|برو خانه!
+Il congiuntivo|nm:congiuntivo,congiuntivi|وجه التزامی|Studio il *congiuntivo*.|وجه التزامی را مطالعه می‌کنم.
+Esclusivamente|adv|منحصراً، انحصاراً|Lavoro *esclusivamente* di mattina.|فقط صبح‌ها کار می‌کنم.
+Soggettivo|a4|ذهنی|È una opinione *soggettiva*.|این یک نظر شخصی است.
+Impersonale|a2|غیر شخصی|È una frase *impersonale*.|این یک جمله غیرشخصی است.
+Tenersi conto|v:ERE|در نظر گرفتن|Devo *tenere conto* del prezzo.|باید قیمت را در نظر بگیرم.
+Assolutamente|adv|مطلقاً، کاملاً|*Assolutamente* no!|مطلقاً نه!
+Magico|a4|جادویی|È una notte *magica*.|شب جادویی است.
+Ghetto|nm:ghetti|محله یهودی ها|Visitiamo il *ghetto* di Venezia.|از گتوی ونیز بازدید می‌کنیم.
+Traversa|nf:traverse|چهار راه|La farmacia è in una *traversa*.|داروخانه در یک خیابان فرعی است.

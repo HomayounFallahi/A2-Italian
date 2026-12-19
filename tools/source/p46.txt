@@ -1,0 +1,32 @@
+Livello|nm:livelli|طبقه|Abito al primo *livello*.|در طبقه اول زندگی می‌کنم.
+Stretto|a4|تنگ|La strada è *stretta*.|خیابان تنگ است.
+Ripido|a4|شیب تند|La salita è *ripida*.|سربالایی شیب تندی دارد.
+Ospite|nm:ospiti|مهمان|Ho un *ospite* a cena.|برای شام مهمان دارم.
+Parquet|nm:=|پارکت|Il pavimento è di *parquet*.|کف از پارکت است.
+Dare su|v:ARE|مشرف بودن|La finestra *dà sul* giardino.|پنجره رو به باغ است.
+Cortile|nm:cortili|حیاط|I bambini giocano nel *cortile*.|بچه‌ها در حیاط بازی می‌کنند.
+Canale|nm:canali|کانال|A Venezia ci sono molti *canali*.|در ونیز کانال‌های زیادی هست.
+Elettrodomestico|nm:elettrodomestici|وسایل برقی خانه|La lavatrice è un *elettrodomestico*.|ماشین لباسشویی یک لوازم برقی خانگی است.
+Non c’entra con|phr|هیچ ربطی ندارد به|Questo *non c'entra con* il problema.|این ربطی به مشکل ندارد.
+Silenzioso|a4|بی سر و صدا|Il quartiere è *silenzioso*.|محله آرام است.
+Acqua alta|nf:acqua alta,-|بالا آمدن سطح آب( در ونیز)|A Venezia c'è l'*acqua alta*.|در ونیز آب‌گرفتگی هست.
+Frequente|a2|معمول، همیشگی|È un problema *frequente*.|این یک مشکل رایج است.
+Fammi sapere!|phr|بهم اطلاع بده!|*Fammi sapere!* Aspetto una risposta.|به من خبر بده! منتظر جواب هستم.
+Accogliente|a2|فضای گرم و صمیمی|La casa è molto *accogliente*.|خانه خیلی گرم و دنج است.
+Soluzione|nf:soluzioni|راه حل|Ho una *soluzione* al problema.|من یک راه‌حل برای مشکل دارم.
+Buio|nm:bui|تاریک|Ho paura del *buio*.|از تاریکی می‌ترسم.
+Luce|nf:luci|نور|Questa stanza ha molta *luce*.|این اتاق نور زیادی دارد.
+Spoglio|a4|خالی، لخت|La stanza è *spoglia*.|اتاق خالی و ساده است.
+Noioso|a4|کسل کننده|Il libro è *noioso*.|کتاب کسل‌کننده است.
+Pieno|a4|پر|Il bicchiere è *pieno*.|لیوان پر است.
+Mobili|nm:mobile,mobili|مبلمان|Compro dei *mobili* nuovi.|مبل‌های جدید می‌خرم.
+Pianta|nf:piante|گیاه|Annaffio la *pianta*.|به گیاه آب می‌دهم.
+Aggiungere|v:ERE|اضافه کردن|*Aggiungo* un po' di sale.|کمی نمک اضافه می‌کنم.
+Dipingere|v:ERE|نقاشی کردن|Mi piace *dipingere* paesaggi.|دوست دارم منظره نقاشی کنم.
+Le pareti|nf:parete,pareti|دیوارها|*Le pareti* sono bianche.|دیوارها سفید هستند.
+Arredare|v:ARE|مبله کردن|Voglio *arredare* la casa.|می‌خواهم خانه را مبله کنم.
+Destinato|a4|در نظر گرفته شده|Questo spazio è *destinato* ai bambini.|این فضا برای بچه‌هاست.
+Water|nm:=|توالت فرنگی|Il *water* è in bagno.|توالت در حمام است.
+Vasca da bagno|nf:vasca da bagno,vasche da bagno|وان حمام|Faccio un bagno nella *vasca da bagno*.|در وان حمام می‌کنم.
+Comodino|nm:comodini|میز پاتختی|Il libro è sul *comodino*.|کتاب روی پاتختی است.
+Lavabo|nm:lavabi|روشویی|Mi lavo le mani al *lavabo*.|دست‌هایم را در دستشویی می‌شویم.

@@ -1,0 +1,32 @@
+Rimedio|nm:rimedi|درمان، چاره|Il miele è un buon *rimedio* per la tosse.|عسل یک درمان خوب برای سرفه است.
+Litigare|v:ARE|دعوا کردن|I bambini *litigano* per il gioco.|بچه‌ها سر بازی دعوا می‌کنند.
+Soffrire|v:IRE|رنج بردن|*Soffro* di mal di testa.|من از سردرد رنج می‌برم.
+Insonnia|nf:insonnie|بی خوابی|Ho l'*insonnia* da una settimana.|یک هفته است بی‌خوابی دارم.
+Agopuntura|nf:agopunture|طب سوزنی|Faccio *agopuntura* per la schiena.|برای کمرم طب سوزنی انجام می‌دهم.
+Calciatore|nm:calciatori|فوتبالیست مرد|Il *calciatore* segna un gol.|فوتبالیست گل می‌زند.
+Calciatrice|nf:calciatrici|فوتبالیست زن|La *calciatrice* è molto brava.|فوتبالیست زن خیلی ماهر است.
+Nuotatore|nm:nuotatori|شناگر مرد|Il *nuotatore* vince la gara.|شناگر مسابقه را می‌برد.
+Nuotatrice|nf:nuotatrici|شناگر زن|La *nuotatrice* è veloce.|شناگر زن سریع است.
+Corridore|nm:corridori|دونده مرد|Il *corridore* arriva primo.|دونده اول می‌رسد.
+Corritrice|nf:corritrici|دونده زن|La *corritrice* si allena ogni giorno.|دونده زن هر روز تمرین می‌کند.
+Sciatore|nm:sciatori|اسکی باز مرد|Lo *sciatore* scende dalla montagna.|اسکی‌باز از کوه پایین می‌آید.
+Sciatrice|nf:sciatrici|اسکی باز زن|La *sciatrice* è molto brava.|اسکی‌باز زن خیلی ماهر است.
+Ciclismo|nm:-|دوچرخه سواری|Il *ciclismo* è il mio sport.|دوچرخه‌سواری ورزش من است.
+Praticato|a4|تمرین شده|Il calcio è lo sport più *praticato*.|فوتبال پرطرفدارترین ورزش است.
+Seguito|a4|دنبال شده|Questo sport è molto *seguito*.|این ورزش خیلی دنبال می‌شود.
+Campionato|nm:campionati|لیگ قهرمانی|Il *campionato* inizia a settembre.|لیگ از سپتامبر شروع می‌شود.
+Stadio|nm:stadi|استادیوم|Andiamo allo *stadio*.|به استادیوم می‌رویم.
+Fare il tifo|v:ERE|طرفداری کردن|*Faccio il tifo* per il Milan.|من طرفدار میلان هستم.
+Tifare|v:ARE|طرفداری کردن|*Tifo* per la mia squadra.|از تیمم طرفداری می‌کنم.
+Sostenere|v:ERE|حمایت کردن|*Sostengo* la mia squadra.|از تیمم حمایت می‌کنم.
+Incitare|v:ARE|برانگیختن|I tifosi *incitano* i giocatori.|هواداران بازیکنان را تشویق می‌کنند.
+Squadra del cuore|nf:squadra del cuore,squadre del cuore|تیم محبوب|L'Inter è la mia *squadra del cuore*.|اینتر تیم محبوب من است.
+Attesa|nf:attese|انتظار|L'*attesa* è lunga.|انتظار طولانی است.
+Tifoso|nm:tifosi|طرفدار|Il *tifoso* canta forte.|هوادار بلند آواز می‌خواند.
+Soprannome|nm:soprannomi|لقب، اسم مستعار|Il suo *soprannome* è Gigi.|لقب او جیجی است.
+Maglia|nf:maglie|پیراهن|Porto la *maglia* della squadra.|پیراهن تیم را می‌پوشم.
+Titolato|a4|صاحب عنوان|È un giocatore molto *titolato*.|او بازیکنی بسیار پرافتخار است.
+#LEZIONE 8
+Egregio|a4|محترم، عزیز|*Egregio* signor Rossi, scrivo per...|آقای محترم روسی، می‌نویسم برای...
+Offerta di lavoro|nf:offerta di lavoro,offerte di lavoro|پیشنهاد کار|Ho una *offerta di lavoro*.|من یک پیشنهاد کار دارم.
+Capo cuoco|nm:capo cuoco,capi cuochi|سر آشپز|Il *capo cuoco* prepara il menu.|سرآشپز منو را آماده می‌کند.

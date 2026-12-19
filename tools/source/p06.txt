@@ -1,0 +1,35 @@
+Fantasia|nf:fantasie|تخیل|I bambini hanno molta *fantasia*.|بچه‌ها خیلی تخیل دارند.
+Attenti|a4:attento|مواظب باشید|*Attenti* al gradino!|مواظب پله باشید!
+Crimine|nm:crimini|جنایت|Il *crimine* è successo di notte.|جنایت شب اتفاق افتاد.
+Delitto|nm:delitti|جرم|La polizia studia il *delitto*.|پلیس جرم را بررسی می‌کند.
+Indagine|nf:indagini|بازجویی، تحقیق|La polizia fa un'*indagine*.|پلیس تحقیق می‌کند.
+Rappresentare|v:ARE|نشانه چیزی بودن|Questo simbolo *rappresenta* la pace.|این نماد نشانه صلح است.
+Assenza|nf:assenze|عدم، فقدان|La sua *assenza* è un problema.|غیبت او یک مشکل است.
+Lutto|nm:lutti|عزاداری|La famiglia è in *lutto*.|خانواده در عزاست.
+Funerale|nm:funerali|تشییع جنازه|Il *funerale* è domani.|مراسم تشییع جنازه فردا است.
+Eleganza|nf:eleganze|آراستگی|Lei veste con *eleganza*.|او با آراستگی لباس می‌پوشد.
+Modi dire|nm:modo di dire,modi di dire|اصطلاح|Imparo un nuovo *modo di dire*.|یک اصطلاح جدید یاد می‌گیرم.
+Contratto|nm:contratti|قرارداد|Firmo il *contratto* oggi.|امروز قرارداد را امضا می‌کنم.
+Sfortunato|a4|بدبخت، بدشانس|Sono davvero *sfortunato*.|من واقعاً بدشانس هستم.
+Visione|nf:visioni|دید|Ho una *visione* chiara del problema.|من دید روشنی از مسئله دارم.
+Sfortuna|nf:sfortune|بدشانسی|Che *sfortuna*!|چه بدشانسی!
+Religione|nf:religioni|دین، مذهب|La *religione* è importante per lui.|دین برای او مهم است.
+Cristiano|a4|مسیحیت|Mia nonna è *cristiana*.|مادربزرگم مسیحی است.
+Tristezza|nf:tristezze|غم، اندوه|Sento *tristezza* oggi.|امروز احساس غم می‌کنم.
+Risultato|nm:risultati|نتیجه|Il *risultato* dell'esame è buono.|نتیجه امتحان خوب است.
+Unione|nf:unioni|ترکیب، اتحاد|L'*unione* fa la forza.|اتحاد قدرت می‌آورد.
+Sintesi|nf:=|ترکیب|Scrivo una *sintesi* del testo.|خلاصه‌ای از متن می‌نویسم.
+Caratteristica|nf:caratteristiche|ویژگی|La pazienza è una buona *caratteristica*.|صبر یک ویژگی خوب است.
+Calma|nf:calme|آرامش|Mantieni la *calma*!|آرامشت را حفظ کن!
+Equilibrio|nm:equilibri|تعادل|Cerco l'*equilibrio* tra lavoro e vita.|دنبال تعادل بین کار و زندگی هستم.
+Armonia|nf:armonie|هماهنگی|In famiglia c'è *armonia*.|در خانواده هماهنگی هست.
+Caos|nm:=|هرج و مرج|In centro c'è molto *caos*.|در مرکز شهر خیلی شلوغ و بی‌نظم است.
+Ambiente|nm:ambienti|محیط|Questo *ambiente* è tranquillo.|این محیط آرام است.
+Rumoroso|a4|پر سر و صدا|Il bar è *rumoroso*.|کافه پر سر و صداست.
+Affollato|a4|شلوغ|Il treno è *affollato*.|قطار شلوغ است.
+Speranza|nf:speranze|امید|Ho *speranza* per il futuro.|به آینده امید دارم.
+Diffuso|a4|رایج|Questo nome è molto *diffuso*.|این اسم خیلی رایج است.
+Invidia|nf:invidie|غبطه، حسادت|Non ho *invidia* di nessuno.|من به کسی حسادت نمی‌کنم.
+Rabbia|nf:rabbie|خشم|Sento *rabbia*.|احساس خشم می‌کنم.
+Al contrario di|prep|برعکس|*Al contrario di* me, lui è alto.|برعکس من، او قد بلند است.
+Risultato|nm:risultati|نتیجه|Sono contento del *risultato*.|از نتیجه راضی هستم.

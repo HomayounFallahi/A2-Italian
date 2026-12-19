@@ -1,0 +1,30 @@
+Mente|nf:menti|ذهن|Ho tante idee nella *mente*.|ایده‌های زیادی در ذهنم دارم.
+Nessuno|pron|هیچ کس|*Nessuno* è in casa.|هیچ‌کس در خانه نیست.
+Figurati!|intj|فکر کن!|Grazie! — *Figurati!*|ممنون! — خواهش می‌کنم!
+Scherzare|v:ARE|شوخی کردن|Mi piace *scherzare* con gli amici.|دوست دارم با دوستانم شوخی کنم.
+Dappertutto|adv|همه جا|Cerco le chiavi *dappertutto*.|همه‌جا دنبال کلیدها می‌گردم.
+Cattivo|a4|بد|Il tempo è *cattivo* oggi.|امروز هوا بد است.
+Il condizionale|nm:condizionale,condizionali|زمان شرطی|Studio il *condizionale* a lezione.|در کلاس شرطی را یاد می‌گیرم.
+In plenum|loc|در جمع|La decisione è presa *in plenum*.|تصمیم در جلسه عمومی گرفته می‌شود.
+Compagno di viaggio|nm:compagno di viaggio,compagni di viaggio|همسفر|Marco è un buon *compagno di viaggio*.|مارکو همسفر خوبی است.
+Organizzare|v:ARE|سازماندهی کردن|*Organizzo* una festa.|یک جشن ترتیب می‌دهم.
+Riferire|v:IRE|شرح دادن، گفتن|Devo *riferire* tutto al capo.|باید همه چیز را به رئیس بگویم.
+Preferenza|nf:preferenze|ترجیح|Ho una *preferenza* per il tè.|من چای را ترجیح می‌دهم.
+Proposta|nf:proposte|پیشنهاد|Ho una *proposta* per te.|من یک پیشنهاد برای تو دارم.
+Esprimere|v:ERE|بیان کردن|Voglio *esprimere* un desiderio.|می‌خواهم یک آرزو کنم.
+Desiderio|nm:desideri|خواست، آرزو|Il mio *desiderio* è viaggiare.|آرزوی من سفر کردن است.
+Consiglio|nm:consigli|نصیحت|Ho bisogno di un *consiglio*.|به یک توصیه نیاز دارم.
+Cortesemente|adv|مؤدبانه|*Cortesemente*, può ripetere?|لطفاً می‌توانید تکرار کنید؟
+Reagire|v:IRE|عکس العمل نشان دادن|Come *reagisci* alla notizia?|به این خبر چه واکنشی نشان می‌دهی؟
+Campeggio|nm:campeggi|اردو|Quest'estate andiamo in *campeggio*.|امسال تابستان به کمپینگ می‌رویم.
+Vuoto|a4|خالی|Il bicchiere è *vuoto*.|لیوان خالی است.
+Accorgersi di|v:ERE|متوجه چیزی شدن|Non *mi accorgo* dell'errore.|متوجه اشتباه نمی‌شوم.
+Anziano|a4|مسن|Mio nonno è *anziano*.|پدربزرگم مسن است.
+Affettuoso|a4|با محبت، با عاطفه|Il mio cane è *affettuoso*.|سگم مهربان است.
+Generoso|a4|دست و دلباز|Mia zia è molto *generosa*.|خاله‌ام خیلی دست و دل‌باز است.
+Ottimista|a:ottimista,ottimista,ottimisti,ottimiste|آدم خوش بین|Lei è sempre *ottimista*.|او همیشه خوش‌بین است.
+Possessivo|a4|آدمی که حس مالکیت داره|Il mio ragazzo è *possessivo*.|دوست‌پسرم حس مالکیت زیادی دارد.
+Gentile|a2|مهربان|Il vicino è molto *gentile*.|همسایه خیلی مهربان است.
+Parsimonioso|a4|آدم صرفه جو|Mio padre è *parsimonioso*.|پدرم صرفه‌جوست.
+Ambizioso|a4|جاه طلب|Il mio collega è *ambizioso*.|همکارم جاه‌طلب است.
+Indipendente|a2|مستقل|Mia figlia è *indipendente*.|دخترم مستقل است.

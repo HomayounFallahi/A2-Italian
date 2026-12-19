@@ -1,0 +1,32 @@
+Passionale|a2|رمانتیک، پرشور|Lui è un uomo *passionale*.|او مردی پرشور است.
+Superstizioso|a4|خرافاتی|Mia nonna è *superstiziosa*.|مادربزرگم خرافاتی است.
+Dolce|a2|بامزه، بشاش|Il mio bambino è molto *dolce*.|بچه‌ام خیلی شیرین است.
+Perfezionista|a:perfezionista,perfezionista,perfezionisti,perfezioniste|کمال گرا|Sono un po' *perfezionista*.|من کمی کمال‌گرا هستم.
+Testardo|a4|لجوج، کله شق|Mio fratello è *testardo*.|برادرم لجباز است.
+Geloso|a4|حسود|Sei *geloso* di lui?|به او حسادت می‌کنی؟
+Irritabile|a2|تند مزاج|Quando ho fame sono *irritabile*.|وقتی گرسنه‌ام زود عصبی می‌شوم.
+Pessimista|a:pessimista,pessimista,pessimisti,pessimiste|آدم بدبین|Non essere *pessimista*!|بدبین نباش!
+Vanitoso|a4|مغرور|Quel ragazzo è molto *vanitoso*.|آن پسر خیلی مغرور است.
+Brano|nm:brani|قطعه موسیقی|Ascolto un bel *brano* di Vivaldi.|یک قطعه قشنگ از ویوالدی گوش می‌دهم.
+Improvvisare|v:ARE|بداهه نوازی|Il musicista *improvvisa* una canzone.|نوازنده یک آهنگ را بداهه می‌نوازد.
+Diventare|v:ARE|تبدیل شدن|Voglio *diventare* medico.|می‌خواهم پزشک شوم.
+I segni zodiacali|nm:segno zodiacale,segni zodiacali|نماد های طالع بینی|Conosci i *segni zodiacali*?|برج‌های فلکی را می‌شناسی؟
+Interessare|v:ARE|علاقه داشتن به|La musica mi *interessa* molto.|موسیقی برایم خیلی جالب است.
+Fidanzata|nf:fidanzate|دوست دختر، نامزد|La mia *fidanzata* è italiana.|دوست‌دخترم ایتالیایی است.
+Tornarsi insieme|v:ARE|به هم برگشتن|Marco e Anna *tornano insieme*.|مارکو و آنا دوباره با هم می‌شوند.
+Sottolineare|v:ARE|زیر چیزی خط کشیدن|*Sottolineo* le parole nuove.|زیر کلمه‌های جدید خط می‌کشم.
+Ideale|a2|ایده آل، مطلوب|Questa è la casa *ideale*.|این خانه ایده‌آل است.
+Interno|a4|درون، داخل|La porta *interna* è aperta.|در داخلی باز است.
+Portavoce|nm:=|سخن گو، نماینده|Il *portavoce* parla ai giornalisti.|سخنگو با روزنامه‌نگاران صحبت می‌کند.
+Risultato|nm:risultati|نتیجه|Ecco il *risultato* della partita.|این نتیجه بازی است.
+Oroscopo|nm:oroscopi|طالع بینی|Leggo l'*oroscopo* ogni mattina.|هر صبح فال طالع می‌خوانم.
+Ariete|nm:arieti|قوچ|L'*Ariete* è il primo segno.|حمل اولین برج است.
+Avere bisogno di|v:ERE|احتیاج داشتن به|*Ho bisogno di* aiuto.|به کمک نیاز دارم.
+Affetto|nm:affetti|علاقه، محبت|Ti voglio tanto *affetto*.|برایت محبت زیادی دارم.
+Innamorarsi|v:ARE|عاشق شدن|Mi *innamoro* facilmente.|من راحت عاشق می‌شوم.
+Facilmente|adv|به راحتی|Parlo italiano *facilmente*.|به راحتی ایتالیایی صحبت می‌کنم.
+Adorare|v:ARE|عشق ورزیدن|*Adoro* il gelato.|عاشق بستنی هستم.
+Cambiamento|nm:cambiamenti|تغییر|Questo è un grande *cambiamento*.|این یک تغییر بزرگ است.
+Toro|nm:tori|ثور|Il *Toro* è un segno di terra.|ثور یک برج خاکی است.
+Attento|a4|مراقب|Sii *attento* quando guidi!|وقتی رانندگی می‌کنی مراقب باش!
+Gemelli|nm:gemello,gemelli|جوزا، دو قلو|Io sono dei *Gemelli*.|من متولد جوزا هستم.

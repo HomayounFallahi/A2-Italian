@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Italian Vocabulary Master (A2): interactive flashcards with Persian translations, grammar, pronunciation and example sentences for every word of Nuovo Espresso 2.">
+  <title>Italian Vocabulary Master · A2</title>
+  <script>
+    /* Apply the saved theme before first paint to avoid a flash. */
+    try { var t = localStorage.getItem('ivm.theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6b4f'/%3E%3Cpath d='M0 44h64v20H0z' fill='%23c8553d'/%3E%3Cpath d='M0 28h64v16H0z' fill='%23f6f1e8'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-size='26' font-weight='700' text-anchor='middle' fill='%231d2a24'%3EIt%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+
+  <header class="topbar" id="topbar">
+    <button class="icon-btn only-narrow" id="btn-lessons" type="button" aria-label="Open lessons" aria-controls="sidebar" aria-expanded="false"></button>
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">It</span>
+      <span class="brand-text"><strong>Vocabolario</strong><small>A2 · Nuovo Espresso 2</small></span>
+    </div>
+    <div class="search" role="search">
+      <span class="search-icon" id="search-icon" aria-hidden="true"></span>
+      <input id="global-search" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false"
+             placeholder="Search Italian, فارسی, examples…" aria-label="Search all vocabulary" aria-controls="search-results" aria-expanded="false">
+      <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden></button>
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      <div class="results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+    </div>
+    <div class="top-actions">
+      <button class="icon-btn" id="btn-theme" type="button" aria-label="Toggle theme"></button>
+      <button class="icon-btn" id="btn-settings" type="button" aria-label="Settings and backup"></button>
+    </div>
+  </header>
+  <div class="flag-stripe" aria-hidden="true"></div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Lessons">
+      <div class="sidebar-head">
+        <h2>Lessons</h2>
+        <button class="icon-btn only-narrow" id="btn-close-lessons" type="button" aria-label="Close lessons"></button>
+      </div>
+      <nav id="lesson-nav" aria-label="Lesson list"></nav>
+    </aside>
+    <div class="scrim" id="scrim" hidden></div>
+
+    <main class="main" id="main">
+      <div class="modebar" id="modebar"></div>
+      <section class="progress-panel" id="progress-panel" aria-label="Progress"></section>
+      <section class="view" id="view" tabindex="-1" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="true"></div>
+  <dialog class="dlg" id="dlg"></dialog>
+
+  <noscript><p class="noscript">This app needs JavaScript to run.</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/flashcards.js"></script>
+  <script src="js/listview.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

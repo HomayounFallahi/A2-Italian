@@ -1,0 +1,31 @@
+Accaduto|a4|اتفاق افتاده|Racconto quello che è *accaduto*.|آنچه اتفاق افتاده را تعریف می‌کنم.
+Lasciamo stare|phr|بی خیالش بشیم، ولش کنیم|*Lasciamo stare*, non è importante.|بیخیالش شویم، مهم نیست.
+Disastro|nm:disastri|فاجعه|La tempesta è un *disastro*.|طوفان یک فاجعه است.
+Comunque sia|loc|در هر صورت|*Comunque sia*, grazie.|به هر حال، ممنون.
+Localino|nm:localini|جای کوچک|Cena in un *localino* tranquillo.|در یک رستوران کوچک و آرام شام می‌خوریم.
+Lume|nm:lumi|نور|Accendo il *lume*.|چراغ را روشن می‌کنم.
+Candela|nf:candele|شمع|Accendo una *candela*.|یک شمع روشن می‌کنم.
+Mettersi a|v:ERE|شروع کردن به، مشغول کاری شدن|*Mi metto a* studiare.|شروع می‌کنم به درس خواندن.
+Sopportare|v:ARE|تحمل کردن|Non *sopporto* il rumore.|سر و صدا را تحمل نمی‌کنم.
+Breve|a2|کوتاه|Il film è *breve*.|فیلم کوتاه است.
+Per tre|loc|به اندازه سه نفر|Un tavolo *per tre*, per favore.|یک میز برای سه نفر، لطفاً.
+Ubriaco|a4|مست|L'uomo è *ubriaco*.|مرد مست است.
+Portafoglio|nm:portafogli|کیف پول|Ho perso il *portafoglio*.|کیف پولم را گم کرده‌ام.
+Apprezzare|v:ARE|دوست داشتن، پسندیدن|*Apprezzo* la tua sincerità.|صداقتت را می‌ستایم.
+Congiunzione|nf:congiunzioni|کلمه ربط|"E" è una *congiunzione*.|«و» یک حرف ربط است.
+Quindi|conj|پس، بنابراین|Piove, *quindi* resto a casa.|باران می‌بارد، پس در خانه می‌مانم.
+Allora|conj|پس|*Allora*, andiamo?|پس، برویم؟
+Però|conj|اما|Voglio uscire, *però* piove.|می‌خواهم بیرون بروم، اما باران می‌بارد.
+Quando|conj|وقتیکه|*Quando* piove, resto a casa.|وقتی باران می‌بارد در خانه می‌مانم.
+Perché|conj|برای اینکه|Studio *perché* ho un esame.|درس می‌خوانم چون امتحان دارم.
+Galateo|nm:galatei|آداب|Il *galateo* è importante a tavola.|آداب معاشرت سر میز مهم است.
+Galanteria|nf:galanterie|رفتار و گفتار عاشقانه|Lui ha molta *galanteria*.|او خیلی نزاکت دارد.
+Passato di moda|a4:passato|از مد افتاده|Questa giacca è *passata di moda*.|این ژاکت از مد افتاده است.
+Mettere in pratica|v:ERE|عملی کردن|Voglio *mettere in pratica* le regole.|می‌خواهم قوانین را عملی کنم.
+Baciamano|nm:baciamani|بوسیدن دست|Il *baciamano* è un gesto antico.|دست‌بوسی یک حرکت قدیمی است.
+Usanza|nf:usanze|عرف، رسم|È un'*usanza* italiana.|این یک رسم ایتالیایی است.
+Superato|a4|قدیمی، منسوخ|Questo metodo è *superato*.|این روش منسوخ شده است.
+Sconosciuto|a4|ناشناس|Un uomo *sconosciuto* è alla porta.|یک مرد ناشناس پشت در است.
+Tenere|v:ERE|نگه داشتن|*Tengo* il libro in mano.|کتاب را در دستم نگه می‌دارم.
+Dividere|v:ERE|قسمت کردن|*Dividiamo* il conto.|صورت‌حساب را تقسیم می‌کنیم.
+Parità|nf:-|تساوی، برابری|C'è *parità* tra uomini e donne.|بین زن و مرد برابری هست.

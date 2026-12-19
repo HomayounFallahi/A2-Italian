@@ -1,0 +1,33 @@
+Scontato|a4|با تخفیف|Questo libro è *scontato* del venti per cento.|این کتاب بیست درصد تخفیف دارد.
+Volo|nm:voli|پرواز|Il *volo* per Roma parte alle otto.|پرواز رم ساعت هشت حرکت می‌کند.
+Rivolgere a|v:ERE|مراجعه کردن به|Mi *rivolgo* a lei per un aiuto.|برای کمک به او مراجعه می‌کنم.
+Metodo|nm:metodi|روش|Questo *metodo* è facile.|این روش آسان است.
+Vantaggio|nm:vantaggi|فایده، مزیت|Il treno ha un *vantaggio*: è veloce.|قطار یک مزیت دارد: سریع است.
+Confermare|v:ARE|تائید کردن|Devo *confermare* la prenotazione.|باید رزرو را تأیید کنم.
+Precedente|a2|قبلی|Nel giorno *precedente* ho lavorato.|روز قبل کار کردم.
+In fondo a|prep|در آخر|La stazione è *in fondo a* questa strada.|ایستگاه ته این خیابان است.
+Rovesciare|v:ARE|واژگون کردن|Il bambino *rovescia* il latte.|بچه شیر را می‌ریزد.
+Andarsene|v:ARE|از جایی رفتن|Adesso *me ne vado*.|الان می‌روم.
+Scambiare|v:ARE|رد و بدل کردن|Possiamo *scambiare* i posti?|می‌توانیم جاهایمان را عوض کنیم؟
+Essenziale|a2|لازم، ضروری|L'acqua è *essenziale*.|آب ضروری است.
+Pianificare|v:ARE|برنامه ریختن|*Pianifico* la settimana.|هفته‌ام را برنامه‌ریزی می‌کنم.
+Sperimentare|v:ARE|امتحان کردن|Voglio *sperimentare* una nuova ricetta.|می‌خواهم یک دستور پخت جدید را امتحان کنم.
+Locale|a2|محلی|Mangio un piatto *locale*.|یک غذای محلی می‌خورم.
+Opera|nf:opere|اثر|Questa *opera* è famosa.|این اثر مشهور است.
+Preferibilmente|adv|ترجیحاً|Vengo *preferibilmente* di sera.|ترجیحاً عصر می‌آیم.
+Qualcuno|pron|کسی، یک شخصی|C'è *qualcuno* alla porta.|کسی پشت در است.
+Souvenir|nm:=|سوغاتی|Compro un *souvenir* per mia madre.|برای مادرم یک سوغاتی می‌خرم.
+Parenti|nm:parente,parenti|فامیل|Domenica vengono i miei *parenti*.|یکشنبه فامیلم می‌آیند.
+Ricerca|nf:ricerche|جستجو|Faccio una *ricerca* su internet.|در اینترنت جستجو می‌کنم.
+Nominato|a4|نام برده|L'attore *nominato* è italiano.|بازیگر نام‌برده ایتالیایی است.
+Flessibile|a2|انعطاف پذیر|Il mio orario è *flessibile*.|ساعت کاری من انعطاف‌پذیر است.
+Sopportare|v:ARE|تحمل کردن|Non *sopporto* il caldo.|گرما را تحمل نمی‌کنم.
+Scorpione|nm:scorpioni|عقرب|Lo *scorpione* vive nel deserto.|عقرب در صحرا زندگی می‌کند.
+Fidanzato|nm:fidanzati|دوست پسر، نامزد|Il mio *fidanzato* si chiama Marco.|دوست‌پسرم اسمش مارکو است.
+Tenda|nf:tende|چادر|Dormiamo in una *tenda*.|در یک چادر می‌خوابیم.
+Stesso|a4|همان، همین|Abbiamo lo *stesso* libro.|ما یک کتاب مشابه داریم.
+Sicuro|a4|قطعی|Sono *sicuro* di questo.|از این مطمئنم.
+Accidenti!|intj|لعنتی!|*Accidenti!* Ho perso il treno.|لعنتی! قطار را از دست دادم.
+Deserto|nm:deserti|صحرا|Nel *deserto* fa molto caldo.|در صحرا خیلی گرم است.
+Sacco a pelo|nm:sacco a pelo,sacchi a pelo|کیسه خواب|Porto il *sacco a pelo* in campeggio.|کیسه خواب را به کمپینگ می‌برم.
+Su due piedi|loc|با عجله|Non posso decidere *su due piedi*.|نمی‌توانم همین‌طوری فوری تصمیم بگیرم.

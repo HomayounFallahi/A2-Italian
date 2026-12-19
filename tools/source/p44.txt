@@ -1,0 +1,33 @@
+Finché|conj|تا اینکه، تا زمانیکه|Aspetto *finché* arrivi.|منتظر می‌مانم تا برسی.
+Minigonna|nf:minigonne|دامن مینی ژوپ|Lei porta una *minigonna*.|او یک مینی‌ژوپ می‌پوشد.
+Figura|nf:figure|تاثیر، اثر|Il padre è una *figura* importante.|پدر شخصیت مهمی است.
+Impegnativo|a4|خیلی رسمی|È un lavoro *impegnativo*.|این کار پرزحمتی است.
+Fondamentale|a2|اساسی|L'acqua è *fondamentale*.|آب اساسی است.
+Trasmettere|v:ERE|انتقال دادن|La TV *trasmette* il film.|تلویزیون فیلم را پخش می‌کند.
+Davanti|adv|در مقابل، روبرو|Mi siedo *davanti*.|جلو می‌نشینم.
+Scollatura|nf:scollature|یقه باز|Questo vestito ha una *scollatura* profonda.|این لباس یقه بازی دارد.
+Trucco|nm:trucchi|آرایش|Non uso il *trucco*.|آرایش نمی‌کنم.
+Pesante|a2|غلیظ|Il trucco è troppo *pesante*.|آرایش خیلی غلیظ است.
+Collana|nf:collane|گردنبند|Porto una *collana* d'oro.|یک گردنبند طلا می‌اندازم.
+Aggressivo|a4|جدی، با هیبت|Il cane è *aggressivo*.|سگ حمله‌ور است.
+Mettere i capelli a posto|v:ERE|موها را مرتب کردن|Devo *mettere i capelli a posto*.|باید موهایم را مرتب کنم.
+Costoso|a4|گران، پرخرج|Questo ristorante è *costoso*.|این رستوران گران است.
+Pub|nm:=|بار|Beviamo una birra al *pub*.|در میخانه آبجو می‌نوشیم.
+Voi stessi|pron|خودتان|Fate da *voi stessi*.|خودتان انجام دهید.
+Argomento|nm:argomenti|موضوع|Questo è un *argomento* interessante.|این موضوع جالبی است.
+In comune|loc|مشترک، یکسان|Abbiamo molte cose *in comune*.|ما چیزهای مشترک زیادی داریم.
+Risata|nf:risate|خنده|Ho fatto una bella *risata*.|کلی خندیدم.
+Salvare|v:ARE|حفظ کردن|*Salvo* il file sul computer.|فایل را روی کامپیوتر ذخیره می‌کنم.
+Essenziale|a2|اساسی، حیاتی|Il pane è *essenziale*.|نان حیاتی است.
+Sconveniente|a2|ناشایسته|Il suo comportamento è *sconveniente*.|رفتار او ناشایست است.
+Esagerato|a4|اغراق آمیز|Il prezzo è *esagerato*.|قیمت اغراق‌آمیز است.
+#LEZIONE 10
+Casale|nm:casali|خانه ییلاقی|Compriamo un *casale* in campagna.|یک خانه روستایی می‌خریم.
+Ristrutturato|a4|بازسازی شده|L'appartamento è *ristrutturato*.|آپارتمان بازسازی شده است.
+In stile|loc|به سبک قدیمی|Una casa *in stile* antico.|یک خانه به سبک قدیمی.
+Vendesi|loc|برای فروش|Sul cartello c'è scritto *vendesi*.|روی تابلو نوشته «فروشی».
+Attico|nm:attici|آپارتمان در آخرین طبقه، پنت هاوس|Abito in un *attico*.|در یک پنت‌هاوس زندگی می‌کنم.
+Condominio|nm:condomini|شارژ آپارتمان|Pago il *condominio* ogni mese.|هر ماه شارژ ساختمان را می‌پردازم.
+Mansarda|nf:mansarde|زیرشیروانی|Dormo in una *mansarda*.|در یک اتاق زیرشیروانی می‌خوابم.
+Panoramico|a4|خوش منظره|Il balcone è *panoramico*.|بالکن منظره‌دار است.
+Cucinotto|nm:cucinotti|آشپزخانه کوچک|Ho un *cucinotto* piccolo.|من یک آشپزخانه کوچک دارم.

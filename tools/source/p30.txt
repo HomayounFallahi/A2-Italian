@@ -1,0 +1,28 @@
+Sostenere|v:ERE|نگهداری کردن|Il muro *sostiene* il tetto.|دیوار سقف را نگه می‌دارد.
+Fresco|a4|تازه|Il pane è *fresco*.|نان تازه است.
+Brunch|nm:=|میان وعده( بین صبحانه و ناهار)|Domenica facciamo il *brunch*.|یکشنبه برانچ می‌خوریم.
+Lamentarsi|v:ARE|شکایت کردن، غر زدن|Non *mi lamento* mai.|هیچ‌وقت شکایت نمی‌کنم.
+Già pronto|a4:pronto|از قبل آماده|Il pranzo è *già pronto*.|ناهار از قبل آماده است.
+Criticare|v:ARE|انتقاد کردن، سرزنش کردن|Non *critico* i tuoi amici.|از دوستانت انتقاد نمی‌کنم.
+Cuscus|nm:=|اسم یک غذا|Il *cuscus* è un piatto africano.|کوسکوس یک غذای آفریقایی است.
+Apprezzare|v:ARE|قدر دانستن|*Apprezzo* il tuo aiuto.|قدر کمکت را می‌دانم.
+Tradizionalista|a:tradizionalista,tradizionalista,tradizionalisti,tradizionaliste|سنت گرا|Mio nonno è *tradizionalista*.|پدربزرگم سنت‌گراست.
+Squisito|a4|خوشمزه|Il dolce è *squisito*.|شیرینی خوشمزه است.
+Insipido|a4|بی مزه|La minestra è *insipida*.|سوپ بی‌مزه است.
+Salato|a4|شور|Il pesce è troppo *salato*.|ماهی خیلی شور است.
+Bruciato|a4|سوخته|Il pane è *bruciato*.|نان سوخته است.
+Piccante|a2|تند|Mi piace il cibo *piccante*.|غذای تند را دوست دارم.
+Accidenti!|intj|لعنتی!|*Accidenti!* La pasta è scotta.|لعنتی! ماکارونی بیش از حد پخته شده.
+Esclamazione|nf:esclamazioni|اظهار شگفت، ندا|Questa è un'*esclamazione*.|این یک تعجب است.
+Minestra|nf:minestre|سوپ|Mangio una *minestra* calda.|یک سوپ گرم می‌خورم.
+Peperoncino|nm:peperoncini|فلفل قرمز|Aggiungo il *peperoncino* alla pasta.|فلفل قرمز را به ماکارونی اضافه می‌کنم.
+Sugo|nm:sughi|سس|Il *sugo* è buono.|سس خوشمزه است.
+Forno|nm:forni|فر|La pizza è nel *forno*.|پیتزا در فر است.
+In comune|loc|مشترک|Abbiamo molte cose *in comune*.|ما چیزهای مشترک زیادی داریم.
+Sapore|nm:sapori|مزه|Il *sapore* è dolce.|مزه شیرین است.
+Qualità|nf:=|کیفیت|La *qualità* del pane è alta.|کیفیت نان بالاست.
+Agro|a4|ترش|Il limone è *agro*.|لیمو ترش است.
+Partita|nf:partite|مسابقه|Guardo la *partita* di calcio.|مسابقه فوتبال را تماشا می‌کنم.
+Scacchi|nm:scacco,scacchi|شطرنج|Giochiamo a *scacchi*.|ما شطرنج بازی می‌کنیم.
+Vivente|a2|زنده|È un essere *vivente*.|این یک موجود زنده است.
+Costume|nm:costumi|لباس|Porto un *costume* tradizionale.|یک لباس سنتی می‌پوشم.

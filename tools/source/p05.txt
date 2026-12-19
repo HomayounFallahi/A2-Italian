@@ -1,0 +1,30 @@
+Alla fine|loc|در آخر|*Alla fine* torniamo a casa.|در آخر به خانه برمی‌گردیم.
+a V|loc|یقه هفت|Ho una maglietta *a V*.|من یک تی‌شرت یقه‌هفت دارم.
+Girocollo|nm:girocolli|یقه گرد|Preferisco il *girocollo*.|یقه گرد را ترجیح می‌دهم.
+A maniche corte|loc|آستین کوتاه|In estate porto camicie *a maniche corte*.|تابستان پیراهن آستین‌کوتاه می‌پوشم.
+A maniche lunghe|loc|آستین بلند|Questa maglia è *a maniche lunghe*.|این بلوز آستین‌بلند است.
+A pois|loc|خال خالی|Ho una gonna *a pois*.|من یک دامن خال‌خالی دارم.
+A fiori|loc|گل گلی|Il vestito è *a fiori*.|لباس گل‌گلی است.
+Tinta unita|loc|رنگ یکدست|Mi piace la camicia *tinta unita*.|پیراهن یک‌رنگ را دوست دارم.
+Di lino|loc|لینن|La camicia è *di lino*.|پیراهن از کتان است.
+Cuoio|nm:cuoi|چرم|La cintura è di *cuoio*.|کمربند از چرم است.
+Le medicine|nf:medicina,medicine|داروها|Prendo le *medicine* la sera.|داروها را شب‌ها مصرف می‌کنم.
+Riparare|v:ARE|تعمیر کردن|Devo *riparare* la bicicletta.|باید دوچرخه را تعمیر کنم.
+Tagliare|v:ARE|کوتاه کردن، بریدن|Voglio *tagliare* i capelli.|می‌خواهم موهایم را کوتاه کنم.
+Quaderno|nm:quaderni|دفتر|Scrivo sul *quaderno*.|روی دفتر می‌نویسم.
+Profumeria|nf:profumerie|عطر فروشی|Compro il profumo in *profumeria*.|عطر را از عطرفروشی می‌خرم.
+Cartoleria|nf:cartolerie|لوازم تحریر فروشی|Vado in *cartoleria* a comprare una penna.|برای خرید یک خودکار به لوازم‌التحریرفروشی می‌روم.
+Parrucchiere|nm:parrucchieri|سلمانی، آرایشگر|Vado dal *parrucchiere* sabato.|شنبه پیش آرایشگر می‌روم.
+Casella|nf:caselle|قاب، کادر|Scrivo il nome nella *casella*.|اسم را در کادر می‌نویسم.
+Recitare|v:ARE|از حفظ گفتن|Il bambino *recita* una poesia.|بچه یک شعر از حفظ می‌خواند.
+Anello|nm:anelli|حلقه|Ha un *anello* d'oro.|او یک انگشتر طلا دارد.
+Misterioso|a4|مرموز|È un uomo *misterioso*.|او مردی مرموز است.
+Mettere in scena|v:ERE|نمایش دادن|Mettono *in scena* una commedia.|آنها یک کمدی روی صحنه می‌برند.
+Svolgersi|v:ERE|اتفاق افتادن|La festa *si svolge* in giardino.|جشن در باغ برگزار می‌شود.
+Passione|nf:passioni|عشق، شور|Ho una *passione* per la musica.|من به موسیقی عشق دارم.
+Associato|a4|ربط داده شده|Il colore è *associato* alla felicità.|این رنگ با شادی مرتبط است.
+Porta fortuna|nm:=|افسون خوش شانسی|Questo anello è un *porta fortuna*.|این انگشتر طلسم خوش‌شانسی است.
+Indossare|v:ARE|پوشیدن|Oggi *indosso* un cappotto.|امروز پالتو می‌پوشم.
+Luce|nf:luci|نور|Accendo la *luce*.|چراغ را روشن می‌کنم.
+Sole|nm:soli|خورشید|Il *sole* è caldo.|خورشید گرم است.
+Vivace|a2|با نشاط، سرزنده|Mia sorella è molto *vivace*.|خواهرم خیلی سرزنده است.
