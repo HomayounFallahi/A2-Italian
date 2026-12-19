@@ -345,7 +345,7 @@
     pp.lessonLabel.textContent = L.title;
     pp.lessonText.textContent = s.known + ' / ' + s.total + ' known' + (s.review ? ' \u00B7 ' + s.review + ' review' : '');
     if (pp.card && pp.segs.length) {
-      var deck = U.deck.length ? U.deck : curDeck();
+      var deck = curDeck();
       var idx = indexIn(deck, p.wordId);
       pp.segs.forEach(function (seg, i) {
         var st = P.statusOf(deck[i].id);
