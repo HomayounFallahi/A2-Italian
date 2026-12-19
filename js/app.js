@@ -633,7 +633,9 @@
     var host = $('#site-footer'), c = IVM.config;
     clear(host);
     host.appendChild(el('div', { class: 'footer-in' },
-      el('span', { class: 'footer-text' }, 'Vocabulary from ', el('em', null, 'Nuovo Espresso 2 \u2013 Glossario'), '. Built by ', el('strong', null, c.profile.name)),
+      el('span', { class: 'footer-text' }, 'Creato da ', c.profile.linkedin
+        ? el('a', { href: c.profile.linkedin, target: '_blank', rel: 'noopener noreferrer' }, 'Homayoun Fallahi')
+        : el('strong', null, 'Homayoun Fallahi')),
       el('span', { class: 'footer-links' }, profileLink(),
         c.repoUrl ? el('a', { class: 'icon-btn', href: c.repoUrl, target: '_blank', rel: 'noopener noreferrer', 'aria-label': 'Source code on GitHub', title: 'GitHub' }, icon('github')) : null)));
   }

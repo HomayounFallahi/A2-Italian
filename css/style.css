@@ -379,3 +379,4 @@ kbd { font: 600 12px var(--f-ui); border: 1px solid var(--line-2); border-bottom
   .card.is-flipped { transition: none; }
 }
 @media print { .topbar, .flag-stripe, .sidebar, .progress-panel, .modebar, .actions, .actions-extra { display: none !important; } }
+.footer-text a { color: var(--green-ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
