@@ -8,7 +8,7 @@ window.IVM.config = {
     name: 'Homayoun Fallahi Hatkelouei',
     // >>> PASTE YOUR LINKEDIN PROFILE URL HERE, e.g. 'https://www.linkedin.com/in/your-handle/'
     // While this is empty the LinkedIn icon is shown but is not a link.
-    linkedin: ''
+    linkedin: 'https://www.linkedin.com/in/homayoun-fallahi/'
   },
   repoUrl: 'https://github.com/HomayounFallahi/A2-Italian',
   storageKey: 'ivm.a2.progress.v1',   // localStorage key for progress (change only if you want a fresh start)
