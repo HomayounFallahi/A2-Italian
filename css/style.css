@@ -184,7 +184,7 @@ h1, h2, h3, p { margin: 0; }
 .card { position: relative; display: grid; transform-style: preserve-3d; transform: translateX(var(--drag-x)) rotate(var(--drag-r)); transition: transform .55s cubic-bezier(.3, .9, .3, 1); cursor: pointer; border-radius: var(--r-lg); outline-offset: 4px; }
 .card.is-flipped { transform: translateX(var(--drag-x)) rotate(var(--drag-r)) rotateY(180deg); }
 .card.dragging { transition: none; cursor: grabbing; }
-.face { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 14px; min-height: min(480px, calc(100dvh - 340px)); min-height: max(360px, min(480px, calc(100dvh - 340px))); padding: 16px 20px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); box-shadow: var(--shadow); backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; }
+.face { grid-area: 1 / 1; display: flex; flex-direction: column; gap: 14px;  padding: 16px 20px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); box-shadow: var(--shadow); backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; }
 .face::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 5px; background: var(--line-2); transition: background .2s; }
 .card[data-status="known"] .face::before { background: var(--green); }
 .card[data-status="review"] .face::before { background: var(--terra); }
@@ -361,11 +361,10 @@ kbd { font: 600 12px var(--f-ui); border: 1px solid var(--line-2); border-bottom
   .row-n { grid-area: n; } .row-it { grid-area: it; } .row-fa { grid-area: fa; text-align: left; } .row-main .chip { grid-area: pos; }
   .row-fa { text-align: right; }
   .row-actions { flex-wrap: wrap; justify-content: flex-end; max-width: 124px; align-content: center; padding-right: 4px; }
-  .face { padding: 12px 14px 20px; min-height: 360px; }
+  .face { padding: 12px 14px 20px; }
   .gtable td { font-size: 16px; }
 }
 @media (max-width: 720px) and (orientation: landscape) {
-  .face { min-height: 280px; }
   .word { font-size: clamp(30px, 7vw, 44px); }
 }
 @media (max-width: 420px) {
