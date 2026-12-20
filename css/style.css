@@ -15,7 +15,7 @@
   --shadow-lg: 0 2px 4px rgba(40, 30, 10, .08), 0 22px 60px rgba(40, 30, 10, .18);
   --r: 14px; --r-lg: 22px;
   --f-it: 'Fraunces', Georgia, 'Times New Roman', serif; --f-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; --f-fa: 'Vazirmatn', 'Tahoma', 'Segoe UI', sans-serif;
-  --topbar-h: 60px; --sidebar-w: 292px;
+  --topbar-h: 60px; --sidebar-w: 240px;
   --drag-x: 0px; --drag-r: 0deg;
   color-scheme: light;
 }
@@ -146,7 +146,7 @@ h1, h2, h3, p { margin: 0; }
 .seg-opt.on { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(30, 20, 5, .15); }
 
 /* ---------- progress panel ---------- */
-.progress-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px 12px; margin-bottom: 18px; }
+.progress-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px 12px; margin-top: 22px; }
 .pp-top { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 22px; }
 .pp-item { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "label num" "bar bar"; align-items: baseline; gap: 0 10px; min-width: 0; }
 .pp-label { grid-area: label; font-size: 12px; font-weight: 700; color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; }
