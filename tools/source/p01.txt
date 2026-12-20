@@ -23,7 +23,7 @@ Un paio di|loc|یک جفت|Compro *un paio di* scarpe.|یک جفت کفش می�
 Giacca|nf:giacche|کت، ژاکت|La *giacca* è sulla sedia.|ژاکت روی صندلی است.
 Celeste|a2|آبی آسمانی|Il cielo è *celeste*.|آسمان آبی آسمانی است.
 Cappotto|nm:cappotti|پالتو|In inverno metto il *cappotto*.|زمستان پالتو می‌پوشم.
-Azzurro|a4|نیلی، آبی|Il mare è *azzurro*.|دریا آبی است.
+Azzurro|a4|نیلی|Il mare è *azzurro*.|دریا آبی است.
 Borsetta|nf:borsette|کیف دستی|La *borsetta* è piccola.|کیف دستی کوچک است.
 Scarpe|nf:scarpa,scarpe|کفش|Le *scarpe* sono nuove.|کفش‌ها نو هستند.
 Con il tacco|loc|پاشنه دار|Non porto scarpe *con il tacco*.|من کفش پاشنه‌دار نمی‌پوشم.

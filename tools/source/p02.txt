@@ -4,7 +4,7 @@ Camicetta|nf:camicette|شومیز|La *camicetta* è bianca.|شومیز سفید 
 Scarpe basse|nf:scarpa bassa,scarpe basse|کفش پاشنه کوتاه|Preferisco le *scarpe basse*.|کفش پاشنه‌کوتاه را ترجیح می‌دهم.
 Arancione|a2|نارنجی|Mi piace il colore *arancione*.|رنگ نارنجی را دوست دارم.
 Giaccone|nm:giacconi|کاپشن|In montagna porto un *giaccone* pesante.|در کوهستان یک کاپشن سنگین می‌پوشم.
-Pullover|nm:=|پلیور|Questo *pullover* è molto caldo.|این پلیور خیلی گرم است.
+Pullover|nm:=|پولیور|Questo *pullover* è molto caldo.|این پلیور خیلی گرم است.
 Giovanile|a2|جوانانه|Questa giacca è *giovanile*.|این ژاکت جوانانه است.
 Da uomo|loc|مردانه|Cerco una camicia *da uomo*.|دنبال یک پیراهن مردانه می‌گردم.
 Taglia|nf:taglie|سایز لباس|Che *taglia* porti?|چه سایزی می‌پوشی؟

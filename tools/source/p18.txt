@@ -20,7 +20,7 @@ Sagittario|nm:sagittari|برج قوس|Il *Sagittario* ama viaggiare.|قوس سف
 Legato a|a4:legato|وابسته به|Sono molto *legato* alla mia famiglia.|من به خانواده‌ام خیلی وابسته‌ام.
 Tradizione|nf:tradizioni|سنت|Questa è una *tradizione* italiana.|این یک سنت ایتالیایی است.
 Regolare|a2|معمولی، عادی|Faccio una vita *regolare*.|زندگی منظمی دارم.
-Capricorno|nm:capricorni|برج جدی|Il *Capricorno* è un segno serio.|جدی برجی جدی است.
+Capricorno|nm:capricorni|برج جَدی|Il *Capricorno* è un segno serio.|جدی برجی جدی است.
 Pessimista|a:pessimista,pessimista,pessimisti,pessimiste|آدم بدبین|Lui è sempre *pessimista*.|او همیشه بدبین است.
 Acquario|nm:acquari|دلو|L'*Acquario* è un segno d'aria.|دلو یک برج بادی است.
 D’accordo|loc|موافق|Va bene, sono *d'accordo*.|باشه، موافقم.

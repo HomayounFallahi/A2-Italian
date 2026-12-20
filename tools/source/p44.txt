@@ -1,6 +1,6 @@
 Finché|conj|تا اینکه، تا زمانیکه|Aspetto *finché* arrivi.|منتظر می‌مانم تا برسی.
 Minigonna|nf:minigonne|دامن مینی ژوپ|Lei porta una *minigonna*.|او یک مینی‌ژوپ می‌پوشد.
-Figura|nf:figure|تاثیر، اثر|Il padre è una *figura* importante.|پدر شخصیت مهمی است.
+Figura|nf:figure|تأثیر، اثر|Il padre è una *figura* importante.|پدر شخصیت مهمی است.
 Impegnativo|a4|خیلی رسمی|È un lavoro *impegnativo*.|این کار پرزحمتی است.
 Fondamentale|a2|اساسی|L'acqua è *fondamentale*.|آب اساسی است.
 Trasmettere|v:ERE|انتقال دادن|La TV *trasmette* il film.|تلویزیون فیلم را پخش می‌کند.
